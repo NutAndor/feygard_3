@@ -112,7 +112,52 @@
         "stages":[
             {
                 "progress":1,
-                "logText":"Synopsis: Two twins in the Emerion chateau(Teremy and Jimothy) are employed as servants and harbor some sort of feud. What I had in my mind was them secretly respecting each other's strenghts and fighting only on the surface, the player would make them acknowledge that to each other."
+                "logText":"In the chateau near the walls of Feygard, I met a person named Teremy setting up a fireplace. He sounded quite frustrated."
+            },
+            {
+                "progress":5,
+                "logText":"Teremy apologized for his rude tone and said he had mistaken me for his twin brother, Jimothy. The two seem to have a rocky relationship."
+            },
+            {
+                "progress":10,
+                "logText":"I spoke with Jimothy, and likewise, he expressed a cold attitude towards his twin brother."
+            },
+            {
+                "progress":15,
+                "logText":"Alfonso the butler told me to speak with Hektor, an old chateau worker whom Teremy and Jimothy had trained under."
+            },
+            {
+                "progress":20,
+                "logText":"Hektor said things weren't like this when they first came to the chateau. During their training, Jimothy's skills became superior to Teremy's, which drove them apart."
+            },
+            {
+                "progress":25,
+                "logText":"I spoke with Teremy, and he acknowledged that what Hektor said was true. Jimothy is far more sociable and adept at servant work, which Teremy is envious of."
+            },
+            {
+                "progress":30,
+                "logText":"I spoke with Jimothy. He said that even though Teremy is worse at servant work, he had always respected his brother's strength and skills with weapons. He also said Teremy had caught some intruders by himself the day before."
+            },
+            {
+                "progress":35,
+                "logText":"Alfonso the butler is not fond of the two's coldness towards each other. He thought of a plan to bring the two together and settle their differences. Alfonso will summon Jimothy to the library, and I should bring Teremy in afterwards."
+            },
+            {
+                "progress":40,
+                "logText":"I told Teremy he was being summoned to the library urgently, and he dropped the work he was doing and left. I should go after him."
+            },
+            {
+                "progress":45,
+                "logText":"As I entered the library, Alfonso had started a conversation with Jimothy and raised the subject of the two who had intruded on the chateau's property."
+            },
+            {
+                "progress":50,
+                "logText":"Teremy and I overheard Jimothy speak eagerly of his brother's actions, praising how skilfully he had subdued the intruders."
+            },
+            {
+                "progress":55,
+                "logText":"Teremy was not aware of the respect his brother Jimothy had for him, and it seems the two have made up.",
+                "finishesQuest":1
             }
         ]
     },

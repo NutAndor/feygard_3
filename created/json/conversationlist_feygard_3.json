@@ -5049,7 +5049,7 @@
     },
     {
         "id":"fey3_glasgow0",
-        "message":"So you thought we wouldn't know? You may say to yourself, \"He can't know about that,\" but we know you informed the caretaker. He got tired and left because we're innocent.",
+        "message":"So you thought we wouldn't know? You may say to yourself, \"He can't know about tha.\" but we know you informed the caretaker. He got tired and left because we're innocent.",
         "replies":[
             {
                 "text":"N",
@@ -7008,7 +7008,7 @@
     },
     {
         "id":"fey3_mina",
-        "message":"Hey, kid. Do you know what's up with these walls?",
+        "message":"Hey. Do you know what's up with these walls?",
         "replies":[
             {
                 "text":"N",
@@ -7023,6 +7023,58 @@
             {
                 "text":"Good luck with that.",
                 "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mina_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mina"
+            }
+        ]
+    },
+    {
+        "id":"fey3_coachman_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_coachman"
+            }
+        ]
+    },
+    {
+        "id":"fey3_coachman",
+        "message":"You can lead a horse to water, but you cannot make it drink."
+    },
+    {
+        "id":"fey3_teremy_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy0"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy0",
+        "message":"With his back turned toward you, the man keeps arranging the wood in the fireplace.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy",
+        "message":"What is it? Don't you see I'm already working on the fire?",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                
             }
         ]
     }

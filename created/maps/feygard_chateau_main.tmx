@@ -270,7 +270,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Spawn">
+  <object name="fey3_butler" type="spawn" x="96" y="256" width="96" height="64">
+   <properties>
+    <property name="spawngroup" value="fey3_butler"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

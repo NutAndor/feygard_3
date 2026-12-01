@@ -243,7 +243,18 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Spawn">
+  <object name="fey3_chateau_cook" type="spawn" x="224" y="128" width="96" height="32">
+   <properties>
+    <property name="spawngroup" value="fey3_chateau_cook"/>
+   </properties>
+  </object>
+  <object name="fey3_chateau_cook1" type="spawn" x="320" y="160" width="96" height="64">
+   <properties>
+    <property name="spawngroup" value="fey3_chateau_cook1"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

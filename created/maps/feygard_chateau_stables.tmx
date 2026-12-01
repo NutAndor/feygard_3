@@ -231,7 +231,23 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Spawn">
+  <object name="feygard3_horse" type="spawn" x="32" y="96" width="32" height="64">
+   <properties>
+    <property name="spawngroup" value="feygard3_horse"/>
+   </properties>
+  </object>
+  <object name="feygard3_horse" type="spawn" x="96" y="192" width="64" height="32">
+   <properties>
+    <property name="spawngroup" value="feygard3_horse"/>
+   </properties>
+  </object>
+  <object name="fey3_coachman" type="spawn" x="160" y="160" width="32" height="32">
+   <properties>
+    <property name="spawngroup" value="fey3_coachman"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

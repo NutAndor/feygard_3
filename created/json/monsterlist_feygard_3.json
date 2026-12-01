@@ -295,7 +295,7 @@
     },
     {
         "id":"feygard3_camp_npc1",
-        "name":"Yiffre",
+        "name":"Jifre",
         "iconID":"monsters_ld1:17",
         "phraseID":"feygard3_camp_npc1_2"
     },
@@ -454,13 +454,13 @@
         "id":"fey3_servant",
         "name":"Teremy",
         "iconID":"monsters_ld1:84",
-        "horizontalFlipChance":1
+        "horizontalFlipChance":100,
+        "phraseID":"fey3_teremy_selector"
     },
     {
         "id":"fey3_servant0",
         "name":"Jimothy",
-        "iconID":"monsters_ld_edit:9",
-        "horizontalFlipChance":100
+        "iconID":"monsters_ld_edit:9"
     },
     {
         "id":"fey3_emerion",
@@ -496,7 +496,7 @@
         "id":"fey3_basement_npc",
         "name":"Mina",
         "iconID":"monsters_ld1:92",
-        "phraseID":"fey3_mina"
+        "phraseID":"fey3_mina_selector"
     },
     {
         "id":"fey3_elvira",
@@ -513,11 +513,37 @@
     {
         "id":"fey3_chateauguard",
         "name":"Chateau guard",
-        "iconID":"monsters_rltiles3:14"
+        "iconID":"monsters_ld1:5"
     },
     {
         "id":"fey3_basement_npc0",
-        "name":"Sugoi",
+        "name":"Dzugoi",
         "iconID":"monsters_ld_edit:16"
+    },
+    {
+        "id":"fey3_butler",
+        "name":"Alfonso",
+        "iconID":"monsters_fatboy73:22"
+    },
+    {
+        "id":"fey3_chateau_guard1",
+        "name":"Chateau guard",
+        "iconID":"monsters_ld1:4"
+    },
+    {
+        "id":"fey3_maid",
+        "name":"Maid",
+        "iconID":"monsters_fatboy73:22"
+    },
+    {
+        "id":"fey3_coachman",
+        "name":"Hamilstar",
+        "iconID":"monsters_fatboy73:22",
+        "phraseID":"fey3_coachman_selector"
+    },
+    {
+        "id":"fey3_armored_mina",
+        "name":"Armored Mina",
+        "iconID":"monsters_ld_edit:76"
     }
 ]

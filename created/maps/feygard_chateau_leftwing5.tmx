@@ -240,7 +240,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Spawn">
+  <object name="fey3_servant0" type="spawn" x="64" y="128" width="96" height="32">
+   <properties>
+    <property name="spawngroup" value="fey3_servant0"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

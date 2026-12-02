@@ -230,6 +230,74 @@
             {
                 "progress":59,
                 "logText":"59=hartwig realizes you're not here for anything serious"
+            },
+            {
+                "progress":60,
+                "logText":"60=up side in the puzzle activated"
+            },
+            {
+                "progress":61,
+                "logText":"61=down side in the puzzle activated"
+            },
+            {
+                "progress":62,
+                "logText":"62=side side in the puzzle activated"
+            },
+            {
+                "progress":63,
+                "logText":"63=initial state in the puzzle activated"
+            },
+            {
+                "progress":64,
+                "logText":"64=passage through the middle allowed"
+            },
+            {
+                "progress":65,
+                "logText":"65=puzzle checkpoint nw"
+            },
+            {
+                "progress":66,
+                "logText":"66=puzzle checkpoint ne leaving"
+            },
+            {
+                "progress":67,
+                "logText":"67=puzzle checkpoint ne"
+            },
+            {
+                "progress":68,
+                "logText":"68=puzzle checkpoint sw leaving"
+            },
+            {
+                "progress":69,
+                "logText":"69=puzzle checkpoint sw"
+            },
+            {
+                "progress":70,
+                "logText":"70=puzzle checkpoint se leaving"
+            },
+            {
+                "progress":71,
+                "logText":"71=reached the puzzle's magic circles without walking the correct path"
+            },
+            {
+                "progress":72,
+                "logText":"72=general checkpoint check (Tracks whether the player has reached a checkpoint on the loop back as to not trigger the initial_position script)"
+            },
+            {
+                "progress":73,
+                "logText":"73=started nw"
+            },
+            {
+                "progress":74,
+                "logText":"74=started ne"
+            },
+            {
+                "progress":75,
+                "logText":"75=started sw"
+            },
+            {
+                "progress":76,
+                "logText":"76=started se"
             }
         ]
     },

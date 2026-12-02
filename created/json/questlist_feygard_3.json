@@ -99,7 +99,7 @@
         "stages":[
             {
                 "progress":1,
-                "logText":"Synopsis: The woodcutter from Crossglen who moved to feygard recognizes the player and asks for help, hes bound to the forest caretakers who employed him to cut trees for them using an enchanted axe(Tldr shabbos goyim). The enchantment is waning out because he wasn't mantaining it as instructed so he wants it sneakily recharged at Elythara's statue. Shenanigans embound, though what happens needs fresh ideas to make it fun."
+                "logText":"Synopsis: The woodcutter from Crossglen who moved to feygard recognizes the player and asks for help, hes bound to the forest caretakers who employed him to cut trees for them using an enchanted axe(Tldr they're not allowed to cut themselves). The enchantment is waning out because he wasn't mantaining it as instructed so he wants it sneakily recharged at Elythara's statue. Shenanigans embound, though what happens needs fresh ideas to make it fun."
             },
             {
                 "progress":2
@@ -140,7 +140,7 @@
             },
             {
                 "progress":35,
-                "logText":"Alfonso the butler is not fond of the two's coldness towards each other. He thought of a plan to bring the two together and settle their differences. Alfonso will summon Jimothy to the library, and I should bring Teremy in afterwards."
+                "logText":"Alfonso the butler is not pleased with the two's coldness towards each other. He thought of a plan to bring the two together and settle their differences. Alfonso will summon Jimothy to the library, and I should bring Teremy in afterwards."
             },
             {
                 "progress":40,
@@ -168,10 +168,73 @@
         "stages":[
             {
                 "progress":1,
-                "logText":"Synopsis: A troublemaker(sugoi) is imprisoned in the dungeon beneath the manor, he'll teach you where Emerion's treasures are hidden as long as you distract the guard for him to escape. His friend escaped earlier and so the guard is on high alert,  if you help the troublemaker you'll find his friend (Mina) in a small puzzle room leading to the vault."
+                "logText":"In the dungeon beneath the Emerion Chateau, I spoke to a prisoner named Zugoi. He claimed that if I helped him escape, he'd reveal how to access Lord Emerion's secret vault."
             },
             {
-                "progress":1
+                "progress":4,
+                "logText":"I refused to help a troublemaker like him escape.",
+                "finishesQuest":1
+            },
+            {
+                "progress":5,
+                "logText":"I agreed to help Zugoi. I should distract the guard."
+            },
+            {
+                "progress":6,
+                "logText":"I distracted the guard by telling him there was someone giving out feydelights outside."
+            },
+            {
+                "progress":10,
+                "logText":"Zugoi quickly unlocked his cell door and escaped, but not before revealing that there is a secret passage inside each fireplace in the chateau."
+            },
+            {
+                "progress":15,
+                "logText":"I can't examine the fireplace while there are people watching."
+            },
+            {
+                "progress":20,
+                "logText":"After I helped Teremy and Jimothy make up, the dining room fireplace was left unsupervised."
+            },
+            {
+                "progress":25,
+                "logText":"In the underground labyrinth, I came across a woman jester named Mina, who, dumbfounded, couldn't manage to traverse the confusing passages."
+            },
+            {
+                "progress":30,
+                "logText":"I reached the vault room, but I opted not to steal from Lord Emerion."
+            },
+            {
+                "progress":35,
+                "logText":"I reached the vault room and took a few valuable items."
+            },
+            {
+                "progress":40,
+                "logText":"On the way out, Mina confronted me in battle to claim the entire vault for herself. She took off her jester outfit to reveal a pristine suit of armor."
+            },
+            {
+                "progress":45,
+                "logText":"I successfully made it out of the vault passages.",
+                "finishesQuest":1
+            }
+        ]
+    },
+    {
+        "id":"fey3_watertemple",
+        "name":"Silver and Shadow",
+        "stages":[
+            {
+                "progress":0,
+                "logText":"Synopsis: The water temple was ransacked and claimed by the red lizardmen of the lake years ago. Stiyl sends the player to the walls of Feygard to speak with Lord Emerion. After a meeting, he arranges for a boat to take the player to the temple island. The player then fights through rows of red lizardmen to activate a pumping mechanism in the side wing, allowing access to the temple and a confrontation with the lizardman chieftain (a humongous 64x64 creature). After his defeat, his son will offer the player the chance to become their new leader, following the red lizardman tradition of rule by the strongest. This is the first branch of the quest, but its consequences will only become apparent in the far future. Immediately afterwards, the quest progresses the same way regardless of whether the player accepts or kills them.\n\nThe next branch comes when speaking with Rubiano, who, eager to stick it to the Feygardians, suggests that we inform Stiyl first. He will then write to Nor City and have Shadow cultists reclaim the temple. Alternatively, we can inform Lord Emerion, who will call upon Elytharan cult initiates to rebuild and inhabit the temple."
+            }
+        ]
+    },
+    {
+        "id":"fey3_watertemple_continuation",
+        "name":"A sanctuary reclaimed",
+        "stages":[
+            {
+                "progress":0,
+                "logText":"Synopsis: After the Watertemple quest to deal with the lizardmen, the temple will be restored by either the Elytharan or the Shadow cultists. I thought to make this its own quest to better separate the lizardman narrative from the temple itself. The quest would progress differently depending on whose side you chose. If the player gets the Elytharan cultists in, you'll jointly explore the Kazaul past of the structure the temple is connected to. In the Shadow path, I'm thinking either that this is done secretly or that the option is outright refused to you. I'd prefer a sneaky character in the Shadow path guiding the player, as opposed to outright ending the quest early.\n"
             }
         ]
     }

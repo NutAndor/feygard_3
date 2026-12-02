@@ -207,7 +207,7 @@
  </layer>
  <layer id="3" name="Objects" width="13" height="9">
   <data encoding="base64" compression="zlib">
-   eJxjYKAMSMtC8G42BoY9QLyXDcKHySGDL6wMDF+BWFsWgk8D1c4H4rNsEP5nVgQNAyxAOVYg/imPatZkAQjNDJQLYoHQuABIHoSJAUlAdY1iDAxNSLgZiJOJ1B/MAsEDCQC4fxHK
+   eJxjYKAMSMtC8G42BoY9QLyXDcKHySGDL6wMDF+BWFsWgk8D1c4D4rNsEP5nVgQNAyxAOVYg/imPatZkAQjNDJQLYoHQuABIHoSJAUlAdY1iDAxNSLgZiJOJ1B/MAsEDCQC3KxHJ
   </data>
  </layer>
  <layer id="4" name="Above" width="13" height="9">

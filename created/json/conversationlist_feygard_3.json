@@ -2580,7 +2580,7 @@
     },
     {
         "id":"fey3_caretaker3",
-        "message":"Well, I won't say no. I suspect these two have illegally hunted game in the royal woods. Look at their burnt campfire and large bellies.",
+        "message":"I won't say no. I suspect these two have illegally hunted game in the royal woods. Look at their burnt campfire and large bellies.",
         "replies":[
             {
                 "text":"N",
@@ -2850,7 +2850,7 @@
     },
     {
         "id":"fey3_caretaker13",
-        "message":"You've been a great help, $playername. Enroll in the military academy, and visit our Order of Royal Forest Caretakers on the west side of the river. Praise be to Elythara, glory to Feygard!",
+        "message":"You've been a great help, $playername. If you enroll in the military academy, be sure to visit our Order of Royal Forest Caretakers on the west side of the river. Praise be to Elythara, glory to Feygard!",
         "replies":[
             {
                 "text":"Can I ask why I would need to join the academy to visit your Order?",
@@ -2867,7 +2867,7 @@
     },
     {
         "id":"fey3_caretaker14",
-        "message":"Of course. The west side is where Lord Geomyr's keep is. Only soldiers, members of the nobility, and us caretakers are allowed to freely pass there.",
+        "message":"The west side is where Lord Geomyr's keep is. Only soldiers, members of the nobility, and us caretakers are allowed to freely pass there.",
         "replies":[
             {
                 "text":"I see, bye.",
@@ -4216,7 +4216,26 @@
         "replies":[
             {
                 "text":"I've been searching for my brother Andor have you seen him?",
-                "nextPhraseID":"fey3_melissa1"
+                "nextPhraseID":"fey3_melissa1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Has anything interesting happened lately?",
+                "nextPhraseID":"fey3_melissa25",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900
+                    }
+                ]
             },
             {
                 "text":"Lutfeld? Where is that.",
@@ -4295,17 +4314,24 @@
     },
     {
         "id":"fey3_melissa3",
-        "message":"It's the name of the village to my right. Though we don't accommodate visitors for the night. Those are the rules Lord Geomyr set for us.",
+        "message":"It's the name of the village to my right. Though we don't accommodate visitors for the night. It's a law Lord Geomyr made for us.",
         "replies":[
             {
-                "text":"That sounds intriguing. What kind of rules?",
+                "text":"That sounds intriguing. What kind of law?",
                 "nextPhraseID":"fey3_melissa4"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":77
             }
         ]
     },
     {
         "id":"fey3_melissa4",
-        "message":"Something about making the accommodations within Feygard's walls more valuable? I'm not entirely sure. Please don't mind me, I've probably said too much already.",
+        "message":"It seems to be about enticing travelers to enter Feygard and pay high fees at the establishments there? Please don't mind me, I've probably said too much already.",
         "replies":[
             {
                 "text":"No worries. Have you seen my brother Andor?",
@@ -4316,6 +4342,23 @@
                         "requireID":"fey3_goatquest",
                         "value":1,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Has anything interesting happened lately?",
+                "nextPhraseID":"fey3_melissa25",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900
                     }
                 ]
             },
@@ -4361,7 +4404,7 @@
     },
     {
         "id":"fey3_melissa7",
-        "message":"We shepherds have very tight bonds. You must be a very kind person, $playername. Could you help me out?",
+        "message":"We shepherds have tight bonds. You must be a very kind person, $playername. Could you help me out?",
         "replies":[
             {
                 "text":"What's the problem?",
@@ -5049,7 +5092,7 @@
     },
     {
         "id":"fey3_glasgow0",
-        "message":"So you thought we wouldn't know? You may say to yourself, \"He can't know about that.\" but we know you informed the caretaker. He got tired and left because we're innocent.",
+        "message":"So you thought we wouldn't know? You may say to yourself \"He can't know about that.\" but we know you informed the caretaker. He got tired and left because we're innocent.",
         "replies":[
             {
                 "text":"N",
@@ -6638,7 +6681,17 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"fey3_verdden1"
+                "nextPhraseID":"fey3_verdden1",
+                "requires":[
+                    {
+                        "requireType":"random",
+                        "requireID":"50/100"
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_verdden2"
             }
         ]
     },
@@ -6654,7 +6707,12 @@
     },
     {
         "id":"fey3_verdden2",
-        "message":"Been a hard day out here. I've been working since morning and only rested for a few hours under that tree over there. Look how much there is still to gather. Wish they paid farmhands to help over here."
+        "message":"Been a hard day out here. I've been working since morning and only rested for a few hours under that tree over there. Look how much there is still to gather. Wish they paid farmhands to help over here.",
+        "replies":[
+            {
+                "text":"I, uhh, see. Good luck with that."
+            }
+        ]
     },
     {
         "id":"fey3_bridgeguard_garrison_thalgard",
@@ -6675,7 +6733,7 @@
     },
     {
         "id":"fey3_courier",
-        "message":"My visit here is done. I'll take my leave soon, but I still have this wonderful tea and cookies to finish.",
+        "message":"My visit here is done. I'll take my leave soon...ish. I still have this wonderful tea and cookies to finish.",
         "replies":[
             {
                 "text":"Alright.",
@@ -6705,10 +6763,28 @@
                 "text":"I see, good luck with that.",
                 "nextPhraseID":"X"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":77
+            }
         ]
     },
     {
-        "id":"fey3_mayen"
+        "id":"fey3_mayen",
+        "message":"Hello, child. You look about the same age as my son Robinzo. There are few people for him to play with in our village, so I'd be grateful if you could visit our home while I'm working.",
+        "replies":[
+            {
+                "text":"Sure, I'll drop by.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Sorry, I have places to be.",
+                "nextPhraseID":"X"
+            }
+        ]
     },
     {
         "id":"fey3_well",
@@ -6754,6 +6830,17 @@
     {
         "id":"fey3_hartwig_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hartwig7",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":78
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"fey3_hartwig1",
@@ -6866,7 +6953,7 @@
     },
     {
         "id":"fey3_zecre0",
-        "message":"The beds you see here are not accommodations for travelers. During harvest season, not all the hired workers can return home in time, so they rest here for the night.",
+        "message":"Sorry, we don't provide accommodations for travelers. The beds here are for hired workers who come over during the harvest season.",
         "replies":[
             {
                 "text":"N",
@@ -6921,7 +7008,7 @@
     },
     {
         "id":"fey3_zecre5",
-        "message":"It's always been that new people move in with their ideas and this nonsense cult, trying to have a say in what we should believe and how we should live.",
+        "message":"It's always been that new people move in with their ideas and this nonsense cult and try to have a say in what we northerners should believe in and how we should live.",
         "replies":[
             {
                 "text":"N",
@@ -6931,7 +7018,7 @@
     },
     {
         "id":"fey3_zecre6",
-        "message":"We've long tolerated the presence of their temple in our magnificent city. It wasn't until a few years ago that Lord Geomyr's steward finally took action, first by transferring the temple to the Elytharan cult, which worships the goddess of light we've long revered here in the north.",
+        "message":"We've long tolerated the presence of their temple in our magnificent city. It wasn't until a few years ago that Lord Geomyr's steward finally took action by transferring the temple to the Elytharan cult, which worships the goddess of light we've long revered here in the north.",
         "replies":[
             {
                 "text":"N",
@@ -7000,11 +7087,64 @@
     },
     {
         "id":"fey3_hartwig",
-        "message":"So what was it that you wanted to ask, important enough not to knock on the door?"
+        "message":"So what was it that you wanted to ask, important enough not to knock on the door?",
+        "replies":[
+            {
+                "text":"Have you seen my brother Andor?",
+                "nextPhraseID":"fey3_hartwig2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What can you tell me about Lutfeld.",
+                "nextPhraseID":"fey3_hartwig4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd"
+                    }
+                ]
+            },
+            {
+                "text":"What were you discussing with that guest earlier?",
+                "nextPhraseID":"fey3_hartwig3"
+            }
+        ]
     },
     {
         "id":"fey3_hartwig1",
-        "message":"Don't be running around my home, child!"
+        "message":"Don't be running around my home, child!",
+        "replies":[
+            {
+                "text":"Have you seen my brother Andor?",
+                "nextPhraseID":"fey3_hartwig2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What can you tell me about Lutfeld?",
+                "nextPhraseID":"fey3_hartwig4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":77
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"fey3_mina",
@@ -7959,6 +8099,295 @@
                 "rewardType":"removeQuestProgress",
                 "rewardID":"fey3_nd",
                 "value":76
+            }
+        ]
+    },
+    {
+        "id":"fey3_orchardworker",
+        "message":"Hello. Aren't the fig trees beautiful?",
+        "replies":[
+            {
+                "text":"They sure are.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig2",
+        "message":"Hmm. [The elder strokes his beard.] No, I don't think I have. Is that all?",
+        "replies":[
+            {
+                "text":"What were you discussing with that guest earlier?",
+                "nextPhraseID":"fey3_hartwig3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":78,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What were you discussing with that guest earlier?",
+                "nextPhraseID":"fey3_hartwig10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":78
+                    }
+                ]
+            },
+            {
+                "text":"What can you tell me about Lutfeld?",
+                "nextPhraseID":"fey3_hartwig4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":78,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What can you tell me about Lutfeld?",
+                "nextPhraseID":"fey3_hartwig8",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":78
+                    }
+                ]
+            },
+            {
+                "text":"That's all I needed to ask. Bye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig3",
+        "message":"Matters a stranger shouldn't stick their nose into. Much less a child who wouldn't understand. Now hush! Go play somewhere else!",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":59
+            }
+        ]
+    },
+    {
+        "id":"fey3_melissa25",
+        "message":"I wouldn't say there has. Although, you look familiar...",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_melissa_selector1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig4",
+        "message":"Lutfeld, my dear home. We grow the best wheat in the whole kingdom and sustain Feygard itself.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hartwig5"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig5",
+        "message":"We're as Feygardian as those in the great city are. Matter of fact, my own daughter is a soldier. Aulowenn's her name.",
+        "replies":[
+            {
+                "text":"Aulowenn? I met her while she was on a mission. [Tell him the story.]",
+                "nextPhraseID":"fey3_hartwig6",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"lodar13_rest",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"[Lie.] Oh, huh. Aulowenn? I don't know anyone by that name.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"lodar13_rest",
+                        "value":31
+                    }
+                ]
+            },
+            {
+                "text":"I see, bye.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"lodar13_rest",
+                        "value":31,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig6",
+        "message":"My dear daughter is alive? You bring me good news! I thank you, here's a chocolate! [Dialog and replies need giveitem and requirements added post poisonland merge]",
+        "replies":[
+            {
+                "text":"It looks weird and lumpy. I haven't seen such candy before. ",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Wow, you have those here too?",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":78
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig7",
+        "message":"Hello, you are an esteemed guest here. Help yourself to as much tea and cookies as you want.",
+        "replies":[
+            {
+                "text":"Have you seen my brother Andor?",
+                "nextPhraseID":"fey3_hartwig2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What can you tell me about Lutfeld?",
+                "nextPhraseID":"fey3_hartwig8"
+            },
+            {
+                "text":"What were you discussing with that guest earlier?",
+                "nextPhraseID":"fey3_hartwig10"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":79
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig8",
+        "message":"Lutfeld, my dear home. We grow the best wheat in the whole kingdom and sustain Feygard itself.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hartwig9"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig9",
+        "message":"We're as Feygardian as those in the great city are. The soldier Aulowenn, whom you have met, is my daughter. I'm grateful to hear about her."
+    },
+    {
+        "id":"fey3_hartwig10",
+        "message":"You are a fine kid, one I can trust. You see, the city of Feygard has three great generals who have distinguished themselves through years of service to our great city. One of them is Sir Ahrensbach.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hartwig11"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hartwig11",
+        "message":"He requested some grain put aside for a contingent of his troops to use. I don't know why they need to move so sneakily, but I'm happy to oblige. He must have his reasons.",
+        "replies":[
+            {
+                "text":"I see, that is interesting to hear.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_tea_cookies",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_tea_cookies1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":79
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_tea_cookies1",
+        "message":"On the table is a teapot filled with warm herbal tea, along with some cookies.",
+        "replies":[
+            {
+                "text":"[Have a cup of tea.]",
+                "nextPhraseID":"fey3_tea_cookies2"
+            },
+            {
+                "text":"[Have some cookies.]",
+                "nextPhraseID":"fey3_tea_cookies3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_tea_cookies2",
+        "message":"You fill yourself a cup and drink it.",
+        "replies":[
+            {
+                "text":"Heartwarming.",
+                "nextPhraseID":"fey3_tea_cookies1"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"fey3_refreshment",
+                "value":15
+            }
+        ]
+    },
+    {
+        "id":"fey3_tea_cookies3",
+        "message":"You munch on some cookies.",
+        "replies":[
+            {
+                "text":"Yummy.",
+                "nextPhraseID":"fey3_tea_cookies1"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"food",
+                "value":15
             }
         ]
     }

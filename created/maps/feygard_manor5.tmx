@@ -264,7 +264,18 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Spawn">
+  <object name="fey3_servant2" type="spawn" x="192" y="128" width="96" height="64">
+   <properties>
+    <property name="spawngroup" value="fey3_servant2"/>
+   </properties>
+  </object>
+  <object name="fey3_orchardworker" type="spawn" x="64" y="32" width="96" height="96">
+   <properties>
+    <property name="spawngroup" value="fey3_orchardworker"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

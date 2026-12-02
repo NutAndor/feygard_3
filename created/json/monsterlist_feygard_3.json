@@ -489,7 +489,7 @@
     },
     {
         "id":"fey3_servant2",
-        "name":"Chateau ochard man",
+        "name":"Chateau ochard supervisor",
         "iconID":"monsters_ld_edit:27"
     },
     {
@@ -545,5 +545,11 @@
         "id":"fey3_armored_mina",
         "name":"Armored Mina",
         "iconID":"monsters_ld_edit:76"
+    },
+    {
+        "id":"fey3_orchardworker",
+        "name":"Chateau worker",
+        "iconID":"monsters_karvis2:1",
+        "phraseID":"fey3_orchardworker"
     }
 ]

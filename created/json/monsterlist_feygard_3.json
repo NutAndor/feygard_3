@@ -460,7 +460,8 @@
     {
         "id":"fey3_servant0",
         "name":"Jimothy",
-        "iconID":"monsters_ld_edit:9"
+        "iconID":"monsters_ld_edit:9",
+        "phraseID":"fey3_jimothy_selector"
     },
     {
         "id":"fey3_emerion",
@@ -485,7 +486,8 @@
     {
         "id":"fey3_servant1",
         "name":"Hektor",
-        "iconID":"monsters_ld1:28"
+        "iconID":"monsters_ld1:28",
+        "phraseID":"fey3_hektor_selector"
     },
     {
         "id":"fey3_servant2",
@@ -513,7 +515,8 @@
     {
         "id":"fey3_chateauguard",
         "name":"Chateau guard",
-        "iconID":"monsters_ld1:5"
+        "iconID":"monsters_ld1:5",
+        "phraseID":"fey3_chateauguard"
     },
     {
         "id":"fey3_basement_npc0",
@@ -523,7 +526,8 @@
     {
         "id":"fey3_butler",
         "name":"Alfonso",
-        "iconID":"monsters_fatboy73:22"
+        "iconID":"monsters_fatboy73:22",
+        "phraseID":"fey3_alfonso_selector"
     },
     {
         "id":"fey3_chateau_guard1",
@@ -551,5 +555,11 @@
         "name":"Chateau worker",
         "iconID":"monsters_karvis2:1",
         "phraseID":"fey3_orchardworker"
+    },
+    {
+        "id":"fey3_chateauguard_gate",
+        "name":"Chateau guard",
+        "iconID":"monsters_ld1:5",
+        "phraseID":"fey3_chateauguard_gate"
     }
 ]

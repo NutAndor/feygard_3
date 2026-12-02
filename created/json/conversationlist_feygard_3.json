@@ -7192,6 +7192,17 @@
         "id":"fey3_teremy_selector",
         "replies":[
             {
+                "nextPhraseID":"fey3_teremy4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":5,
+                        "negate":false
+                    }
+                ]
+            },
+            {
                 "text":"N",
                 "nextPhraseID":"fey3_teremy0"
             }
@@ -7199,7 +7210,7 @@
     },
     {
         "id":"fey3_teremy0",
-        "message":"With his back turned toward you, the man keeps arranging the wood in the fireplace.",
+        "message":"Without turning his back to you, the person speaks while continuing to work on the fireplace.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -7214,7 +7225,15 @@
         "switchToNPC":"fey3_servant",
         "replies":[
             {
-                
+                "text":"I didn't even say anything. Why so rude?",
+                "nextPhraseID":"fey3_teremy1"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":1
             }
         ]
     },
@@ -8241,7 +8260,7 @@
     },
     {
         "id":"fey3_hartwig6",
-        "message":"My dear daughter is alive? You bring me good news! I thank you, here's a chocolate! [Dialog and replies need giveitem and requirements added post poisonland merge]",
+        "message":"My dear daughter? You bring me good news! I thank you, here's a chocolate! [Dialog and replies need giveitem and requirements added post poisonland merge]",
         "replies":[
             {
                 "text":"It looks weird and lumpy. I haven't seen such candy before. ",
@@ -8390,5 +8409,159 @@
                 "value":15
             }
         ]
+    },
+    {
+        "id":"fey3_teremy1",
+        "message":"Oh! Sorry, kiddo. I didn\u2019t even look. I thought it was my brother Jimothy.",
+        "replies":[
+            {
+                "text":"Do you two not get along?",
+                "nextPhraseID":"fey3_teremy2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy2",
+        "message":"You could say so. Even though we're twins, we barely even speak to each other.",
+        "replies":[
+            {
+                "text":"I could speak with him for you.",
+                "nextPhraseID":"fey3_teremy3"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":5
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy3",
+        "message":"Eh? I don't need that. Let me work in peace.",
+        "replies":[
+            {
+                "text":"I'll go away then.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy4",
+        "message":"Hi, kiddo. You must be a guest if you're roaming freely. Don't mind me working here."
+    },
+    {
+        "id":"fey3_jimothy_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_jimothy"
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy",
+        "message":"Yawn, I slept in today. It's almost time for my duties around the chateau.",
+        "replies":[
+            {
+                "text":"I spoke with your brother Teremy. Do you two not get along?",
+                "nextPhraseID":"fey3_jimothy1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy1",
+        "message":"My brother? What of him? There's not much to discuss.",
+        "replies":[
+            {
+                "text":"You two are twins and shouldn't be fighting.",
+                "nextPhraseID":"fey3_jimothy0"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":10
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy0",
+        "message":"It's nothing as silly as a fight. Look, kid, I mean no ill, but you really know nothing about us. Go away.",
+        "replies":[
+            {
+                "text":"(So the sentiment goes both ways...)",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso",
+        "replies":[
+            {
+                "text":"What's wrong between the two twins working here at the chateau?",
+                "nextPhraseID":"fey3_alfonso1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso1",
+        "message":"So even a guest took notice of that. It really is improper of them...",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso2",
+        "message":"*Cough* Ahem. You should speak with Hektor, he had a bigger role in their training than I did.",
+        "replies":[
+            {
+                "text":"Where do I find Hektor?",
+                "nextPhraseID":"fey3_alfonso3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso3",
+        "message":"Hmm, I'm not certain. It's quite early in our schedule. I don't know what he might be up to.",
+        "replies":[
+            {
+                "text":"So no leads then. I'll find him somehow.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hektor_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hektor"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hektor"
+    },
+    {
+        "id":"fey3_chateauguard",
+        "message":""
+    },
+    {
+        "id":"fey3_chateauguard_gate"
     }
 ]

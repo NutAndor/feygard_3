@@ -45,5 +45,35 @@
                 }
             ]
         }
+    },
+    {
+        "id":"fey3_lizardman_gloves",
+        "iconID":"items_omi2:3",
+        "name":"Argentclaws",
+        "displaytype":"extraordinary",
+        "category":"hnd_mtl_li",
+        "description":"An artifact of the Redscale tribe of lizardmen, given to me as a sign of becoming their champion."
+    },
+    {
+        "id":"fey3_lizardman_sword",
+        "iconID":"items_misc_2:32",
+        "name":"Krahwrath",
+        "displaytype":"extraordinary",
+        "category":"ssword",
+        "description":"Taken from the body of the Redscale lizardmen's chieftain. A humongous creature, and the pair of shortswords, his formidable weapons."
+    },
+    {
+        "id":"fey3_deathmask",
+        "iconID":"items_newb:677",
+        "name":"Mask of undeath",
+        "displaytype":"rare"
+    },
+    {
+        "id":"fey3_weapon",
+        "iconID":"items_weapons_3:51",
+        "name":"Sword of the guardian",
+        "displaytype":"rare",
+        "category":"bsword",
+        "description":""
     }
 ]

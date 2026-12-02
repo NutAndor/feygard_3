@@ -12,5 +12,13 @@
                 "max":2
             }
         }
+    },
+    {
+        "id":"fey3_dualwield",
+        "iconID":"actorconditions_japozero:54",
+        "name":"Dual synergy",
+        "description":"The shortblade cannot be wielded effectively without its sibling. Together, they are unstoppable.",
+        "category":"mental",
+        "isStacking":1
     }
 ]

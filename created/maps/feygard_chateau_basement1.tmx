@@ -229,7 +229,7 @@
    eJy7Kc/AcHOIYGSAT54UfbgALjlS3IEP4NJHjLtIsY+csCVVLzb9tLSPGIArbMm1l5BaAPHKgdE=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="192" y="448" width="64" height="32">
    <properties>
     <property name="map" value="feygard_chateau_basement"/>

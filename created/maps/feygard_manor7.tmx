@@ -223,7 +223,7 @@
    eJy7KMZAErgoRhiTCsg1E12cGm4hZA81zMXmbmzixNpHiXtItZNYu5DNIEYPKX6gRryixykp+siND1xhTcgeXHbiUoOuHhufGEDIr9TMa8SkF3x2YRNHDw9sGABLuUy0
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="384">
    <properties>
     <property name="map" value="feygard_outside1"/>
@@ -249,7 +249,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_elvira" type="spawn" x="512" y="96" width="32" height="32">
    <properties>
     <property name="spawngroup" value="fey3_elvira"/>

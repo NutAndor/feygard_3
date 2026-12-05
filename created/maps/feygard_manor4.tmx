@@ -252,7 +252,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_chateauguard_gate" type="spawn" x="320" y="128" width="64" height="32">
    <properties>
     <property name="spawngroup" value="fey3_chateauguard_gate"/>

@@ -7192,6 +7192,7 @@
         "id":"fey3_teremy_selector",
         "replies":[
             {
+                "text":"N",
                 "nextPhraseID":"fey3_teremy4",
                 "requires":[
                     {
@@ -8449,7 +8450,36 @@
     },
     {
         "id":"fey3_teremy4",
-        "message":"Hi, kiddo. You must be a guest if you're roaming freely. Don't mind me working here."
+        "message":"Hi, kiddo. You must be a guest if you're roaming freely. Don't mind me working here.",
+        "replies":[
+            {
+                "text":"Alfonso told me to summon you to the library urgently.",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":36
+                    }
+                ]
+            },
+            {
+                "text":"I heard something from Hektor. Is it true you've been feeling a little overshadowed by Jimothy?",
+                "nextPhraseID":"fey3_teremy5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":36,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":20
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"fey3_jimothy_selector",
@@ -8465,8 +8495,36 @@
         "message":"Yawn, I slept in today. It's almost time for my duties around the chateau.",
         "replies":[
             {
+                "text":"I heard something from Hektor. Is it true things have become a little strained between you and Teremy since you've become more skilled than him?",
+                "nextPhraseID":"fey3_jimothy2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":35
+                    }
+                ]
+            },
+            {
                 "text":"I spoke with your brother Teremy. Do you two not get along?",
-                "nextPhraseID":"fey3_jimothy1"
+                "nextPhraseID":"fey3_jimothy1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"The sun's up in the sky, you better get going.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -8502,16 +8560,64 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_alfonso12",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":36
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso8",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":35
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":15
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_alfonso"
             }
         ]
     },
     {
         "id":"fey3_alfonso",
+        "message":"Hello, guest child. Feel free to watch over the works of art on this floor, the second floor is off-limits to strangers.",
         "replies":[
             {
-                "text":"What's wrong between the two twins working here at the chateau?",
-                "nextPhraseID":"fey3_alfonso1"
+                "text":"What's going on between the two twins working here at the Chateau?",
+                "nextPhraseID":"fey3_alfonso1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":10,
+                        "negate":false
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":15,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -8555,7 +8661,35 @@
         ]
     },
     {
-        "id":"fey3_hektor"
+        "id":"fey3_hektor",
+        "message":"Hello, kid! Came to take the heating job off my hands?",
+        "replies":[
+            {
+                "text":"What are you doing?",
+                "nextPhraseID":"fey3_hektor0"
+            },
+            {
+                "text":"Alfonso told me to speak with you to find out why the twins in the chateau don't get along.",
+                "nextPhraseID":"fey3_hektor1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Sorry gramps, I have my own work to do.",
+                "nextPhraseID":"X"
+            }
+        ]
     },
     {
         "id":"fey3_chateauguard",
@@ -8563,5 +8697,339 @@
     },
     {
         "id":"fey3_chateauguard_gate"
+    },
+    {
+        "id":"fey3_hektor1",
+        "message":"I've watched over those two boys ever since the day they moved into the Chateau for work. It's been a good number of years, eh? They're no longer simpletons, but vital caretakers of this house.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hektor2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hektor0",
+        "message":"Here at the Chateau, Lord Emerion receives many guests, and you never know who might be visiting. We keep the floors heated at all times because of that. I like reading on that stool over there, by the firelight.",
+        "replies":[
+            {
+                "text":"I see, that's interesting.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hektor2",
+        "message":"That is why seeing the two orphans who once depended on each other fight is a burden on my old heart. I know precisely the reason for their quarrel.",
+        "replies":[
+            {
+                "text":"What is it?",
+                "nextPhraseID":"fey3_hektor3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hektor3",
+        "message":"They knew nothing and had to train their skills from scratch. Though equal at the beginning, Jimothy became much more skilled, and I entrusted many vital tasks to him while Teremy was still green.",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_hektor4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hektor4",
+        "message":"Jimothy still leads in those tasks while Teremy works to assist him. I suppose he never lived that setback down.",
+        "replies":[
+            {
+                "text":"I'll try to amend that. It's a shame to see two siblings fight.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso4",
+        "message":"Guest child, have you found Hektor to ask him about the twins?",
+        "replies":[
+            {
+                "text":"I have. He told me Teremy has been having a hard time living in his brother's shadow.",
+                "nextPhraseID":"fey3_alfonso5"
+            },
+            {
+                "text":"Not yet.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso5",
+        "message":"Truth be told, I've noticed the slight disparity myself, though it's hardly apparent or of any importance to anyone unfamiliar with our personnel.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso5alt"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso6",
+        "message":"It's a bit impudent of us to butt into their matters but as it affects the harmony of the chateau we must see it to the end.",
+        "replies":[
+            {
+                "text":"What can we do?",
+                "nextPhraseID":"fey3_alfonso7"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso7",
+        "message":"I have a plan in mind, but before that, you should confirm Hektor's words with the two.",
+        "replies":[
+            {
+                "text":"Alright, I'll do so.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":35
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso5alt",
+        "message":"I suppose Teremy, and perhaps Jimothy too, place more weight on how others perceive their disparity than on what it really amounts to.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso6"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy5",
+        "message":"You asked Gramps? What can I say? You raised the question, and I'll answer. It is true.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy6"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy6",
+        "message":"How can I not, when we've worked shoulder by shoulder, and yet he's the one who has a talent for it?",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_teremy7"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso8",
+        "message":"Guest child, have you spoken with Teremy and Jimothy to confirm Hektor's words?",
+        "replies":[
+            {
+                "text":"I've spoken with both.",
+                "nextPhraseID":"fey3_alfonso9",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":25
+                    }
+                ]
+            },
+            {
+                "text":"I haven't spoken with Either, I'll be right back.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":25,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've spoken with Jimothy but I have yet to speak with Teremy.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":25,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've spoken with Teremy but I have yet to speak with Jimothy.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":25,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso9",
+        "message":"Great, and what did they have to say?",
+        "replies":[
+            {
+                "text":"In short... [Tell him about the twins.]",
+                "nextPhraseID":"fey3_alfonso10"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy7",
+        "message":"Jimothy; the lover and empath. That's what they call him in Feygard.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy8"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy8",
+        "message":"He likes it and has no regard for me, when all the others admire him that much.",
+        "replies":[
+            {
+                "text":"I see, thanks for telling me.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":25
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy2",
+        "message":"You really went and got gramps involved... I was hoping he wouldn't hear of it.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_jimothy3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy3",
+        "message":"It's true. But Teremy is acting like a child. So what if I'm better at certain tasks than he is? All he has to do is follow in my footsteps.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_jimothy4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy4",
+        "message":"Meanwhile, it would take me years of training to reach his strength and skill with weapons.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_jimothy5"
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy5",
+        "message":"The other day he caught some intruders snooping around the back gate and restrained both, all by himself! My brother's amazing, isn't he?",
+        "replies":[
+            {
+                "text":"I see, thanks for telling me.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"The back gate? Sounds familiar.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":30
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso10",
+        "message":"My plan is a perfect fit, then. Great! I'll call Jimothy for some work in the library, and you go summon Teremy. He should still have work to finish, so you'll make it in time.",
+        "replies":[
+            {
+                "text":"No problem, but what for?",
+                "nextPhraseID":"fey3_alfonso11"
+            },
+            {
+                "text":"Alright, I'll do as you say.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":36
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso11",
+        "message":"It's alright, guest child. %playername, I suppose. Just do as I say.",
+        "replies":[
+            {
+                "text":"Alright, I'll do as you say.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso12",
+        "message":"I'll be in the library, remember. You go and summon Teremy there in the meantime."
     }
 ]

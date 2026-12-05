@@ -225,7 +225,7 @@
    eJy7Kc/AcHMIYHQAEyNWLTZxbHLEuIEU84jRgwsQExbY5AEAkEmh
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="south" type="mapchange" x="160" y="256" width="96" height="32">
    <properties>
     <property name="map" value="feygard_chateau_rightwing"/>
@@ -233,7 +233,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="2" name="fey3_servant" type="spawn" x="160" y="96" width="64" height="32">
    <properties>
     <property name="spawngroup" value="fey3_servant"/>

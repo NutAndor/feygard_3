@@ -226,7 +226,7 @@
    eJy7Kc/AcJOOGASIlSMFkKMHn1twuQ+mBwDBuDFp
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="320" y="160" width="64" height="32">
    <properties>
     <property name="map" value="feygard_chateau_rightwing4"/>

@@ -223,7 +223,7 @@
    eJy1kl0KgDAMg3eK3f9Ku5H6IMyQzjTrAgVZm68/OHpr445Ho39jfnuFeeaLwtGKpfZ1PMpuu0IGm7VS2Xupt8F92NwOn/krdsN5T94ny1fqXL5a69w4U4/5P634rrdCJ9mVYv9W9B3lIq7SG/msl+JV59/hY/4CllvEtw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="128" width="32" height="384">
    <properties>
     <property name="map" value="feygard_manor7"/>
@@ -291,7 +291,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_chateauguard_1" type="spawn" x="64" y="352" width="64" height="64">
    <properties>
     <property name="spawngroup" value="fey3_chateauguard"/>

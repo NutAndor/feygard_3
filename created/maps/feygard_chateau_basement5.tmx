@@ -223,7 +223,7 @@
    eJy7Kc/AcHOIYGSAjU+sGDpAFiPWPmLdQGtAblgCANntRMk=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="224" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_basement1"/>
@@ -243,7 +243,7 @@
     <property name="spawngroup" value="fey3_basement_npc0"/>
    </properties>
   </object>
-  <object name="fey3_chateau_guard1" type="spawn" x="192" y="224" width="128" height="32">
+  <object name="fey3_chateau_guard1" type="spawn" x="288" y="224" width="96" height="32">
    <properties>
     <property name="spawngroup" value="fey3_chateau_guard1"/>
    </properties>

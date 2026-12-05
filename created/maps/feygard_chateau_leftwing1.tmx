@@ -226,7 +226,7 @@
    eJy7Kc/AcJMAhgFC6kayfnR5ZD66fmxqyQHYzCdHPyUYAO1qYtE=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="door2" type="mapchange" x="192" y="160" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_leftwing6"/>

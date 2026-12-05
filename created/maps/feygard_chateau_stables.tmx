@@ -223,7 +223,7 @@
    eJy7Kc/AcHMAMQgQIw8D2PTg4iOLo+vHpgcXwGcPujpCZhBrJy49xGAAWYRMiQ==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="outside" type="mapchange" x="192" y="64" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_emerion"/>
@@ -231,7 +231,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="feygard3_horse" type="spawn" x="32" y="96" width="32" height="64">
    <properties>
     <property name="spawngroup" value="feygard3_horse"/>

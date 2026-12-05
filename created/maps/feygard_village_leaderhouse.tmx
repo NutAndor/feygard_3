@@ -226,7 +226,7 @@
    eJxjYKAeeC1PmvioORDwi0RzSFVPSwAAnM0LjQ==
   </data>
  </layer>
- <layer id="6" name="Walkable" width="18" height="8">
+ <layer id="6" name="Walkable" width="18" height="8" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7Kc/AcHMEYnSALoeLj02OEMCnFpdbsOkj1V5C7iEmfAipAwDlpV/p
   </data>
@@ -244,7 +244,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="3" name="fey3_lutfeld_leader" type="spawn" x="256" y="96" width="96" height="32">
    <properties>
     <property name="spawngroup" value="fey3_lutfeld_leader"/>
@@ -256,7 +256,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys">
+ <objectgroup id="9" name="Keys" visible="0">
   <object id="5" name="private_room" type="key" x="192" y="192" width="32" height="32">
    <properties>
     <property name="phrase" value="fey3_lockedroom"/>

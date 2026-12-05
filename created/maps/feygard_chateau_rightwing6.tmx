@@ -222,7 +222,7 @@
    eJy7Kc/AcJOOGAaIVYcOCJmFSw0uc/ABXO5CFwMA7uU2QQ==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="door" type="mapchange" x="128" y="256" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_rightwing3"/>
@@ -230,7 +230,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="2" name="fey3_emerion" type="spawn" x="128" y="128" width="64" height="32">
    <properties>
     <property name="spawngroup" value="fey3_emerion"/>

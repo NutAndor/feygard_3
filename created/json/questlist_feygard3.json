@@ -310,6 +310,14 @@
             {
                 "progress":79,
                 "logText":"79=allowed to eat cookies from the table"
+            },
+            {
+                "progress":80,
+                "logText":"80=eaves dropping"
+            },
+            {
+                "progress":81,
+                "logText":"81=access into the manor via main gate"
             }
         ]
     },

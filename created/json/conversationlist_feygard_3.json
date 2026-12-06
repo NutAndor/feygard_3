@@ -7193,6 +7193,28 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_teremy11",
+                "requires":[
+                    {
+                        "requireType":"timerElapsed",
+                        "requireID":"fey3_teremy",
+                        "value":3
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_teremy4",
                 "requires":[
                     {
@@ -8697,7 +8719,18 @@
         "message":""
     },
     {
-        "id":"fey3_chateauguard_gate"
+        "id":"fey3_chateauguard_gate",
+        "message":"Entry is prohibited.",
+        "replies":[
+            {
+                "text":"What's there?",
+                "nextPhraseID":"fey3_chateauguard_gate1"
+            },
+            {
+                "text":"How can I be allowed to enter?",
+                "nextPhraseID":"fey3_chateauguard_gate1"
+            }
+        ]
     },
     {
         "id":"fey3_hektor1",
@@ -9034,6 +9067,124 @@
         "message":"I'll be in the library, remember. You go and summon Teremy there in the meantime."
     },
     {
-        "id":"fey3_teremy9"
+        "id":"fey3_teremy9",
+        "message":"Library cleaning isn't as pressing as preparing the fireplace. I'll go after I'm done setting the firewood.",
+        "replies":[
+            {
+                "text":"OK, I'll wait.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":40
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":80
+            },
+            {
+                "rewardType":"createTimer",
+                "rewardID":"fey3_teremy"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_butler",
+                "mapName":"feygard_chateau_main"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_butler",
+                "mapName":"feygard_chateau_leftwing5"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_butler",
+                "mapName":"feygard_chateau_rightwing1"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_servant0",
+                "mapName":"feygard_chateau_rightwing1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy10",
+        "message":"Why are you watching over me, kiddo? The more you distract me, the longer it'll take me to go."
+    },
+    {
+        "id":"fey3_teremy11",
+        "message":"The work is finished. I don't know why Alfonso had you summon me instead of coming to me directly. I trust this isn't some sort of joke.",
+        "replies":[
+            {
+                "text":"Don't worry let's just go.",
+                "nextPhraseID":"fey3_teremy12"
+            }
+        ]
+    },
+    {
+        "id":"fey3_eavesdropping",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_eavesdropping1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":40
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_eavesdropping1",
+        "message":"Jimothy and Alfonso are working inside. I shouldn't disturb them."
+    },
+    {
+        "id":"fey3_teremy12",
+        "message":"Teremy leaves heading toward the library. I should get going after him.",
+        "switchToNPC":"none",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":44
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_servant",
+                "mapName":"feygard_chateau_rightwing2"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"teremy1",
+                "mapName":"feygard_chateau_rightwing1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_dinner_fireplace"
+    },
+    {
+        "id":"fey3_basement_fireplace"
+    },
+    {
+        "id":"fey3_office_fireplace"
+    },
+    {
+        "id":"fey3_chateauguard_gate1",
+        "message":"Before you is the Chateau of Lord Emerion of House ####. Only visitors may enter.",
+        "replies":[
+            {
+                "text":"Oh I see.",
+                "nextPhraseID":"X"
+            }
+        ]
     }
 ]

@@ -148,7 +148,11 @@
             },
             {
                 "progress":40,
-                "logText":"I told Teremy he was being summoned to the library urgently, and he dropped the work he was doing and left. I should go after him."
+                "logText":"I told Teremy he was being summoned to the library urgently, he said he will after he's done with the work"
+            },
+            {
+                "progress":44,
+                "logText":"Teremy finished the work he was doing and left, I should go after him."
             },
             {
                 "progress":45,

@@ -8454,6 +8454,7 @@
         "replies":[
             {
                 "text":"Alfonso told me to summon you to the library urgently.",
+                "nextPhraseID":"fey3_teremy9",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -8463,7 +8464,7 @@
                 ]
             },
             {
-                "text":"I heard something from Hektor. Is it true you've been feeling a little overshadowed by Jimothy?",
+                "text":"I talked with Hektor. Is it true you've been feeling a little overshadowed by Jimothy?",
                 "nextPhraseID":"fey3_teremy5",
                 "requires":[
                     {
@@ -8495,7 +8496,7 @@
         "message":"Yawn, I slept in today. It's almost time for my duties around the chateau.",
         "replies":[
             {
-                "text":"I heard something from Hektor. Is it true things have become a little strained between you and Teremy since you've become more skilled than him?",
+                "text":"I talked with Hektor. Is it true things have become a little strained between you and Teremy ever since you became more skilled than him?",
                 "nextPhraseID":"fey3_jimothy2",
                 "requires":[
                     {
@@ -9031,5 +9032,8 @@
     {
         "id":"fey3_alfonso12",
         "message":"I'll be in the library, remember. You go and summon Teremy there in the meantime."
+    },
+    {
+        "id":"fey3_teremy9"
     }
 ]

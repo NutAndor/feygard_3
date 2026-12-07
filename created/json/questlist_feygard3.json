@@ -318,6 +318,18 @@
             {
                 "progress":81,
                 "logText":"81=access into the manor via main gate"
+            },
+            {
+                "progress":82,
+                "logText":"82=interacts with gate from inside"
+            },
+            {
+                "progress":83,
+                "logText":"83=interacts with orchard gate from inside"
+            },
+            {
+                "progress":84,
+                "logText":"84=acess to the manor via orchard gate"
             }
         ]
     },

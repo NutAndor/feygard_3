@@ -226,7 +226,7 @@
    eJztVMkNwCAMY4ruv1I36oMPiuILeDZSJWiCcQ48xrT3mR9ad77qR+fqGWYqXt3fxSlejFvnV/ycfVITlMO6TrC6+5P+JP9TLm5vkE/1mdVtpzeK6403oHJA+XSYqal+s/xUTboYhZG8W8RXmTM36ryTQ7f+7Z6d6GKq+2uMwnLny71vVxfc+jC+LN6xOvspp4qDMGseCC/RavZulT6i+aq+VH9PNR5x+gBbkMsI
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="west1" type="mapchange" x="0" y="64" width="32" height="160">
    <properties>
     <property name="map" value="feygard_chateau_emerion"/>
@@ -263,6 +263,16 @@
     <property name="place" value="north2"/>
    </properties>
   </object>
+  <object name="fey3_gate" type="script" x="224" y="192" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="fey3_gate_remove" type="script" x="192" y="160" width="96" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup name="Spawn" visible="0">
   <object name="fey3_servant2" type="spawn" x="192" y="128" width="96" height="64">
@@ -276,6 +286,15 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Keys">
+  <object name="gate" type="key" x="224" y="224" width="32" height="32">
+   <properties>
+    <property name="phrase" value="fey3_orchard_selector"/>
+    <property name="requireId" value="fey3_nd"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="77"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Replace" visible="0"/>
 </map>

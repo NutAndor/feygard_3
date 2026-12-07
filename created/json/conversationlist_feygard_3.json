@@ -7193,6 +7193,28 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_teremy14",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy13",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":44
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_teremy11",
                 "requires":[
                     {
@@ -8716,7 +8738,23 @@
     },
     {
         "id":"fey3_chateauguard",
-        "message":""
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_chateauguard_approve",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_chateauguard_disapprove"
+            }
+        ]
     },
     {
         "id":"fey3_chateauguard_gate",
@@ -9131,6 +9169,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_eavesdropping2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":44
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_eavesdropping1",
                 "requires":[
                     {
@@ -9179,12 +9228,281 @@
     },
     {
         "id":"fey3_chateauguard_gate1",
-        "message":"Before you is the Chateau of Lord Emerion of House ####. Only visitors may enter.",
+        "message":"Before you is the Chateau of Lord Emerion, nobleman of House ####. Only visitors may enter.",
         "replies":[
             {
                 "text":"Oh I see.",
                 "nextPhraseID":"X"
             }
         ]
+    },
+    {
+        "id":"fey3_chateauguard_gate_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_chateauguard_gate3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":81
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_chateauguard_gate2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":82
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_chateauguard_gate"
+            }
+        ]
+    },
+    {
+        "id":"fey3_chateauguard_gate2",
+        "message":"Apologies, I was not aware we had visitors. I\u2019ve unlocked the gates now.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":81
+            }
+        ]
+    },
+    {
+        "id":"fey3_gate",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":82
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":83
+            }
+        ]
+    },
+    {
+        "id":"fey3_gate_remove",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":82
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":83
+            }
+        ]
+    },
+    {
+        "id":"fey3_gate_pass",
+        "message":"You open the gate and pass through."
+    },
+    {
+        "id":"fey3_chateauguard_gate3",
+        "message":"Hello, esteemed guest. Entry is permitted at any time."
+    },
+    {
+        "id":"fey3_tarasten_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_taras0"
+            }
+        ]
+    },
+    {
+        "id":"fey3_taras",
+        "message":"Argh, not this. Not this either...",
+        "switchToNPC":"fey3_poet",
+        "replies":[
+            {
+                "text":"Hello, what are you doing over here?",
+                "nextPhraseID":"fey3_taras1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_taras1",
+        "message":"Hello child, I am the great poet, Tarasten of Feygard. I've retreated to this quiet village to seek a bit of inspiration for my writing.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_taras2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_taras0",
+        "message":"The person before you is holding a quill beside a piece of paper and seems deep in thought",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_taras"
+            }
+        ]
+    },
+    {
+        "id":"fey3_taras2",
+        "message":"I'm in a bit of a slump chasing my next great work. This paper longs to be turned into a work of art.",
+        "replies":[
+            {
+                "text":"Good luck with it.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"You do that, I'll be searching for my brother.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_orchard_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_orchard_gate1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":83
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_orchard_gate"
+            }
+        ]
+    },
+    {
+        "id":"fey3_orchard_gate",
+        "message":"Whose there messing at the gates?",
+        "replies":[
+            {
+                "text":"Oops, I better get out of here.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_orchard_gate1",
+        "message":"Hey kid, the gate is locked. We don't need firewood now.",
+        "switchToNPC":"fey3_servant2",
+        "replies":[
+            {
+                "text":"If you say so.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_chateauguard_approve",
+        "message":"[The guard looks at you approvingly.]"
+    },
+    {
+        "id":"fey3_chateauguard_disapprove",
+        "message":"[The guard looks at you dissaprovingly.]"
+    },
+    {
+        "id":"fey3_door",
+        "message":"Halt! assistant servants should be using the side door.",
+        "switchToNPC":"fey3_chateauguard",
+        "replies":[
+            {
+                "text":"But...",
+                "nextPhraseID":"fey3_door1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_door1",
+        "message":"Assistant servants should be using the side door.",
+        "replies":[
+            {
+                "text":"OK.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_door0",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":85
+            }
+        ]
+    },
+    {
+        "id":"fey3_stair_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_stair1"
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_stair2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_stair1",
+        "message":"That place is off-limits, guest child.",
+        "switchToNPC":"fey3_butler"
+    },
+    {
+        "id":"fey3_stair2",
+        "message":"I shouldn't go here even if Alfonso is gone. He's waiting with Jimothy in the library.",
+        "switchToNPC":"none"
+    },
+    {
+        "id":"fey3_door2",
+        "message":"I should avoid using the main door while my presence is still unwelcome."
+    },
+    {
+        "id":"fey3_teremy13",
+        "message":"Why did you bring me here? Jimothy is in there! Alfonso should know I do my chores alone.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy15"
+            }
+        ]
+    },
+    {
+        "id":"fey3_eavesdropping2",
+        "message":"Hey, hold on, I hear someone else other than Alfonso.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy13"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy14",
+        "message":"Shh, $playername. Don't make much noise."
+    },
+    {
+        "id":"fey3_teremy15"
     }
 ]

@@ -349,7 +349,8 @@
     {
         "id":"fey3_poet",
         "name":"Tarasten",
-        "iconID":"monsters_ld_edit:75"
+        "iconID":"monsters_ld_edit:75",
+        "phraseID":"fey3_tarasten_selector"
     },
     {
         "id":"fey3_goat",
@@ -560,6 +561,6 @@
         "id":"fey3_chateauguard_gate",
         "name":"Chateau guard",
         "iconID":"monsters_ld1:5",
-        "phraseID":"fey3_chateauguard_gate"
+        "phraseID":"fey3_chateauguard_gate_selector"
     }
 ]

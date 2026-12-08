@@ -7193,6 +7193,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_teremy26",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_teremy14",
                 "requires":[
                     {
@@ -8531,6 +8542,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_jimothy6",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_jimothy"
             }
         ]
@@ -8603,6 +8625,28 @@
     {
         "id":"fey3_alfonso_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso0",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_alfonso13",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":50
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"fey3_alfonso12",
@@ -9156,7 +9200,7 @@
     },
     {
         "id":"fey3_teremy11",
-        "message":"The work is finished. I don't know why Alfonso had you summon me instead of coming to me directly. I trust this isn't some sort of joke.",
+        "message":"I trust this isn't some sort of joke. I don't know why Alfonso had you summon me instead of coming to me directly. ",
         "replies":[
             {
                 "text":"Don't worry let's just go.",
@@ -9167,6 +9211,28 @@
     {
         "id":"fey3_eavesdropping",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy23",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy15",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":45
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"fey3_eavesdropping2",
@@ -9327,7 +9393,7 @@
     },
     {
         "id":"fey3_taras",
-        "message":"Argh, not this. Not this either...",
+        "message":"Argh, not this! Not this either...",
         "switchToNPC":"fey3_poet",
         "replies":[
             {
@@ -9338,7 +9404,7 @@
     },
     {
         "id":"fey3_taras1",
-        "message":"Hello child, I am the great poet, Tarasten of Feygard. I've retreated to this quiet village to seek a bit of inspiration for my writing.",
+        "message":"Hello child, I am the great poet, Tarasten of Feygard. I've retreated to this quiet village to seek some inspiration for my writing.",
         "replies":[
             {
                 "text":"N",
@@ -9348,7 +9414,7 @@
     },
     {
         "id":"fey3_taras0",
-        "message":"The person before you is holding a quill beside a piece of paper and seems deep in thought",
+        "message":"The person before you is holding a quill and seems deep in thought.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -9359,7 +9425,7 @@
     },
     {
         "id":"fey3_taras2",
-        "message":"I'm in a bit of a slump chasing my next great work. This paper longs to be turned into a work of art.",
+        "message":"I'm in a bit of a slump chasing my next great work. This paper longs to be turned into a work of art, but I can't even write the first word!",
         "replies":[
             {
                 "text":"Good luck with it.",
@@ -9491,6 +9557,7 @@
     {
         "id":"fey3_eavesdropping2",
         "message":"Hey, hold on, I hear someone else other than Alfonso.",
+        "switchToNPC":"fey3_servant",
         "replies":[
             {
                 "text":"N",
@@ -9503,6 +9570,434 @@
         "message":"Shh, $playername. Don't make much noise."
     },
     {
-        "id":"fey3_teremy15"
+        "id":"fey3_teremy15",
+        "message":"Hmm? Alfonso did you hear that?",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy16"
+            }
+        ]
+    },
+    {
+        "id":"fey3_spawn_lutarc",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_spawn_lutarc1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":85,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"stn_colonel",
+                        "value":190
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_sidedoor",
+        "message":"Hold on, roaming kid, you're not a servant. Neither do you look like a guest. You can't go in there.",
+        "switchToNPC":"fey3_chateauguard",
+        "replies":[
+            {
+                "text":"Lady Elvira sent me to the kitchen to fetch some cookies.",
+                "nextPhraseID":"fey3_sidedoor1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":86
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_sidedoor1",
+        "message":"Alright, go on in.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":87
+            }
+        ]
+    },
+    {
+        "id":"fey3_spawn_lutarc1",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":85
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_lutarc",
+                "mapName":"feygard_manor7"
+            }
+        ]
+    },
+    {
+        "id":"fey3_alfonso0",
+        "message":"Hello, $playername. Feel free to traverse the Chateau as much as you want. We maintain it for the sake of guests like you."
+    },
+    {
+        "id":"fey3_alfonso13",
+        "message":"We can't do much, $playername. Now it's up to them to make up."
+    },
+    {
+        "id":"fey3_teremy16",
+        "message":"[Whispering] Shh, $playername. We can't make a sound moving, it will echo on the marble floors.",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy17"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy17",
+        "message":"Better focus on the work, Jimothy. I haven't heard a sound.",
+        "switchToNPC":"fey3_butler",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy18"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy18",
+        "message":"Right, must have been the wind.",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy19"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy19",
+        "message":"Now would be a good time to ask, though. I haven't heard the details about yesterday's intruders.",
+        "switchToNPC":"fey3_butler",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy20"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":45
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy20",
+        "message":"By the time I heard the sounds and went to the back gate with a guard, Teremy was almost done with them, all by himself. Right now, they should be rotting in a cell in the dungeon.",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy21"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy21",
+        "message":"Teremy did so by himself?",
+        "switchToNPC":"fey3_butler",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy22"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy22",
+        "message":"Yes, the way he moved was nothing short of marvelous! He parried the blade and had the clown slam into his friend.",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy23"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy23",
+        "message":"And then he subdued them more swiftly than I have ever seen anyone do. My brother is amazing, isn't he?",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy24"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":50
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy24",
+        "message":"Teremy, unmindful of our previous eavesdropping, made his way into the library after hearing his brother speak.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_teremy25"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":80
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":88
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy25",
+        "message":"That's not true at all!",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"[I should go in after Teremy.]",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo",
+        "message":"That's not true at all!",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo1",
+        "message":"Eh? Teremy? What are you doing here?",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo2",
+        "message":"It wasn't amazing as you said it was!",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo3",
+        "message":"What are you talking about? Such mastery over the sword would take someone 30 years to reach!",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo4",
+        "message":"That's how it felt to me when I tried repeating those moves.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo5"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo5",
+        "message":"You're already so skilled! Why would you need to learn something so useless as sword fighting on top of that?",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo6"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo6",
+        "message":"Useless? It's way more impressive than what I'm doing. You're already talented enough!",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo7"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo7",
+        "message":"I thought you were being condescending about it this whole time, Jimothy.",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo8"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":89
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo8",
+        "message":"And I thought you're being greedy, Teremy.",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo9"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo9",
+        "message":"Haha.",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo10"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo10",
+        "message":"Hahaha.",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo11"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo11",
+        "message":"I take it you two have made up? Good grief.",
+        "switchToNPC":"fey3_butler",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo12"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo12",
+        "message":"Thanks for setting this up, $playername. I was not aware of my mistaken perspective on things. I'll finish the cleaning with my brother now.",
+        "switchToNPC":"fey3_servant",
+        "replies":[
+            {
+                "text":"It was all Alfonso's doing, but I'm glad you two made up.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":55
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":88
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_butler",
+                "mapName":"feygard_chateau_rightwing1"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_butler",
+                "mapName":"feygard_chateau_main"
+            }
+        ]
+    },
+    {
+        "id":"fey3_twinconvo0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo7",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":89
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_twinconvo"
+            }
+        ]
+    },
+    {
+        "id":"fey3_teremy26",
+        "message":"Thanks for setting this up, $playername. I was not aware of my mistaken perspective on things. I'll finish the cleaning with my brother now.",
+        "replies":[
+            {
+                "text":"It was all Alfonso's doing, but I'm glad you two made up.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_jimothy6",
+        "message":"Sorry for dismissing you initially, $playername. I really wasn't aware of the core of the issue until now.",
+        "replies":[
+            {
+                "text":"I'm glad you two brothers made up.",
+                "nextPhraseID":"X"
+            }
+        ]
     }
 ]

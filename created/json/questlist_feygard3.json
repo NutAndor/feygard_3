@@ -330,6 +330,26 @@
             {
                 "progress":84,
                 "logText":"84=acess to the manor via orchard gate"
+            },
+            {
+                "progress":85,
+                "logText":"85=lutarc spawned"
+            },
+            {
+                "progress":86,
+                "logText":"86=sent by elvira to the kitchen."
+            },
+            {
+                "progress":87,
+                "logText":"87=allowed to enter the sidedoor"
+            },
+            {
+                "progress":88,
+                "logText":"88=twins's conversation"
+            },
+            {
+                "progress":89,
+                "logText":"89=brotherly feud checkpoint"
             }
         ]
     },

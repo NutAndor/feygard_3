@@ -455,6 +455,7 @@
         "id":"fey3_servant",
         "name":"Teremy",
         "iconID":"monsters_ld1:84",
+        "movementAggressionType":"none",
         "horizontalFlipChance":100,
         "phraseID":"fey3_teremy_selector"
     },
@@ -492,7 +493,7 @@
     },
     {
         "id":"fey3_servant2",
-        "name":"Chateau ochard supervisor",
+        "name":"Davihdien",
         "iconID":"monsters_ld_edit:27"
     },
     {
@@ -562,5 +563,10 @@
         "name":"Chateau guard",
         "iconID":"monsters_ld1:5",
         "phraseID":"fey3_chateauguard_gate_selector"
+    },
+    {
+        "id":"fey3_lutarc",
+        "name":"Colonel Lutarc",
+        "iconID":"monsters_rltiles2:37"
     }
 ]

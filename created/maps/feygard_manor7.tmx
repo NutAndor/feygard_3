@@ -223,7 +223,7 @@
    eJy7KMZAErgoRhiTCsg1E12cGm4hZA81zMXmbmzixNpHiXtItZNYu5DNIEYPKX6gRryixykp+siND1xhTcgeXHbiUoOuHhufGEDIr9TMa8SkF3x2YRNHDw9sGABLuUy0
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="384">
    <properties>
     <property name="map" value="feygard_outside1"/>
@@ -248,11 +248,22 @@
     <property name="place" value="south"/>
    </properties>
   </object>
+  <object name="brightport_null" type="script" x="576" y="160" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="fey3_elvira" type="spawn" x="512" y="96" width="32" height="32">
    <properties>
     <property name="spawngroup" value="fey3_elvira"/>
+   </properties>
+  </object>
+  <object name="fey3_lutarc" type="spawn" x="544" y="128" width="64" height="64">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="fey3_lutarc"/>
    </properties>
   </object>
  </objectgroup>

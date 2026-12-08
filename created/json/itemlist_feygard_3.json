@@ -64,9 +64,11 @@
     },
     {
         "id":"fey3_deathmask",
-        "iconID":"items_newb:677",
+        "iconID":"items_newb:627",
         "name":"Mask of undeath",
-        "displaytype":"rare"
+        "displaytype":"rare",
+        "category":"hd_lthr",
+        "description":"An eerie mask that grants the wearer blood-sucking abilities."
     },
     {
         "id":"fey3_weapon",

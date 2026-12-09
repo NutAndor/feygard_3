@@ -478,12 +478,14 @@
     {
         "id":"fey3_chateau_cook",
         "name":"Ella",
-        "iconID":"monsters_fatboy73:22"
+        "iconID":"monsters_fatboy73:22",
+        "phraseID":"fey3_ella_selector"
     },
     {
         "id":"fey3_chateau_cook1",
         "name":"Hugo",
-        "iconID":"monsters_fatboy73:22"
+        "iconID":"monsters_fatboy73:22",
+        "phraseID":"fey3_hugo_selector"
     },
     {
         "id":"fey3_servant1",
@@ -506,7 +508,8 @@
         "id":"fey3_elvira",
         "name":"Lady Elvira",
         "iconID":"monsters_ld1:225",
-        "horizontalFlipChance":100
+        "horizontalFlipChance":100,
+        "phraseID":"fey3_elvira_selector"
     },
     {
         "id":"fey3_imprisoned",
@@ -567,6 +570,7 @@
     {
         "id":"fey3_lutarc",
         "name":"Colonel Lutarc",
-        "iconID":"monsters_rltiles2:37"
+        "iconID":"monsters_rltiles2:37",
+        "phraseID":"fey3_lutarc_selector"
     }
 ]

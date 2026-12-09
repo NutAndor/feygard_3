@@ -12,18 +12,6 @@
                 "logText":"10=Left gate guard went east"
             },
             {
-                "progress":100,
-                "logText":"100=Pump: water off"
-            },
-            {
-                "progress":101,
-                "logText":"101=In escalator"
-            },
-            {
-                "progress":102,
-                "logText":"102=Pump entry free"
-            },
-            {
                 "progress":2,
                 "logText":"2=Owns merchant's pass."
             },
@@ -350,6 +338,63 @@
             {
                 "progress":89,
                 "logText":"89=brotherly feud checkpoint"
+            },
+            {
+                "progress":90,
+                "logText":"90=gave Elvira cookies"
+            },
+            {
+                "progress":91,
+                "logText":"91=received cookies"
+            },
+            {
+                "progress":92,
+                "logText":"92=sent after potatoes"
+            },
+            {
+                "progress":93,
+                "logText":"93=got sack of potatoes"
+            },
+            {
+                "progress":94,
+                "logText":"94=allowed to clean potatoes"
+            },
+            {
+                "progress":95,
+                "logText":"95=cleaned all potatoes",
+                "rewardExperience":15000
+            },
+            {
+                "progress":96,
+                "logText":"96=potato strip 1 peeled 1"
+            },
+            {
+                "progress":97,
+                "logText":"96=potato strip 1 peeled 2"
+            },
+            {
+                "progress":98,
+                "logText":"98=potato strip 2 peeled 1"
+            },
+            {
+                "progress":99,
+                "logText":"99=potato strip 2 peeled 2"
+            },
+            {
+                "progress":100,
+                "logText":"100=potato strip 3 peeled 1"
+            },
+            {
+                "progress":101,
+                "logText":"101=potato strip 3 peeled 2"
+            },
+            {
+                "progress":102,
+                "logText":"102=potato strip 4 peeled 1"
+            },
+            {
+                "progress":103,
+                "logText":"103=potato strip 4 peeled 2"
             }
         ]
     },

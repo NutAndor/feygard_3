@@ -77,5 +77,31 @@
         "displaytype":"rare",
         "category":"bsword",
         "description":""
+    },
+    {
+        "id":"fey3_cookie",
+        "iconID":"items_newb:840",
+        "name":"Cookie",
+        "displaytype":"ordinary",
+        "category":"food",
+        "description":"A delicious little cookie, famously known as \u2018Mini Feydelights.'",
+        "useEffect":{
+            "conditionsSource":[
+                {
+                    "condition":"food",
+                    "magnitude":4,
+                    "duration":6,
+                    "chance":"100"
+                }
+            ]
+        }
+    },
+    {
+        "id":"fey3_sack",
+        "iconID":"items_japozero:447",
+        "name":"Sackful of potatoes",
+        "displaytype":"quest",
+        "category":"other",
+        "description":"A sackful of potatoes."
     }
 ]

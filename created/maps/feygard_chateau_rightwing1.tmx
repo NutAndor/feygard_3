@@ -238,6 +238,9 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn">
+  <properties>
+   <property name="active" value="false"/>
+  </properties>
   <object name="fey3_butler" type="spawn" x="160" y="128" width="64" height="32">
    <properties>
     <property name="active" value="false"/>

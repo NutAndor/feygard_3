@@ -7186,7 +7186,13 @@
     },
     {
         "id":"fey3_coachman",
-        "message":"You can lead a horse to water, but you cannot make it drink."
+        "message":"You can lead a horse to water, but you cannot make it drink.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hamilstar"
+            }
+        ]
     },
     {
         "id":"fey3_teremy_selector",
@@ -9136,7 +9142,7 @@
     },
     {
         "id":"fey3_alfonso11",
-        "message":"It's alright, guest child. %playername, I suppose. Just do as I say.",
+        "message":"It's alright, guest child. $playername, I suppose. Just do as I say.",
         "replies":[
             {
                 "text":"Alright, I'll do as you say.",
@@ -9294,7 +9300,7 @@
     },
     {
         "id":"fey3_chateauguard_gate1",
-        "message":"Before you is the Chateau of Lord Emerion, nobleman of House ####. Only visitors may enter.",
+        "message":"Before you is the Chateau of Lord Emerion, nobleman of House Corvant. Only visitors may enter.",
         "replies":[
             {
                 "text":"Oh I see.",
@@ -11275,5 +11281,39 @@
     },
     {
         "id":"fey3_emerion_selector"
+    },
+    {
+        "id":"fey3_hamilstar",
+        "message":"What do you need from the stables, kid?",
+        "replies":[
+            {
+                "text":"What do you do here.",
+                "nextPhraseID":"fey3_hamilstar1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hamilstar1",
+        "message":"I'm Hamilstar, the coachman. I take care of the horses and maintain the carriage.",
+        "replies":[
+            {
+                "text":"Wow, I wish I could ride a carriage.",
+                "nextPhraseID":"fey3_hamilstar2"
+            },
+            {
+                "text":"I see, bye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hamilstar2",
+        "message":"You could. I started off in Feygard as a carriage-making apprentice before becoming a coachman.",
+        "replies":[
+            {
+                "text":"I want to ride in a carriage, not the carriage. Oh well.",
+                "nextPhraseID":"X"
+            }
+        ]
     }
 ]

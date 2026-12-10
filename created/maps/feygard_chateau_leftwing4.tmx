@@ -220,7 +220,7 @@
    eJy7Kc/AcJNCDALYxJDF0fnY9AIAkqEcGQ==
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="outside" type="mapchange" x="64" y="192" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_emerion"/>
@@ -231,6 +231,11 @@
    <properties>
     <property name="map" value="feygard_chateau_leftwing3"/>
     <property name="place" value="ladder"/>
+   </properties>
+  </object>
+  <object name="fey3_climbladder" type="script" x="64" y="128" width="64" height="32">
+   <properties>
+    <property name="when" value="enter"/>
    </properties>
   </object>
  </objectgroup>

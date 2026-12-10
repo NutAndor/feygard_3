@@ -370,7 +370,7 @@
             },
             {
                 "progress":97,
-                "logText":"96=potato strip 1 peeled 2"
+                "logText":"97=potato strip 1 peeled 2"
             },
             {
                 "progress":98,
@@ -395,6 +395,22 @@
             {
                 "progress":103,
                 "logText":"103=potato strip 4 peeled 2"
+            },
+            {
+                "progress":104,
+                "logText":"104=allowed to climb ladder"
+            },
+            {
+                "progress":105,
+                "logText":"105=agreed to help hugo"
+            },
+            {
+                "progress":106,
+                "logText":"106=hugo shout"
+            },
+            {
+                "progress":107,
+                "logText":"107=allowed to climb main stairway"
             }
         ]
     },

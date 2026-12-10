@@ -468,7 +468,8 @@
     {
         "id":"fey3_emerion",
         "name":"Lord Emerion",
-        "iconID":"monsters_fatboy73:22"
+        "iconID":"monsters_ld_edit:106",
+        "phraseID":"fey3_emerion_selector"
     },
     {
         "id":"fey3_ronathan",
@@ -478,13 +479,13 @@
     {
         "id":"fey3_chateau_cook",
         "name":"Ella",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_ld_edit:44",
         "phraseID":"fey3_ella_selector"
     },
     {
         "id":"fey3_chateau_cook1",
         "name":"Hugo",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_ld_edit:83",
         "phraseID":"fey3_hugo_selector"
     },
     {
@@ -507,7 +508,7 @@
     {
         "id":"fey3_elvira",
         "name":"Lady Elvira",
-        "iconID":"monsters_ld1:225",
+        "iconID":"monsters_ld_edit:86",
         "horizontalFlipChance":100,
         "phraseID":"fey3_elvira_selector"
     },
@@ -531,23 +532,24 @@
     {
         "id":"fey3_butler",
         "name":"Alfonso",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_ld_edit:101",
         "phraseID":"fey3_alfonso_selector"
     },
     {
         "id":"fey3_chateau_guard1",
-        "name":"Chateau guard",
-        "iconID":"monsters_ld1:4"
+        "name":"Amerilo",
+        "iconID":"monsters_ld1:4",
+        "phraseID":"fey3_amerilo_selector"
     },
     {
         "id":"fey3_maid",
         "name":"Maid",
-        "iconID":"monsters_fatboy73:22"
+        "iconID":"monsters_ld_edit:99"
     },
     {
         "id":"fey3_coachman",
         "name":"Hamilstar",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_ld_edit:105",
         "phraseID":"fey3_coachman_selector"
     },
     {

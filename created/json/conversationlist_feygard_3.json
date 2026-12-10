@@ -9484,7 +9484,7 @@
     },
     {
         "id":"fey3_chateauguard_disapprove",
-        "message":"[The guard looks at you dissaprovingly.]"
+        "message":"[The guard looks at you disapprovingly.]"
     },
     {
         "id":"fey3_door",
@@ -9940,6 +9940,11 @@
         "rewards":[
             {
                 "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":107
+            },
+            {
+                "rewardType":"questProgress",
                 "rewardID":"fey3_twins",
                 "value":55
             },
@@ -10231,6 +10236,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_ella2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_ella"
             }
         ]
@@ -10248,6 +10264,16 @@
                         "requireID":"fey3_nd",
                         "value":91,
                         "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'm helping hugo.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd"
                     }
                 ]
             }
@@ -10327,12 +10353,52 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_hugo5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hugo4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":94
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hugo0",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":92
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_hugo"
             }
         ]
     },
     {
-        "id":"fey3_hugo"
+        "id":"fey3_hugo",
+        "message":"Hello, would you mind helping me over here?",
+        "replies":[
+            {
+                "text":"Sure, what is it.",
+                "nextPhraseID":"fey3_hugo1"
+            }
+        ]
     },
     {
         "id":"fey3_potato",
@@ -10967,7 +11033,247 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":95
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":104
             }
         ]
+    },
+    {
+        "id":"fey3_removeladder",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":104,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":95,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_climbladder",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":104
+            }
+        ]
+    },
+    {
+        "id":"fey3_ella2",
+        "message":"Thanks for helping out my husband, Hugo.",
+        "replies":[
+            {
+                "text":"It was a test of my patience.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo1",
+        "message":"My wife, Ella, needs potatoes for lunch. I cut my finger, and now I can't peel potatoes without getting them bloody.",
+        "replies":[
+            {
+                "text":"Sure I'll help.",
+                "nextPhraseID":"fey3_hugo2"
+            },
+            {
+                "text":"I don't have time for this.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo2",
+        "message":"That's great to hear. Head into the storage and fill this sack with potatoes.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":92
+            }
+        ]
+    },
+    {
+        "id":"fey3_ladder0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_ladder",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":105
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_ladder1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_ladder1",
+        "message":"Did I hear the ladder? What are you snooping around in there for? It's off-limits!",
+        "switchToNPC":"fey3_chateau_cook1",
+        "replies":[
+            {
+                "text":"Fine, fine. I'm not going there.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo0",
+        "message":"Have you brought the potatoes from the storage?",
+        "replies":[
+            {
+                "text":"I got the sack of potatoes right here.",
+                "nextPhraseID":"fey3_hugo3",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"fey3_sack",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I'll be right back.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"fey3_sack",
+                        "value":1,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo3",
+        "message":"Great! Peel the potatoes into the empty bucket and put the clean ones into the water bucket. I trust you have peeled potatoes before?",
+        "replies":[
+            {
+                "text":"It won't be an issue.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":94
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo4",
+        "message":"How is the potato peeling going?",
+        "replies":[
+            {
+                "text":"I need to take a break, I'll come back later.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I'll come back later. (I won't)",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo5",
+        "message":"You were of great help!",
+        "replies":[
+            {
+                "text":"Thanks, you too.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo6",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_hugo7",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":106,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":92,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_hugo7",
+        "message":"Hey, you look in a hurry, but would you mind helping me over here first?",
+        "replies":[
+            {
+                "text":"[I could check what he wants me to do.]",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"No way, what a bother...",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_stairway_add",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":107
+            }
+        ]
+    },
+    {
+        "id":"fey3_stairway_remove",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":107,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo_selector"
+    },
+    {
+        "id":"fey3_emerion_selector"
     }
 ]

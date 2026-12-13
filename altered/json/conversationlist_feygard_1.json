@@ -1,0 +1,24 @@
+[
+    {
+        "id":"rosmara_road_closed_1",
+        "message":"These young people today...",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"feygard_nondisplayed",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"rosmara_road_closed",
+        "message":"Hey, child! Are you sure that you are ready for the big city of Feygard?",
+        "switchToNPC":"rosmara",
+        "replies":[
+            {
+                "text":"I am not a child anymore!!",
+                "nextPhraseID":"rosmara_road_closed_1"
+            }
+        ]
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "id":"dbg_prj",
+        "message":"***  feygard_3  ***",
+        "replies":[
+            {
+                "text":"Rosmara the fruit lady",
+                "nextPhraseID":"dbg_teleport_prj_rosmara"
+            },
+            {
+                "text":"Feygard main gate",
+                "nextPhraseID":"dbg_teleport_prj_feygard_main_gate"
+            },
+            {
+                "text":"Back",
+                "nextPhraseID":"dbg"
+            }
+        ]
+    }
+]

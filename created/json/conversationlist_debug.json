@@ -1,0 +1,22 @@
+[
+    {
+        "id":"dbg_teleport_prj_rosmara",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"west",
+                "mapName":"wayto_feygard_duleian_2"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_feygard_main_gate",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"south",
+                "mapName":"feygard_outside1"
+            }
+        ]
+    }
+]

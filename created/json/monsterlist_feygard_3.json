@@ -258,7 +258,7 @@
     {
         "id":"fey3_line5_1",
         "name":"Mathers",
-        "iconID":"monsters_ld1:31",
+        "iconID":"monsters_ld_edit:54",
         "movementAggressionType":"flee",
         "phraseID":"fey3_line5_1"
     },

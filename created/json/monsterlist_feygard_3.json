@@ -497,7 +497,8 @@
     {
         "id":"fey3_servant2",
         "name":"Davihdien",
-        "iconID":"monsters_ld_edit:27"
+        "iconID":"monsters_ld_edit:27",
+        "phraseID":"fey3_davih_selector"
     },
     {
         "id":"fey3_basement_npc",
@@ -527,7 +528,8 @@
     {
         "id":"fey3_basement_npc0",
         "name":"Zugoi",
-        "iconID":"monsters_ld_edit:16"
+        "iconID":"monsters_ld_edit:81",
+        "horizontalFlipChance":100
     },
     {
         "id":"fey3_butler",
@@ -575,5 +577,11 @@
         "name":"Colonel Lutarc",
         "iconID":"monsters_rltiles2:37",
         "phraseID":"fey3_lutarc_selector"
+    },
+    {
+        "id":"fey3_fel",
+        "name":"Fel",
+        "iconID":"monsters_ld_edit:81",
+        "horizontalFlipChance":100
     }
 ]

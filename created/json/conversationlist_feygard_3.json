@@ -4287,7 +4287,7 @@
     },
     {
         "id":"fey3_melissa2",
-        "message":"I remember! You're the child who helped find Tinlyn's missing sheep!",
+        "message":"I remember! You must be the child who helped find Tinlyn's missing sheep!",
         "replies":[
             {
                 "text":"How do you know that?",
@@ -4377,7 +4377,7 @@
     },
     {
         "id":"fey3_melissa5",
-        "message":"I- I remember! You're the nasty child who slaughtered Tinlyn's sheep!",
+        "message":"I- I remember! You must be the nasty child who slaughtered Tinlyn's sheep!",
         "replies":[
             {
                 "text":"N",
@@ -7158,11 +7158,18 @@
     },
     {
         "id":"fey3_mina0",
-        "message":"I've been stuck here all day. I'm at a loss as to what to do.",
+        "message":"I've been stuck here, lost all day. I'm at a loss as to what to do.",
         "replies":[
             {
                 "text":"Good luck with that.",
                 "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":25
             }
         ]
     },
@@ -9303,13 +9310,108 @@
         ]
     },
     {
-        "id":"fey3_dinner_fireplace"
+        "id":"fey3_dinner_fireplace",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_dinner_fireplace5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_dinner_fireplace1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":false
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_dinner_fireplace2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":44
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_dinner_fireplace3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":55
+                    }
+                ]
+            }
+        ]
     },
     {
-        "id":"fey3_basement_fireplace"
+        "id":"fey3_basement_fireplace",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_basement_fireplace1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10
+                    }
+                ]
+            }
+        ]
     },
     {
-        "id":"fey3_office_fireplace"
+        "id":"fey3_office_fireplace",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_office_fireplace1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"fey3_chateauguard_gate1",
@@ -11440,6 +11542,217 @@
                         "value":108
                     }
                 ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_office_fireplace1",
+        "message":"The wood in the fireplace is smoldering.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_office_fireplace2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_basement_fireplace1",
+        "message":"The wood in the fireplace is smoldering.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_basement_fireplace2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_dinner_fireplace1",
+        "message":"Hey, don't get in my way!",
+        "switchToNPC":"fey3_servant0",
+        "replies":[
+            {
+                "text":"Sorry. (I can't check for the secret passage while Jimothy's working.)",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":15
+            }
+        ]
+    },
+    {
+        "id":"fey3_office_fireplace2",
+        "message":"Hmm? Do not worry, I will stoke the fire myself.",
+        "switchToNPC":"fey3_emerion",
+        "replies":[
+            {
+                "text":"(I can't check for the secret passage when Lord Emerion's right behind me.)",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":15
+            }
+        ]
+    },
+    {
+        "id":"fey3_heat",
+        "message":"This way is blocked by intense heat."
+    },
+    {
+        "id":"fey3_crawl",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":109
+            }
+        ]
+    },
+    {
+        "id":"fey3_crawl1",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_crawl2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":109
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_crawl2",
+        "message":"You stick your head out of the hidden fireplace passage. After confirming no one is around, you crawl out.",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":109
+            }
+        ]
+    },
+    {
+        "id":"fey3_basement_fireplace2",
+        "message":"Observing the flames is its own pleasure!",
+        "switchToNPC":"fey3_servant1",
+        "replies":[
+            {
+                "text":"Sure is. (I can't check for the secret passage while Hektor's watching.)",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":10
+            }
+        ]
+    },
+    {
+        "id":"fey3_dinner_fireplace2",
+        "message":"Jimothy is gone, and the fireplace has been left unsupervised. But I should keep my word and head to the library first."
+    },
+    {
+        "id":"fey3_dinner_fireplace3",
+        "message":"Jimothy is gone, and the fireplace has been left unsupervised. I can now probe for the passage.",
+        "replies":[
+            {
+                "text":"[Examine the fireplace.]",
+                "nextPhraseID":"fey3_dinner_fireplace4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_dinner_fireplace4",
+        "message":"You examine the fireplace thoroughly but find nothing. You try to climb inside and grab onto a brick on the right side of the wall for support. Suddenly, a small opening reveals itself, and part of the wall retracts.",
+        "replies":[
+            {
+                "text":"Wow.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":20
+            },
+            {
+                "rewardType":"mapchange",
+                "rewardID":"fireplace",
+                "mapName":"feygard_chateau_rightwing7"
+            }
+        ]
+    },
+    {
+        "id":"fey3_dinner_fireplace5",
+        "message":"The fireplace is left unsupervised. I could get inside the secret passage.",
+        "replies":[
+            {
+                "text":"[Enter.]",
+                "nextPhraseID":"fey3_dinner_fireplace4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_davih_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_davih"
+            }
+        ]
+    },
+    {
+        "id":"fey3_davih",
+        "message":"Observe, visitor. The magnificent figs of the north!",
+        "replies":[
+            {
+                "text":"What can you tell me about figs?",
+                "nextPhraseID":"fey3_davih1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_davih1",
+        "message":"Figs are the staple fruit of our lands. They grow in many places, such as the gardens of noblemen, but nowhere other than Lord Emerion's land does such a magnificent orchard exist.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_davih2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_davih2",
+        "message":"Legend says Elythara blessed this land, warming the cold soil until it was as warm as the soil in the south, allowing figs to grow.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_davih3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_davih3",
+        "message":"We've grown them for generations. Even when the winters get cold, our figs survive.",
+        "replies":[
+            {
+                "text":"That was fun to hear. Bye,",
+                "nextPhraseID":"X"
             }
         ]
     }

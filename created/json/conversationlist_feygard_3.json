@@ -4911,7 +4911,7 @@
     },
     {
         "id":"fey3_zeff1",
-        "message":"My partner Glasgow over there and I camped here for the night. We're waiting for someone, business stuff, y'know? And this whatchamacallit caretaker comes here and starts running his mouth.",
+        "message":"My partner Glasgo over there and I camped here for the night. We're waiting for someone, business stuff, y'know? And this whatchamacallit caretaker comes here and starts running his mouth.",
         "replies":[
             {
                 "text":"You sound pretty rude. No wonder he thinks ill of you.",
@@ -4921,7 +4921,7 @@
     },
     {
         "id":"fey3_zeff2",
-        "message":"If you wanted manners, you should've talked to Glasgow. Now get lost, kid."
+        "message":"If you wanted manners, you should've talked to Glasgo. Now get lost, kid."
     },
     {
         "id":"fey3_zeff3",
@@ -4935,7 +4935,7 @@
     },
     {
         "id":"fey3_zeff4",
-        "message":"My partner Glasgow over there and I traveled here from Nor City for, y'know, business stuff. We know of your great deeds. Could you convince this high-nosed caretaker to leave us alone?",
+        "message":"My partner Glasgo over there and I traveled here from Nor City for, y'know, business stuff. We know of your great deeds. Could you convince this high-nosed caretaker to leave us alone?",
         "replies":[
             {
                 "text":"I want to ask you for details first.",
@@ -5015,7 +5015,7 @@
     },
     {
         "id":"fey3_zeff9",
-        "message":"As you know, business stuff. Glasgow and I come from Nor City. All three of us here are kindred spirits in that sense."
+        "message":"As you know, business stuff. Glasgo and I come from Nor City. All three of us here are kindred spirits in that sense."
     },
     {
         "id":"fey3_zeff10",
@@ -5246,7 +5246,7 @@
     },
     {
         "id":"fey3_glasgow2",
-        "message":"My partner Zeff and I traveled here on some business matters. And this individual comes here and tells us what we can or cannot do.",
+        "message":"My partner Zeph and I traveled here on some business matters. And this individual comes here and tells us what we can or cannot do.",
         "replies":[
             {
                 "text":"N",
@@ -5284,7 +5284,7 @@
     },
     {
         "id":"fey3_glasgow5",
-        "message":"My partner Zeff and I traveled here on some business matters. And this individual here won't let us camp in peace. Surely, as someone who has helped Benbyr, you could lend us a hand. Please convince him to leave.",
+        "message":"My partner Zeph and I traveled here on some business matters. And this individual here won't let us camp in peace. Surely, as someone who has helped Benbyr, you could lend us a hand. Please convince him to leave.",
         "replies":[
             {
                 "text":"I want to ask you for details first.",

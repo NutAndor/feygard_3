@@ -319,7 +319,7 @@
     },
     {
         "id":"fey3_troublemaker_1",
-        "name":"Glasgow",
+        "name":"Glasgo",
         "iconID":"monsters_ld_edit:54",
         "monsterClass":"humanoid",
         "faction":"fey3_campers",
@@ -327,7 +327,7 @@
     },
     {
         "id":"fey3_troublemaker_2",
-        "name":"Zeff",
+        "name":"Zeph",
         "iconID":"monsters_ld_edit:63",
         "monsterClass":"humanoid",
         "faction":"fey3_campers",
@@ -378,14 +378,14 @@
     },
     {
         "id":"fey3_zeff_fight",
-        "name":"Zeff",
+        "name":"Zeph",
         "iconID":"monsters_ld_edit:63",
         "monsterClass":"humanoid",
         "movementAggressionType":"protectSpawn"
     },
     {
         "id":"fey3_glasgow_fight",
-        "name":"Glasgow",
+        "name":"Glasgo",
         "iconID":"monsters_ld_edit:54",
         "monsterClass":"humanoid",
         "movementAggressionType":"protectSpawn"

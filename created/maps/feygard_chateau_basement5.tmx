@@ -237,7 +237,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="fey3_basement_npc0" type="spawn" x="64" y="96" width="64" height="64">
    <properties>
     <property name="spawngroup" value="fey3_basement_npc0"/>
@@ -253,7 +253,12 @@
     <property name="spawngroup" value="fey3_imprisoned"/>
    </properties>
   </object>
+  <object name="fey3_fel" type="spawn" x="416" y="0" width="32" height="32">
+   <properties>
+    <property name="spawngroup" value="fey3_fel"/>
+   </properties>
+  </object>
  </objectgroup>
- <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Keys"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

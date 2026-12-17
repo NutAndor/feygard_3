@@ -52,7 +52,7 @@
         "name":"Argentclaws",
         "displaytype":"extraordinary",
         "category":"hnd_mtl_li",
-        "description":"An artifact of the Redscale tribe of lizardmen, given to me as a sign of becoming their champion."
+        "description":"An artifact of the Red-scale tribe of lizardmen, given to me as a sign of becoming their champion."
     },
     {
         "id":"fey3_lizardman_sword",
@@ -60,7 +60,7 @@
         "name":"Krahwrath",
         "displaytype":"extraordinary",
         "category":"ssword",
-        "description":"Taken from the body of the Red-scale lizardmen's chieftain. A humongous creature, and the pair of shortswords, his formidable weapons."
+        "description":"Taken from the body of the Red-scale lizardmen's chieftain, a humongous creature. And this pair of shortswords, his formidable weapons."
     },
     {
         "id":"fey3_deathmask",
@@ -84,7 +84,7 @@
         "name":"Cookie",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A delicious little cookie, famously known as \u2018Mini Feydelights.'",
+        "description":"A delicious little cookie, famously known as a 'Mini Feydelight'.",
         "useEffect":{
             "conditionsSource":[
                 {

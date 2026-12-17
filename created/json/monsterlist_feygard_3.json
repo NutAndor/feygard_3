@@ -264,7 +264,7 @@
     },
     {
         "id":"fey3_line6_1",
-        "name":"Busy looking man",
+        "name":"Busy-looking man",
         "iconID":"monsters_ld1:21",
         "movementAggressionType":"wholeMap",
         "phraseID":"fey3_line6_1"
@@ -277,7 +277,7 @@
     },
     {
         "id":"feygard3_guard_inspection",
-        "name":"Feygard guard ",
+        "name":"Feygard guard",
         "iconID":"monsters_ld1:67",
         "phraseID":"feygard3_guard_inspection"
     },
@@ -544,7 +544,8 @@
     {
         "id":"fey3_maid",
         "name":"Maid",
-        "iconID":"monsters_ld_edit:99"
+        "iconID":"monsters_ld_edit:99",
+        "phraseID":"fey3_maid_selector"
     },
     {
         "id":"fey3_coachman",

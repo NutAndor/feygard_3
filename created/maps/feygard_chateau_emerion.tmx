@@ -291,7 +291,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_chateauguard_1" type="spawn" x="64" y="352" width="64" height="64">
    <properties>
     <property name="spawngroup" value="fey3_chateauguard"/>
@@ -303,7 +303,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="door" type="key" x="384" y="288" width="32" height="32">
    <properties>
     <property name="phrase" value="fey3_door"/>

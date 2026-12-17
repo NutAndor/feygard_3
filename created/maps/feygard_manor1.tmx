@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.5" tiledversion="1.7.2" orientation="orthogonal" renderorder="right-down" width="30" height="9" tilewidth="32" tileheight="32" infinite="0" nextlayerid="16" nextobjectid="4">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="9" tilewidth="32" tileheight="32" infinite="0" nextlayerid="16" nextobjectid="4">
  <tileset firstgid="1" name="map_bed_1" tilewidth="32" tileheight="32" tilecount="160" columns="16">
   <image source="../drawable/map_bed_1.png" width="512" height="320"/>
  </tileset>
@@ -193,7 +193,9 @@
   <image source="../drawable/map_guynmart.png" width="512" height="256"/>
  </tileset>
  <layer id="14" name="Base" width="30" height="9">
-  <data encoding="base64" compression="zlib">eJy7yMnAcHEUj+JRPIpJwADg3OXt</data>
+  <data encoding="base64" compression="zlib">
+   eJy7yMnAcHEUj+JRPIpJwADg3OXt
+  </data>
  </layer>
  <layer id="1" name="Ground" width="30" height="9">
   <data encoding="base64" compression="zlib">
@@ -201,10 +203,14 @@
   </data>
  </layer>
  <layer id="2" name="Objects" width="30" height="9">
-  <data encoding="base64" compression="zlib">eJyNUzsOgkAQnUoosNi1kkLuYOIhtNMGOz2Gn1ILPamSQKuJWjgbGHkMbHCSzS7zefPmQzohWvOJYqJh3L4DW7+d9L3njLXgkxui0NJPNC7qluy/Ag53js1Meacefvm4tjn5sO/ZljEoL1PH2JG/TuQlNfzjc6vyDWxT72RW6RxPx1fihTf6Yi0PU/IW+4FxjtDLAN4+kVyCKd+FacYLf6wtVPg4U+QsOBj7NM0Y7L+uU++Mz+4kUzjSkxzmHVX1ul7rGW4Som3SnqXsnu4b5npzjmlHrTvW7W25V4JTdOysfPt2We/DSfVfdlr8Lmy/2u59FB/sQW7aOfr+g777C/btTM4=</data>
+  <data encoding="base64" compression="zlib">
+   eJyNUzsOwjAMzQQdypAw0QHugMQhYIOlbHAMPiMMcENuAJXSFaTCgKPU9NVtVCxFSf19tl/TsVJrOnGi1CBp3jddvZ10veeUa0HHUlxk1E9kXtQtyX8FGB4Um2l/pwF8dlTZnHzI92x8DEoB+M0w3Cfi4h7+8bmX9XqmrncyK3UOp8PL8YwbfbGXp/a42X6gPEeYZR/eIeFanJO/c12PZ/zYWyTy404RM+fB2JeuxxSCP9in5EzI7iQTeXgmFvYdl/26WcsdbiZKbSfNXTL35Nyw1ptqTFt63ZFubzyvOE/ewln+DnFZ8uEk5s+cZr8L2a+mnY/sgzOwulmj6z/our9Kqk2e
+  </data>
  </layer>
  <layer id="3" name="Above" width="30" height="9">
-  <data encoding="base64" compression="zlib">eJy9UjkOgDAM8ze6wAwbLLDB/9/Qp4BEKxFhBUd0wlIVNUmdowaAIwFnOVMHzN1zZyzFv1LMbE5P7AvM63m8rRgK5yhqqhwP5a99ZnpvfXOumiWq0QKrZZxqtypfgftQPam3nMdxntP80R48b8sM671r/4dbD+z9+y9Ne75GVCvyM4/XrN0jLSs9KHiNKD2azUn/25e2W63a1R/2Ajq0jMo=</data>
+  <data encoding="base64" compression="zlib">
+   eJy9UrsOgzAMvG/olgXmspUFtvb7+MZ8CpVIRC1O7hkycVJkxXbOjxwArAn4lvPqgLE77hXLY7dT8c8UM5vTEbsC83oebyuehXMQNVWOh/LXPjO9t745V80S1WiB1TJO7v0sX4H7UD2pt5zHcZ7T/NEePG/LDPNv1/4P3z3w6f//0rTna0S1Ij/zeM3aPdKy0oOC14jSo9mc9L9dabvVql3dYTe5YI1m
+  </data>
  </layer>
  <layer id="13" name="Top" width="30" height="9">
   <data encoding="base64" compression="zlib">
@@ -212,7 +218,9 @@
   </data>
  </layer>
  <layer id="4" name="Walkable" width="30" height="9" visible="0">
-  <data encoding="base64" compression="zlib">eJy7KMbAcBEPBgF88oT0wgAt9cHU4QKk2k2KGlx2kWI/sfpIAcSGLz534zOLHD+jqyVWHps92NxCbjrFZwZMDJcbKLWX2PjBFx4DgQFSIq1B</data>
+  <data encoding="base64" compression="zlib">
+   eJy7KMbAcJFGGBnQUh9MHS5Aqt2kqMFlFyn2E6uPFEBs+OJzNz6zyPEzulpi5bHZg80txPiZVHmYGC43ELKXHIwLkOJfWmMAqSusWg==
+  </data>
  </layer>
  <objectgroup id="15" name="Mapevents" visible="0">
   <object id="1" name="north2" type="mapchange" x="736" y="0" width="96" height="32">

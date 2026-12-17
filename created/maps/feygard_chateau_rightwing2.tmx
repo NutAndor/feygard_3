@@ -226,7 +226,7 @@
    eJxjYCAPvJYf1UMvPejgNwEzAGqFCGE=
   </data>
  </layer>
- <layer name="Walkable" width="13" height="9">
+ <layer name="Walkable" width="13" height="9" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7Kc/AcHMAMQgQqw4Z4NOLTS02cWxyxLiBFPOI0YMLEBMW2OQBtzFIqQ==
   </data>
@@ -246,7 +246,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="fireplace" type="key" x="192" y="64" width="32" height="32">
    <properties>
     <property name="phrase" value="fey3_dinner_fireplace"/>

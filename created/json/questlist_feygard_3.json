@@ -1,7 +1,7 @@
 [
     {
         "id":"fey3_goatquest",
-        "name":"Equivalent exchange",
+        "name":"Equal exchange",
         "showInLog":1,
         "stages":[
             {
@@ -66,12 +66,12 @@
             },
             {
                 "progress":40,
-                "logText":"The caretaker eventually got tired of the two and left. The two insulted my honor and said Nor people should stick together, which I didn't do.",
+                "logText":"The caretaker eventually got tired of the two and left. The two insulted my honor and said common folk should stick together, which I didn't do.",
                 "finishesQuest":1
             },
             {
                 "progress":45,
-                "logText":"I informed the caretaker, and the circumstantial evidence was enough to get the two arrested. He told me to visit the Order of the Caretakers of the Royal Woods when I grow up, and said he wouldn't forget my help."
+                "logText":"I informed the caretaker, and the circumstantial evidence was enough to get the two arrested. He told me to visit the Order of Royal Forest Caretakers if I enroll in the military academy."
             },
             {
                 "progress":50,
@@ -189,7 +189,7 @@
             },
             {
                 "progress":6,
-                "logText":"I distracted the guard by telling him there was someone giving out feydelights outside."
+                "logText":"I distracted the guard by telling him there was someone giving out Feydelights outside."
             },
             {
                 "progress":10,
@@ -238,7 +238,7 @@
     },
     {
         "id":"fey3_watertemple_continuation",
-        "name":"A sanctuary reclaimed",
+        "name":"Under the sanctuary",
         "stages":[
             {
                 "progress":0,

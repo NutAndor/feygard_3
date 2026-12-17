@@ -211,7 +211,7 @@
    eJwLFGNgCBzEGARgNIyNSx0yoIa96OYg83HZhw0QMpcYdxAL0N2JjU8Le7G5gVS/UmIvNv2kxCsp/iFVnpqAUDqkh/0jyV56201MvkBPx7S2G1fewaUfl1vJsZMaZTcx9gIAA1VIbQ==
   </data>
  </layer>
- <objectgroup id="6" name="Mapevents">
+ <objectgroup id="6" name="Mapevents" visible="0">
   <object id="1" name="south" type="mapchange" x="672" y="448" width="160" height="32">
    <properties>
     <property name="map" value="wayto_feygard_duleian_1"/>
@@ -225,7 +225,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Spawn">
+ <objectgroup id="7" name="Spawn" visible="0">
   <object id="3" name="rosmara_spawn" type="spawn" x="288" y="192" width="32" height="32">
    <properties>
     <property name="spawngroup" value="rosmara"/>
@@ -266,7 +266,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Keys">
+ <objectgroup id="8" name="Keys" visible="0">
   <object id="10" name="road_to_feygard_closed" type="key" x="0" y="160" width="32" height="224">
    <properties>
     <property name="phrase" value="rosmara_road_closed"/>

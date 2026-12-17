@@ -226,7 +226,7 @@
    eJy7KMbAcBEPBgEYjQ6Q5dHZxGJyATXsIVUPujg+9djChBQ5XPL43EOK2CggHhATfvjCnZx0T2y80yLdk5qfiXEXqXbjy4P47CPVzdjCmlI3E7KHlHABAH+qnBw=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="192">
    <properties>
     <property name="map" value="feygard_manor0"/>
@@ -274,7 +274,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="gate" type="key" x="352" y="96" width="96" height="32">
    <properties>
     <property name="phrase" value="fey3_chateauguard_gate_selector"/>

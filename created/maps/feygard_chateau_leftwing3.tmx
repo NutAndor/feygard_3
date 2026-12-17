@@ -223,7 +223,7 @@
    eJxjYGBguCmPHTNgkSNGDAawiWETh7EBIu4YOQ==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="64" y="192" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_leftwing2"/>
@@ -248,14 +248,14 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_chateau_cook1" type="spawn" x="0" y="0" width="32" height="32">
    <properties>
     <property name="spawngroup" value="fey3_chateau_cook1"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="ladder" type="key" x="64" y="32" width="32" height="32">
    <properties>
     <property name="phrase" value="fey3_ladder0"/>

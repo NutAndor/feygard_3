@@ -238,7 +238,7 @@
    eJy7Kc/AcHMIYHIBOXqJcQexatDdgEsemztx6UN3Azn+ozYg5BZK44EcPaTaSUl4kpteAJTbWhk=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="door" type="mapchange" x="192" y="480" width="64" height="32">
    <properties>
     <property name="map" value="feygard_chateau_emerion"/>
@@ -280,7 +280,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_butler" type="spawn" x="96" y="352" width="96" height="64">
    <properties>
     <property name="spawngroup" value="fey3_butler"/>
@@ -295,7 +295,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="door" type="key" x="192" y="480" width="64" height="32">
    <properties>
     <property name="phrase" value="fey3_door2"/>

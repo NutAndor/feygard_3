@@ -411,6 +411,10 @@
             {
                 "progress":107,
                 "logText":"107=allowed to climb main stairway"
+            },
+            {
+                "progress":108,
+                "logText":"108=maid's weird assumption"
             }
         ]
     },

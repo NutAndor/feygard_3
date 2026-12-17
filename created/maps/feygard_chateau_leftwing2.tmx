@@ -278,7 +278,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="11" name="Replace">
+ <objectgroup id="11" name="Replace" visible="0">
   <object id="8" name="Object" type="replace" x="352" y="224" width="32" height="32">
    <properties>
     <property name="Objects" value="Objects1"/>

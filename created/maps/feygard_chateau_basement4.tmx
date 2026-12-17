@@ -239,14 +239,14 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="3" name="fey3_servant1" type="spawn" x="128" y="128" width="96" height="32">
    <properties>
     <property name="spawngroup" value="fey3_servant1"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys">
+ <objectgroup id="9" name="Keys" visible="0">
   <object id="4" name="fireplace" type="key" x="192" y="64" width="32" height="32">
    <properties>
     <property name="phrase" value="fey3_basement_fireplace"/>

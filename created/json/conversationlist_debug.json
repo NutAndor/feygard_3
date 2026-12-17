@@ -18,5 +18,15 @@
                 "mapName":"feygard_outside1"
             }
         ]
+    },
+    {
+        "id":"dbg_teleport_prj_puzzle_room",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"ladder",
+                "mapName":"fey3_chateau_secret1"
+            }
+        ]
     }
 ]

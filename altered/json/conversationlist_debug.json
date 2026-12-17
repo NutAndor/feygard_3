@@ -12,6 +12,10 @@
                 "nextPhraseID":"dbg_teleport_prj_feygard_main_gate"
             },
             {
+                "text":"Feygard puzzle room",
+                "nextPhraseID":"dbg_teleport_prj_puzzle_room"
+            },
+            {
                 "text":"Back",
                 "nextPhraseID":"dbg"
             }

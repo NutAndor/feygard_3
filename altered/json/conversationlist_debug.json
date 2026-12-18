@@ -16,6 +16,10 @@
                 "nextPhraseID":"dbg_teleport_prj_puzzle_room"
             },
             {
+                "text":"Feygard Chateau inside",
+                "nextPhraseID":"dbg_teleport_prj_chateau_inside"
+            },
+            {
                 "text":"Back",
                 "nextPhraseID":"dbg"
             }

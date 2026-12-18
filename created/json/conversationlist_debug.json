@@ -25,7 +25,17 @@
             {
                 "rewardType":"mapchange",
                 "rewardID":"ladder",
-                "mapName":"fey3_chateau_secret1"
+                "mapName":"feygard_chateau_secret1"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_chateau_inside",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"outside",
+                "mapName":"feygard_chateau_leftwing2"
             }
         ]
     }

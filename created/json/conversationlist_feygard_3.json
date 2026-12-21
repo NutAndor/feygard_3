@@ -3883,35 +3883,45 @@
         ]
     },
     {
-        "id":"fey3_inside_script",
+        "id":"fey3_ladder_script_01",
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":24
-            }
-        ]
-    },
-    {
-        "id":"fey3_ladder_script",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"fey3_nd",
-                "value":25
             },
             {
                 "rewardType":"removeQuestProgress",
                 "rewardID":"fey3_nd",
-                "value":24
+                "value":25
             }
         ]
     },
     {
-        "id":"fey3_ladder_script0",
+        "id":"fey3_ladder_script_00",
         "rewards":[
             {
                 "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":24
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":25
+            }
+        ]
+    },
+    {
+        "id":"fey3_ladder_script_11",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":24
+            },
+            {
+                "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":25
             }

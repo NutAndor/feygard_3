@@ -3544,7 +3544,7 @@
     },
     {
         "id":"fey3_bridgeguard_garrison_fallhaven",
-        "message":"There's our garrison in the former capital of Fallhaven. Ever since half of it burnt down in the war, refugees have been living in Feygard. Nowadays, there's nothing of note there besides the infamous Thieves' Guild. I hardly believe it's real. They're just using the story to drain funds.",
+        "message":"There's our garrison in the former capital of Fallhaven. Ever since half of it burned down in the war, refugees have been living in Feygard. Nowadays, there's nothing of note there besides the rumors that it's home to the infamous Thieves' Guild. I hardly believe it's real. They're just using the story to drain funds.",
         "replies":[
             {
                 "text":"N",
@@ -4215,7 +4215,7 @@
         "message":"Hello, traveler. What brings you near Lutfeld?",
         "replies":[
             {
-                "text":"I've been searching for my brother Andor. Have you seen him?",
+                "text":"Have you seen my brother, Andor? He looks a bit like me.",
                 "nextPhraseID":"fey3_melissa1",
                 "requires":[
                     {
@@ -4307,7 +4307,7 @@
         "message":"Hello, traveler. Have a safe stay around here.",
         "replies":[
             {
-                "text":"Have you seen my brother, Andor?",
+                "text":"Have you seen my brother, Andor? He looks a bit like me.",
                 "nextPhraseID":"fey3_melissa9"
             }
         ]
@@ -7397,7 +7397,7 @@
                     {
                         "requireType":"factionScoreEquals",
                         "requireID":"fey3_puzzle",
-                        "value":17
+                        "value":16
                     },
                     {
                         "requireType":"questProgress",
@@ -7413,7 +7413,7 @@
                     {
                         "requireType":"factionScoreEquals",
                         "requireID":"fey3_puzzle",
-                        "value":17
+                        "value":16
                     },
                     {
                         "requireType":"questProgress",
@@ -7516,7 +7516,7 @@
                     {
                         "requireType":"factionScoreEquals",
                         "requireID":"fey3_puzzle",
-                        "value":15
+                        "value":14
                     }
                 ]
             }
@@ -8752,6 +8752,13 @@
             {
                 "text":"Where do I find Hektor?",
                 "nextPhraseID":"fey3_alfonso3"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_twins",
+                "value":15
             }
         ]
     },
@@ -10469,6 +10476,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":93
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"fey3_sack",
+                "value":1
             }
         ]
     },

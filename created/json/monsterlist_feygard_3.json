@@ -583,5 +583,10 @@
         "name":"Fel",
         "iconID":"monsters_ld_edit:81",
         "horizontalFlipChance":100
+    },
+    {
+        "id":"fey3_lurking_lizard",
+        "name":"Lurking redscale",
+        "iconID":"monsters_fatboy73:22"
     }
 ]

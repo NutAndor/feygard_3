@@ -109,6 +109,7 @@
     {
         "id":"fey3_twins",
         "name":"Brotherly feud",
+        "showInLog":1,
         "stages":[
             {
                 "progress":1,

@@ -263,7 +263,7 @@
     <property name="place" value="west"/>
    </properties>
   </object>
-  <object name="east" type="mapchange" x="416" y="96" width="32" height="32">
+  <object name="east1" type="mapchange" x="416" y="96" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_rightwing3"/>
     <property name="place" value="west"/>

@@ -419,6 +419,14 @@
             {
                 "progress":109,
                 "logText":"109=can crawl out of the fireplace"
+            },
+            {
+                "progress":110,
+                "logText":"110=zugoi whisper"
+            },
+            {
+                "progress":111,
+                "logText":"111=unlocks door"
             }
         ]
     },

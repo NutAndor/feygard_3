@@ -214,7 +214,7 @@
  </layer>
  <layer id="5" name="Top" width="9" height="9">
   <data encoding="base64" compression="zlib">
-   eJxjYCAOvJYfuWrQwW80PQASVwhh
+   eJxjYCAOvJYfuWoIAQAA1gdH
   </data>
  </layer>
  <layer id="6" name="Walkable" width="9" height="9" visible="0">

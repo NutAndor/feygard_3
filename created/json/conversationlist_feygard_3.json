@@ -5545,7 +5545,14 @@
             },
             {
                 "text":"[Use the bundle of keys to unlock it.] [Release version]",
-                "nextPhraseID":"fey3_tower_hatch3"
+                "nextPhraseID":"fey3_tower_hatch3",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"fey3_towerkeys",
+                        "value":1
+                    }
+                ]
             }
         ]
     },
@@ -11407,7 +11414,24 @@
         ]
     },
     {
-        "id":"fey3_amerilo_selector"
+        "id":"fey3_amerilo_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":6
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo0"
+            }
+        ]
     },
     {
         "id":"fey3_emerion_selector"
@@ -11465,7 +11489,7 @@
                 "nextPhraseID":"fey3_maid_nag0"
             },
             {
-                "text":"No, and cut out these weird assumptions.",
+                "text":"No, and cut out these weird assumptions!",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -11496,7 +11520,7 @@
                 "nextPhraseID":"fey3_maid_nag0"
             },
             {
-                "text":"No, and cut out these weird assumptions.",
+                "text":"No, and cut out these weird assumptions!",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -11545,7 +11569,7 @@
                 "nextPhraseID":"fey3_maid_nag0"
             },
             {
-                "text":"No, and cut out these weird assumptions.",
+                "text":"No, and cut out these weird assumptions!",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -11767,5 +11791,417 @@
                 "nextPhraseID":"X"
             }
         ]
+    },
+    {
+        "id":"fey3_imprisonedman",
+        "message":"I'm gonna rot in this cell as an innocent man!",
+        "switchToNPC":"fey3_imprisoned",
+        "replies":[
+            {
+                "text":"Huh, why is that?",
+                "nextPhraseID":"fey3_imprisonedman1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_imprisonedman1",
+        "message":"I didn't do anything wrong! All I did was loiter on the road, and then they said: \"You're eating the puppies! You're eating the anklebiters!\"",
+        "replies":[
+            {
+                "text":"Been there, done that. Can't say their suspicions are unfounded.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"That's rough buddy.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi16",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":6
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi15",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":5
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi0",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":4
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi1",
+        "message":"Hi, kid. Name's Zugoi. You don't look like you belong with these fellows, so I have a proposal to make.",
+        "replies":[
+            {
+                "text":"What is it?",
+                "nextPhraseID":"fey3_zugoi2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoiwhisper",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoiwhisper1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":110,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoiwhisper1",
+        "message":"Psst! hey, kid! Come over here!",
+        "switchToNPC":"fey3_basement_npc0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoiwhishper2"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":110
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi0",
+        "message":"Hey, you changed your mind? Up for helping me now?",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi17"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoiwhishper2",
+        "message":"This fatty can't even escape on his own, haha.",
+        "switchToNPC":"fey3_fel",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoiwhisper3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoiwhisper3",
+        "message":"Shh, pipe it down, Fel! Not now!",
+        "switchToNPC":"fey3_basement_npc0"
+    },
+    {
+        "id":"fey3_zugoi2",
+        "message":"Zugoi's arm rises, and a puppet on his hand begins to speak.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi3",
+        "message":"Remember what you did to Mi-",
+        "switchToNPC":"fey3_fel",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi4",
+        "message":"Mystery! What a mystery it is when the puppet speaks! Are you entertained?",
+        "switchToNPC":"fey3_basement_npc0",
+        "replies":[
+            {
+                "text":"I thought you wanted to tell me something.",
+                "nextPhraseID":"fey3_zugoi5"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi5",
+        "message":"Right. My companion and I are travelling entertainers, not this puppet freak on my arm, by the way.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi6"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi6",
+        "message":"Let's just say we caught wind of a treasure hidden in this manor and wanted to \"see\" it for ourselves. We came here in the evening, hoping to secure a room in exchange for a comedy play.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi7"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi7",
+        "message":"The guards sent us away at the gate, and then that boorish servant slammed us to the ground at the back entrance.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi8"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi8",
+        "message":"I have no business being here, and my companion has escaped. If you help me by distracting the guard, I'll tell you where to find the Lord's secret vault.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi9"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi9",
+        "message":"Balderdash! He always invents some buffoonery. Don't believe him.",
+        "switchToNPC":"fey3_fel",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi10"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi10",
+        "message":"Zugoi covers the hand puppet's mouth with his hand.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi11"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi11",
+        "message":"Don't listen to this fool's talk. You won't regret helping me, kid.",
+        "switchToNPC":"fey3_basement_npc0",
+        "replies":[
+            {
+                "text":"You had me at the treasure part. No need to elaborate further.",
+                "nextPhraseID":"fey3_zugoi13"
+            },
+            {
+                "text":"I think I'd rather not involve myself in this, sounds risky.",
+                "nextPhraseID":"fey3_zugoi12"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi12",
+        "message":"Eh, you don't come across such an opportunity every day, kid.",
+        "switchToNPC":"fey3_fel",
+        "replies":[
+            {
+                "text":"Fine, I'll help you!",
+                "nextPhraseID":"fey3_zugoi13"
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi14"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi13",
+        "message":"Great, find some way to make the guard leave for a moment or two. I'll do the rest myself.",
+        "switchToNPC":"fey3_basement_npc0",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":5
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":4
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi14",
+        "replies":[
+            {
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":4
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi15",
+        "message":"Find some way to distract the guard and make him leave. Fel and I will be cheering you on. Encouragement is our forte!",
+        "replies":[
+            {
+                "text":"I trust that will be enough. I won't be going around looking for jail keys.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi16",
+        "message":"Nice one, kid! He left salivating!",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_zugoi19"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi17",
+        "message":"Brutal! Now he's begging. How humiliating!",
+        "switchToNPC":"fey3_fel",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi18"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi18",
+        "message":"I'm seriously on the ropes here! Hey, I know. I'll throw in Fel as a bonus.",
+        "switchToNPC":"fey3_basement_npc0",
+        "replies":[
+            {
+                "text":"Fine, I'll help you. Just keep the puppet.",
+                "nextPhraseID":"fey3_zugoi13"
+            },
+            {
+                "text":"No way! I don't need that thing haunting me!",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi19",
+        "message":"Zugoi unlocks the jail cell so fast, leaving you no time to observe the trick he used.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi20"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":111
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi20",
+        "message":"As part of our deal, I'll tell you the Lord's secret. Allegedly, each fireplace has a secret compartment leading to a hidden vault.",
+        "switchToNPC":"fey3_basement_npc0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi21"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi21",
+        "message":" I'll be running south, and you won't be seeing me leave Nor City's taverns anytime soon. I've had enough of Feygard!",
+        "switchToNPC":"fey3_basement_npc0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi22"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi22",
+        "message":"Adieu, friend! Don't let the scoundrels and miscreants of this world get the better of you, as Zugoi did!",
+        "switchToNPC":"fey3_fel",
+        "replies":[
+            {
+                "text":"Bye-bye, Fel. Bye-bye, Zugoi.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":10
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo",
+        "message":"Grr, you must have collaborated with that dirty intruder to trip me up. I can't report you despite that. They'll know I left my post."
+    },
+    {
+        "id":"fey3_amerilo0"
     }
 ]

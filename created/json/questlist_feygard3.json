@@ -427,6 +427,74 @@
             {
                 "progress":111,
                 "logText":"111=unlocks door"
+            },
+            {
+                "progress":112,
+                "logText":"112=amerilo talked to after coming back"
+            },
+            {
+                "progress":113,
+                "logText":"113=amerilo despwans"
+            },
+            {
+                "progress":114,
+                "logText":"114=amerilo coming back"
+            },
+            {
+                "progress":115,
+                "logText":"115=Told amerilo about feydelights"
+            },
+            {
+                "progress":116,
+                "logText":"116=told amerilo about the slacker"
+            },
+            {
+                "progress":117,
+                "logText":"117=talked with slacker 1"
+            },
+            {
+                "progress":118,
+                "logText":"118=talked with slacker 2"
+            },
+            {
+                "progress":119,
+                "logText":"119=mina killed"
+            },
+            {
+                "progress":120,
+                "logText":"120=mina spawned"
+            },
+            {
+                "progress":121,
+                "logText":"121=robe of invisibility"
+            },
+            {
+                "progress":122,
+                "logText":"122=standing where you should to read the sign"
+            },
+            {
+                "progress":123,
+                "logText":"123=crystal of teleportation"
+            },
+            {
+                "progress":124,
+                "logText":"124=stone mask"
+            },
+            {
+                "progress":125,
+                "logText":"125=protector sword"
+            },
+            {
+                "progress":126,
+                "logText":"126=mask taken"
+            },
+            {
+                "progress":127,
+                "logText":"127=sword taken"
+            },
+            {
+                "progress":128,
+                "logText":"128=has an item currently stolen."
             }
         ]
     },

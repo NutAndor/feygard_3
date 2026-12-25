@@ -7168,7 +7168,7 @@
         "message":"I've been stuck here, lost all day. I'm at a loss as to what to do.",
         "replies":[
             {
-                "text":"Good luck with that.",
+                "text":"Good luck finding your way out.",
                 "nextPhraseID":"X"
             }
         ],
@@ -7183,6 +7183,17 @@
     {
         "id":"fey3_mina_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mina1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":120
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"fey3_mina"
@@ -11422,8 +11433,30 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":114
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
                         "requireID":"fey3_emerion_vault",
                         "value":6
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo6",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":7
                     }
                 ]
             },
@@ -11822,6 +11855,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"fey3_zugoi23",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":7
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"fey3_zugoi16",
                 "requires":[
                     {
@@ -11975,7 +12019,7 @@
     },
     {
         "id":"fey3_zugoi6",
-        "message":"Let's just say we caught wind of a treasure hidden in this manor and wanted to \"see\" it for ourselves. We came here in the evening, hoping to secure a room in exchange for a comedy play.",
+        "message":"Let's just say we caught wind of a treasure hidden in this manor and wanted to \"see\" it for ourselves. We came here in the evening, hoping to secure a room in exchange for a comedy play at dinner.",
         "replies":[
             {
                 "text":"N",
@@ -11985,7 +12029,7 @@
     },
     {
         "id":"fey3_zugoi7",
-        "message":"The guards sent us away at the gate, and then that boorish servant slammed us to the ground at the back entrance.",
+        "message":"The guard sent us away at the gate, and then that boorish servant slammed us to the ground at the back entrance.",
         "replies":[
             {
                 "text":"N",
@@ -12049,7 +12093,7 @@
     },
     {
         "id":"fey3_zugoi12",
-        "message":"Eh, you don't come across such an opportunity every day, kid.",
+        "message":"Eh, you don't come across such an opportunity every day, amigo.",
         "switchToNPC":"fey3_fel",
         "replies":[
             {
@@ -12057,7 +12101,7 @@
                 "nextPhraseID":"fey3_zugoi13"
             },
             {
-                "text":"N",
+                "text":"Now you're agreeing with him?! I've had enough!",
                 "nextPhraseID":"fey3_zugoi14"
             }
         ]
@@ -12181,7 +12225,7 @@
     },
     {
         "id":"fey3_zugoi22",
-        "message":"Adieu, friend! Don't let the scoundrels and miscreants of this world get the better of you, as Zugoi did!",
+        "message":"Adieu, friend! Don't let the scoundrels and miscreants of Dhayavar get the better of you, as Zugoi did!",
         "switchToNPC":"fey3_fel",
         "replies":[
             {
@@ -12194,6 +12238,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_emerion_vault",
                 "value":10
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_basement_npc0",
+                "mapName":"feygard_chateau_basement5"
             }
         ]
     },
@@ -12202,6 +12251,768 @@
         "message":"Grr, you must have collaborated with that dirty intruder to trip me up. I can't report you despite that. They'll know I left my post."
     },
     {
-        "id":"fey3_amerilo0"
+        "id":"fey3_amerilo0",
+        "message":"I really can't tell if you're a guest or a servant. Guests wouldn't be wandering around the dungeon.",
+        "replies":[
+            {
+                "text":"I have something to tell you.",
+                "nextPhraseID":"fey3_amerilo1"
+            },
+            {
+                "text":"There must be some guests who are into that.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_sewer"
+    },
+    {
+        "id":"fey3_amerilo1",
+        "message":"What is it?",
+        "replies":[
+            {
+                "text":"The mini Feydelights are great, but they made a Feydelight in the kitchen and need a taste tester.",
+                "nextPhraseID":"fey3_amerilo2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"feygard_delicacy",
+                        "value":8
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":116,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"There is a chateau worker slacking off in the room where you keep the hay.",
+                "nextPhraseID":"fey_amerilo7",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":115,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":117
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo2",
+        "message":"You remember the sweet, alluring scent that wafted out of Philippa's oven.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo3"
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo3",
+        "message":"[Almost salivating.] Ella needs me to taste-test it? I'm Ella's top guy!",
+        "switchToNPC":"fey3_chateau_guard1",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo4"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":115
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo4",
+        "message":"Err, I'll be leaving for a moment. Don't tell anyone I left my post.",
+        "replies":[
+            {
+                "text":"Sure, I wont.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":6,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":7,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":116
+                    }
+                ]
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":113
+            },
+            {
+                "rewardType":"createTimer",
+                "rewardID":"fey3_amerilo"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_chateau_guard1",
+                "mapName":"feygard_chateau_leftwing2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_chateau_guard1",
+                "mapName":"feygard_chateau_basement",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":116
+                    }
+                ]
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_chateau_guard1",
+                "mapName":"feygard_chateau_basement5"
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_derbum6",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":7
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_derbum"
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum",
+        "message":"Zzzz... Zzzz...",
+        "replies":[
+            {
+                "text":"Hey!",
+                "nextPhraseID":"fey3_derbum1"
+            },
+            {
+                "text":"Sheesh, fell asleep again?",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":117
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum1",
+        "message":"AAH! My heart nearly jumped out of my chest! Thought it was Amerilo for a second. That guy's the last one I'd want to catch me like this.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_derbum2"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":117
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum2",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_derbum3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":118
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_derbum4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum3",
+        "message":"You again? It wasn't funny the first time, and it isn't funny this time.",
+        "replies":[
+            {
+                "text":"Everyone's up and about. I did you a favor.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum4",
+        "message":"What do you want, kiddo? ",
+        "replies":[
+            {
+                "text":"Nothing, just wanted to see what you're up to.",
+                "nextPhraseID":"fey3_derbum5"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":118
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum5",
+        "message":"So, a prank with nothing of worth. Got it.",
+        "replies":[
+            {
+                "text":"Pretty much.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_derbum6",
+        "message":"So you called Amerilo to chew on me, all for some rest? You are a villain!",
+        "replies":[
+            {
+                "text":"You're mischaracterizing me. Circumstances called for it.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Sorry, it was for the greater good. [Not really.]",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo6",
+        "message":"Good of you to report this misbehavior to me. He shouldn't be out partying with the cityfolk at the tavern so often."
+    },
+    {
+        "id":"fey3_amerilo5",
+        "message":"I can already smell the sweet aroma, but Ella hasn't said a word. I guess that means I should be patient and wait a little."
+    },
+    {
+        "id":"fey_amerilo7",
+        "message":"Ah, Derbum has been out having fun till late again. I'll give him an earful.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo4"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":116
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo_return",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_amerilo_return0",
+                "requires":[
+                    {
+                        "requireType":"timerElapsed",
+                        "requireID":"fey3_amerilo",
+                        "value":8
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":113
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":114,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_amerilo_return0",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":114
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_chateau_guard1",
+                "mapName":"feygard_chateau_basement5"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_chateau_guard1",
+                "mapName":"feygard_chateau_leftwing2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_chateau_guard1",
+                "mapName":"feygard_chateau_basement"
+            }
+        ]
+    },
+    {
+        "id":"fey3_zugoi23",
+        "message":"Nice one, kid! He left all smug!",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zugoi19"
+            }
+        ]
+    },
+    {
+        "id":"fey3_minamist",
+        "message":"That's my special jester trick: jester mist! You're not getting away that easily!",
+        "switchToNPC":"fey3_basement_npc"
+    },
+    {
+        "id":"fey3_mina1",
+        "message":"You've beat me at the labyrinth but the whole treasure rightfully belongs to me!",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_mina2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mina2",
+        "message":"And Zugoi. Probably. Who knows.",
+        "replies":[
+            {
+                "text":"Well, first come first serve.",
+                "nextPhraseID":"fey3_mina5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":35
+                    }
+                ]
+            },
+            {
+                "text":"I didn't even steal anything.",
+                "nextPhraseID":"fey3_mina3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":30
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_mina3",
+        "message":"Yeah, yeah. And I'm a unicorn. No more yapping.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mina4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mina4",
+        "message":"Battle jester mode: ACTIVATED!",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mina6"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":40
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_armored_mina",
+                "mapName":"feygard_chateau_secret2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"fey3_basement_npc",
+                "mapName":"feygard_chateau_secret2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mina5",
+        "message":"I'll be the first to take a serving out of you.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mina4"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mina6",
+        "message":"Mina takes off her jester outfit, revealing a pristine suit of armor.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"That's quite the costume change!",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"The fool's act is over. Should've stayed a fool forever.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_robe",
+        "message":"In front of you stands an empty wooden stand, seemingly meant for a robe or suit of armor. Next to it is a sign bearing an inscription.",
+        "replies":[
+            {
+                "text":"If it's the Robe of Invisibility, then it must be there. Let's check it!",
+                "nextPhraseID":"fey3_robe1"
+            },
+            {
+                "text":"[Read the sign.]",
+                "nextPhraseID":"fey3_robe_sign"
+            }
+        ]
+    },
+    {
+        "id":"fey3_robe_sign",
+        "message":"You examine the sign on the wall. It reads: \"A teleportation crystal gifted to House Corvant by His Majesty, King Luthor. It connects to the summit of the Sacred Mountain of Elythara.\"\n\n[Inscribed more recently.]\n\n\"Ronathan, my son, should you find this inscription, heed my warning. Do not touch the crystal. It will carry you to a desolate mountaintop inhabited by wyverns. You would never make it back alive.\"",
+        "replies":[
+            {
+                "text":"Huh, is it invisible from the start, or what?!",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":121
+            }
+        ]
+    },
+    {
+        "id":"fey3_robe1",
+        "message":"You feel around the stand but find nothing. The robe really must be missing.",
+        "replies":[
+            {
+                "text":"Oh.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_robe_sign0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_robe_sign",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":122
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_read_remove",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":122
+            }
+        ]
+    },
+    {
+        "id":"fey3_read",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":122
+            }
+        ]
+    },
+    {
+        "id":"fey3_crystal",
+        "message":"In front of you is a large naturally occurring crystal, with an unusual energy shimmering within. Next to it is a sign bearing an inscription.",
+        "replies":[
+            {
+                "text":"If it's a teleportation crystal, then it must send me somewhere else. Let's touch it!",
+                "nextPhraseID":"fey3_crystal_selector",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":123
+                    }
+                ]
+            },
+            {
+                "text":"[Read the sign.]",
+                "nextPhraseID":"fey3_crystal_sign"
+            }
+        ]
+    },
+    {
+        "id":"fey3_crystal_sign",
+        "message":"You examine the sign on the wall. It reads: \"A teleportation crystal gifted to House Corvant by His Majesty, King Luthor. It connects to the summit of the Sacred Mountain of Elythara.\"\n\n[Inscribed more recently.]\n\n\"Ronathan, my son, should you find this inscription, heed my warning. Do not touch the crystal. It will carry you to a desolate mountaintop inhabited by wyverns. You would never make it back alive.\"",
+        "replies":[
+            {
+                "text":"A teleportation crystal. I see.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":123
+            }
+        ]
+    },
+    {
+        "id":"fey3_crystal_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_crystal_notteleport"
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_crystal_teleport"
+            }
+        ]
+    },
+    {
+        "id":"fey3_crystal_notteleport",
+        "message":"You touch the crystal, expecting your surroundings to change. But nothing happens, and you feel no different.",
+        "replies":[
+            {
+                "text":"Huh, is it broken?",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_crystal_teleport",
+        "message":"[PLACEHOLDER FOR FUTURE RELEASE] It will connect to a crystal atop a mountain east. Importantly, only after the quest is over."
+    },
+    {
+        "id":"fey3_crystal_sign0",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_crystal_sign",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":122
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask",
+        "message":"In front of you is a cloth-covered table with an ornate stone mask on it. Next to it is a sign bearing an inscription.",
+        "replies":[
+            {
+                "text":"[Read the sign.]",
+                "nextPhraseID":"fey3_mask_sign"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_sign",
+        "message":"You examine the sign on the wall. It reads: \"This stone mask is a possession of the liches who ruled over humanity in ancient times before being annihilated by Elythara's light. Her light keeps the necromantic powers locked deep within.\"",
+        "replies":[
+            {
+                "text":"I have found quite a few of those.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":124
+            }
+        ]
+    },
+    {
+        "id":"fey3_minadead",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_minadead1",
+                "requires":[
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"fey3_armored_mina",
+                        "value":1
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":119,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_minadead1",
+        "message":"Mina lies dead. No more of her jester magicks.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_minadead2"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":43
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":119
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":120
+            }
+        ]
+    },
+    {
+        "id":"fey3_minadead2",
+        "message":"However, you poke at her body and realize it's a life-sized doll!",
+        "replies":[
+            {
+                "text":"What...?",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"fey3_minadust",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_minadust1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":120
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":119,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_minadust1",
+        "message":"You step closer to the doorway blocked by a pink mist, feeling an instinctive urge to jump through it.",
+        "replies":[
+            {
+                "text":"N"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"dust",
+                "mapName":"feygard_chateau_secret2"
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword"
     }
 ]

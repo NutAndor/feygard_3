@@ -96,6 +96,7 @@
     {
         "id":"fey3_axequest",
         "name":"The enchanted axe",
+        "showInLog":1,
         "stages":[
             {
                 "progress":1,
@@ -193,6 +194,10 @@
                 "logText":"I distracted the guard by telling him there was someone giving out mini Feydelights outside."
             },
             {
+                "progress":7,
+                "logText":"I distracted the guard by telling him there was a chateau servant slacking off."
+            },
+            {
                 "progress":10,
                 "logText":"Zugoi quickly unlocked his cell door and escaped, but not before revealing that there is a secret passage inside each fireplace in the chateau."
             },
@@ -221,6 +226,10 @@
                 "logText":"On the way out, Mina confronted me in battle to claim the entire vault for herself. She took off her jester outfit to reveal a pristine suit of armor."
             },
             {
+                "progress":43,
+                "logText":"I killed Mina, so her jester dust should dispel."
+            },
+            {
                 "progress":45,
                 "logText":"I successfully made it out of the vault passages.",
                 "finishesQuest":1
@@ -230,6 +239,7 @@
     {
         "id":"fey3_watertemple",
         "name":"Silver and Shadow",
+        "showInLog":1,
         "stages":[
             {
                 "progress":0,
@@ -240,6 +250,7 @@
     {
         "id":"fey3_watertemple_continuation",
         "name":"Under the sanctuary",
+        "showInLog":1,
         "stages":[
             {
                 "progress":0,

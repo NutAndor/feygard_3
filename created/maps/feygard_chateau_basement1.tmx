@@ -229,7 +229,7 @@
    eJy7Kc/AcHOIYGSAT54UfbgALjlS3IEP4NJHjLtIsY+csCVVLzb9tLSPGIArbMm1l5BaAPHKgdE=
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="south" type="mapchange" x="192" y="448" width="64" height="32">
    <properties>
     <property name="map" value="feygard_chateau_basement"/>
@@ -252,6 +252,11 @@
    <properties>
     <property name="map" value="feygard_chateau_leftwing3"/>
     <property name="place" value="basement"/>
+   </properties>
+  </object>
+  <object name="fey3_amerilo_return" type="script" x="352" y="128" width="32" height="288">
+   <properties>
+    <property name="when" value="enter"/>
    </properties>
   </object>
  </objectgroup>

@@ -393,7 +393,8 @@
     {
         "id":"fey3_sewerguard",
         "name":"Sewer guard",
-        "iconID":"monsters_ld_edit:39"
+        "iconID":"monsters_ld_edit:39",
+        "phraseID":"fey3_sewer"
     },
     {
         "id":"fey3_villager",
@@ -504,6 +505,7 @@
         "id":"fey3_basement_npc",
         "name":"Mina",
         "iconID":"monsters_ld1:92",
+        "horizontalFlipChance":100,
         "phraseID":"fey3_mina_selector"
     },
     {
@@ -560,7 +562,10 @@
     {
         "id":"fey3_armored_mina",
         "name":"Armored Mina",
-        "iconID":"monsters_ld_edit:76"
+        "iconID":"monsters_ld_edit:76",
+        "unique":1,
+        "monsterClass":"humanoid",
+        "horizontalFlipChance":1
     },
     {
         "id":"fey3_orchardworker",
@@ -595,5 +600,11 @@
         "id":"fey3_chieftain",
         "name":"Redscale chieftain",
         "iconID":"monsters_fatboy73:22"
+    },
+    {
+        "id":"fey3_slacker",
+        "name":"Derbum",
+        "iconID":"monsters_ld_edit:107",
+        "phraseID":"fey3_derbum_selector"
     }
 ]

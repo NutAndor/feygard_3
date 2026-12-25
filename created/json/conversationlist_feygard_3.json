@@ -12665,6 +12665,17 @@
                         "value":30
                     }
                 ]
+            },
+            {
+                "text":"I didn't even steal anything.",
+                "nextPhraseID":"fey3_mina3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":34
+                    }
+                ]
             }
         ]
     },
@@ -12736,7 +12747,14 @@
         "replies":[
             {
                 "text":"If it's the Robe of Invisibility, then it must be there. Let's check it!",
-                "nextPhraseID":"fey3_robe1"
+                "nextPhraseID":"fey3_robe1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":121
+                    }
+                ]
             },
             {
                 "text":"[Read the sign.]",
@@ -12746,7 +12764,7 @@
     },
     {
         "id":"fey3_robe_sign",
-        "message":"You examine the sign on the wall. It reads: \"A teleportation crystal gifted to House Corvant by His Majesty, King Luthor. It connects to the summit of the Sacred Mountain of Elythara.\"\n\n[Inscribed more recently.]\n\n\"Ronathan, my son, should you find this inscription, heed my warning. Do not touch the crystal. It will carry you to a desolate mountaintop inhabited by wyverns. You would never make it back alive.\"",
+        "message":"You examine the sign on the wall. It reads: \"The Robe of Invisibility, a great inheritance from the era of our Goddess.\"",
         "replies":[
             {
                 "text":"Huh, is it invisible from the start, or what?!",
@@ -12763,7 +12781,7 @@
     },
     {
         "id":"fey3_robe1",
-        "message":"You feel around the stand but find nothing. The robe really must be missing.",
+        "message":"You feel around the stand but find nothing. The robe really must be missing!",
         "replies":[
             {
                 "text":"Oh.",
@@ -12893,6 +12911,17 @@
         "message":"In front of you is a cloth-covered table with an ornate stone mask on it. Next to it is a sign bearing an inscription.",
         "replies":[
             {
+                "text":"I'll take it for myself.",
+                "nextPhraseID":"fey3_mask_hesitation",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":124
+                    }
+                ]
+            },
+            {
                 "text":"[Read the sign.]",
                 "nextPhraseID":"fey3_mask_sign"
             }
@@ -13013,6 +13042,456 @@
         ]
     },
     {
-        "id":"fey3_sword"
+        "id":"fey3_sword",
+        "message":"In front of you is a wide cloth-covered table with a magnificent broadsword on display. Next to it is a sign bearing an inscription.",
+        "replies":[
+            {
+                "text":"I'll take it for myself.",
+                "nextPhraseID":"fey3_sword_hesitation",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":125
+                    }
+                ]
+            },
+            {
+                "text":"[Read the sign.]",
+                "nextPhraseID":"fey3_sword_sign"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mask",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":126,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mask_taken"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_taken",
+        "message":"In front of you is a cloth-covered table, empty where the mask of undeath once sat. Next to it is a sign bearing an inscription.",
+        "replies":[
+            {
+                "text":"[Place the mask back.]",
+                "nextPhraseID":"fey3_mask_return",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"fey3_deathmask",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"[Read the sign.]",
+                "nextPhraseID":"fey3_mask_sign"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_return",
+        "message":"You carefully arrange the mask back on the cloth.",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":128,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":127,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":126
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":129
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_hesitation",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mask_take",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":131
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_mask_hesitation0"
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_take",
+        "message":"You take the stone mask off the table and examine it in your hands.",
+        "replies":[
+            {
+                "text":"Will make a fine addition to my collection.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"fey3_deathmask",
+                "value":1
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":126
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":128
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":132
+            }
+        ]
+    },
+    {
+        "id":"fey3_mask_hesitation0",
+        "message":"You stop and hesitate. The Lord must value these greatly, and you wouldn't be any better than the troublemaker in jail if you took them.",
+        "replies":[
+            {
+                "text":"It's mine now.",
+                "nextPhraseID":"fey3_mask_take"
+            },
+            {
+                "text":"Curiousity is one thing but theft is another. I'm overstepping.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":131
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_sword",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":127,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_sword_taken"
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_taken",
+        "message":"In front of you is a wide cloth-covered table, empty where the Sword of the guardian once sat. Next to it is a sign bearing an inscription.",
+        "replies":[
+            {
+                "text":"[Place the sword back.]",
+                "nextPhraseID":"fey3_sword_return",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"fey3_weapon"
+                    }
+                ]
+            },
+            {
+                "text":"[Read the sign.]",
+                "nextPhraseID":"fey3_sword_sign"
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_sign",
+        "message":"You examine the sign on the wall. It reads: \"Before you is the Sword of the guardian, a symbol of House Corvant and its predecessors. May it remind you, our young Lord, that you carry the responsibility to protect these lands as our ancestors did. Glory to Feygard, glory to Elythara!\"",
+        "replies":[
+            {
+                "text":"A sword. How interesting.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":125
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_hesitation",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_sword_take",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":131
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_sword_hesitation0"
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_return",
+        "message":"You carefully put the sword back on display.",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":128,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":129,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":127
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":130
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_take",
+        "message":"You take the broadsword off the table and examine it in your hands.",
+        "replies":[
+            {
+                "text":"Will make a fine addition to my collection.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"fey3_weapon",
+                "value":1
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":127
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":128
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":132
+            }
+        ]
+    },
+    {
+        "id":"fey3_sword_hesitation0",
+        "message":"You stop and hesitate. The Lord must value these greatly, and you wouldn't be any better than the troublemaker in jail if you took them.",
+        "replies":[
+            {
+                "text":"It's mine now.",
+                "nextPhraseID":"fey3_sword_take"
+            },
+            {
+                "text":"Curiousity is one thing but theft is another. I'm overstepping.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":131
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_amazing",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_vault_amazing1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":133,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_amazing1",
+        "message":"You enter the room and examine your surroundings. It seems like you've reached the secret vault.",
+        "replies":[
+            {
+                "text":"Wow, I'm so excited to look around!"
+            },
+            {
+                "text":"I hope my curiosity won't be a source of trouble...",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":133
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_leave",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_vault_leave0",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":133
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":134,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_leave0",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":30,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":132,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":128,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":34,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":132
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":128,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":35,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":128
+                    }
+                ]
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":134
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":120
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"fey3_basement_npc",
+                "mapName":"feygard_chateau_secret2"
+            }
+        ]
     }
 ]

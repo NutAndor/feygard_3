@@ -218,6 +218,10 @@
                 "logText":"I reached the vault room, but I opted not to steal from Lord Emerion."
             },
             {
+                "progress":34,
+                "logText":"I reached the vault room and fiddled with some valuables. Choosing not to stoop so low, I put them back where they belong."
+            },
+            {
                 "progress":35,
                 "logText":"I reached the vault room and took a few valuable items."
             },

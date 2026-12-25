@@ -495,6 +495,30 @@
             {
                 "progress":128,
                 "logText":"128=has an item currently stolen."
+            },
+            {
+                "progress":129,
+                "logText":"129=mask returned"
+            },
+            {
+                "progress":130,
+                "logText":"130=sword returned"
+            },
+            {
+                "progress":131,
+                "logText":"131=first hesitation to steal"
+            },
+            {
+                "progress":132,
+                "logText":"132=items were stolen at some point (even if returned)"
+            },
+            {
+                "progress":133,
+                "logText":"133=amazement at the vault"
+            },
+            {
+                "progress":134,
+                "logText":"134=leave calculation script"
             }
         ]
     },

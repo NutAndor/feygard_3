@@ -65,10 +65,32 @@
     {
         "id":"fey3_deathmask",
         "iconID":"items_newb_edit:0",
-        "name":"Mask of undeath",
-        "displaytype":"rare",
+        "name":"Mask of Undeath",
+        "displaytype":"extraordinary",
         "category":"hd_lthr",
-        "description":"An eerie mask that grants the wearer blood-sucking abilities."
+        "description":"An eerie mask that grants the wearer blood-sucking abilities.",
+        "equipEffect":{
+            "increaseMaxHP":20,
+            "increaseAttackChance":-15,
+            "addedConditions":[
+                {
+                    "condition":"curse_undead",
+                    "magnitude":2
+                }
+            ]
+        },
+        "hitEffect":{
+            "increaseCurrentHP":{
+                "min":0,
+                "max":2
+            }
+        },
+        "killEffect":{
+            "increaseCurrentHP":{
+                "min":3,
+                "max":6
+            }
+        }
     },
     {
         "id":"fey3_weapon",
@@ -76,7 +98,13 @@
         "name":"Sword of the guardian",
         "displaytype":"rare",
         "category":"bsword",
-        "description":""
+        "description":"A treasure of House Corvant. Protecting the north for generations.",
+        "equipEffect":{
+            "increaseAttackCost":6,
+            "increaseAttackChance":15,
+            "increaseBlockChance":20,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"fey3_cookie",

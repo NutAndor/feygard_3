@@ -96,6 +96,7 @@
     {
         "id":"fey3_axequest",
         "name":"The enchanted axe",
+        "showInLog":1,
         "stages":[
             {
                 "progress":1,
@@ -109,6 +110,7 @@
     {
         "id":"fey3_twins",
         "name":"Brotherly feud",
+        "showInLog":1,
         "stages":[
             {
                 "progress":1,
@@ -148,11 +150,11 @@
             },
             {
                 "progress":40,
-                "logText":"I told Teremy he was being summoned to the library urgently, he said he will after he's done with the work"
+                "logText":"I told Teremy he was being summoned to the library urgently. He said he will after he's done with the work"
             },
             {
                 "progress":44,
-                "logText":"Teremy finished the work he was doing and left, I should go after him."
+                "logText":"Teremy finished the work he was doing and left. I should go after him."
             },
             {
                 "progress":45,
@@ -189,7 +191,11 @@
             },
             {
                 "progress":6,
-                "logText":"I distracted the guard by telling him there was someone giving out mini Feydelights outside."
+                "logText":"I distracted the guard by telling him there was someone giving out Mini Feydelights outside."
+            },
+            {
+                "progress":7,
+                "logText":"I distracted the guard by telling him there was a chateau servant slacking off."
             },
             {
                 "progress":10,
@@ -205,11 +211,15 @@
             },
             {
                 "progress":25,
-                "logText":"In the underground labyrinth, I came across a woman jester named Mina, who, dumbfounded, couldn't manage to traverse the confusing passages."
+                "logText":"In the underground labyrinth, I came across a jester named Mina, who, dumbfounded, couldn't manage to traverse the confusing passages."
             },
             {
                 "progress":30,
                 "logText":"I reached the vault room, but I opted not to steal from Lord Emerion."
+            },
+            {
+                "progress":34,
+                "logText":"I reached the vault room and fiddled with some valuables. Choosing not to stoop so low, I put them back where they belong."
             },
             {
                 "progress":35,
@@ -218,6 +228,10 @@
             {
                 "progress":40,
                 "logText":"On the way out, Mina confronted me in battle to claim the entire vault for herself. She took off her jester outfit to reveal a pristine suit of armor."
+            },
+            {
+                "progress":43,
+                "logText":"I killed Mina, so her jester mist should dissipate."
             },
             {
                 "progress":45,
@@ -229,6 +243,7 @@
     {
         "id":"fey3_watertemple",
         "name":"Silver and Shadow",
+        "showInLog":1,
         "stages":[
             {
                 "progress":0,
@@ -239,6 +254,7 @@
     {
         "id":"fey3_watertemple_continuation",
         "name":"Under the sanctuary",
+        "showInLog":1,
         "stages":[
             {
                 "progress":0,

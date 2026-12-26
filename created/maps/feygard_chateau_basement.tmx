@@ -208,12 +208,12 @@
  </layer>
  <layer name="Objects" width="14" height="8">
   <data encoding="base64" compression="zlib">
-   eJxjYCAfNEtSoBkHmMOKW26jAAPDJiCeCsTTgLgZSe0aVoR4I5oZB4Fih6ByhACyXnRzcIHNQHO3YDEb5p6pWOzGJkYOAAA1EQ/T
+   eJxjYCAfNEtSoBkHmMOKW26jAAPDJiCeCsTTgLgZSe0aVoR4I5oZB4Fih6ByuAA2vejm4AKbgfq2YDEbZuZULHZjEyMHAAAgUBEe
   </data>
  </layer>
  <layer name="Above" width="14" height="8">
   <data encoding="base64" compression="zlib">
-   eJxjYBg40CrAwNAGxMWs2MXx6SEVTCVDD7qdLVjsJtc9lOqFAQBuDAlK
+   eJxjYBg40CrAwNAGxMWs2MXx6SFkJjqYikcPse5swWI2IfcQYy4lAACD8wp1
   </data>
  </layer>
  <layer name="Top" width="14" height="8">
@@ -223,7 +223,7 @@
  </layer>
  <layer name="Walkable" width="14" height="8" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy7Kc/AcBMLhgFscvjwQOlD14vLLEKAVPX49BDjVnL8jIwB/elMiQ==
+   eJy7Kc/AcBMLhgFscvjwQOlD14vLLEKAVPW47CZkFiF3EosBhehLkQ==
   </data>
  </layer>
  <objectgroup name="Mapevents" visible="0">
@@ -234,7 +234,19 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Spawn">
+  <object name="fey3_slacker" type="spawn" x="320" y="128" width="64" height="64">
+   <properties>
+    <property name="spawngroup" value="fey3_slacker"/>
+   </properties>
+  </object>
+  <object name="fey3_chateau_guard1" type="spawn" x="224" y="160" width="64" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="fey3_chateau_guard1"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0"/>
 </map>

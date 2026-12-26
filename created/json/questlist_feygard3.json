@@ -118,11 +118,11 @@
             },
             {
                 "progress":24,
-                "logText":"24=tower floor blocked"
+                "logText":"24=tower floor blocker-1"
             },
             {
                 "progress":25,
-                "logText":"25=tower ladder free"
+                "logText":"25=tower floor blocker-2"
             },
             {
                 "progress":26,

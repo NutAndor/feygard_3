@@ -3886,12 +3886,12 @@
         "id":"fey3_ladder_script_01",
         "rewards":[
             {
-                "rewardType":"questProgress",
+                "rewardType":"removeQuestProgress",
                 "rewardID":"fey3_nd",
                 "value":24
             },
             {
-                "rewardType":"removeQuestProgress",
+                "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":25
             }
@@ -3913,7 +3913,7 @@
         ]
     },
     {
-        "id":"fey3_ladder_script_11",
+        "id":"fey3_ladder_script_10",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -3921,7 +3921,7 @@
                 "value":24
             },
             {
-                "rewardType":"questProgress",
+                "rewardType":"removeQuestProgress",
                 "rewardID":"fey3_nd",
                 "value":25
             }
@@ -5507,6 +5507,21 @@
         ]
     },
     {
+        "id":"fey3_tower_lock",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":24
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":25
+            }
+        ]
+    },
+    {
         "id":"fey3_tower_teleport",
         "replies":[
             {
@@ -5519,6 +5534,13 @@
                         "value":32
                     }
                 ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":24
             }
         ]
     },

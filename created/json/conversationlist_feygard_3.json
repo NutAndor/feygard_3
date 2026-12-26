@@ -40,7 +40,7 @@
     },
     {
         "id":"fey3_guard_maingate1_12",
-        "message":"You were dealing with those weirdly dressed weirdos back there. I've been watching you.",
+        "message":"You were dealing with those oddly dressed weirdos back there. I've been watching you.",
         "replies":[
             {
                 "text":"N",
@@ -60,7 +60,7 @@
     },
     {
         "id":"fey3_guard_maingate1_30",
-        "message":"And what did it get me? A night under arrest and the next three days of peeling potatoes.",
+        "message":"And what did it get me? A night under arrest and three days of peeling potatoes after that.",
         "replies":[
             {
                 "text":"N",
@@ -70,7 +70,7 @@
     },
     {
         "id":"fey3_guard_maingate1_40",
-        "message":"I had left my post - they said.",
+        "message":"'You left your post' - they said.",
         "replies":[
             {
                 "text":"And had you?",
@@ -80,7 +80,7 @@
     },
     {
         "id":"fey3_guard_maingate1_50",
-        "message":"Of course. Yet I was supposed to guard the gate - they said.",
+        "message":"Of course. 'You were supposed to guard the gate' - they said.",
         "replies":[
             {
                 "text":"N",
@@ -291,7 +291,7 @@
         "message":"Hmm. What do you suggest?",
         "replies":[
             {
-                "text":"Summon him and put him down here. Preferably in a way that all the other guards can hear.",
+                "text":"Summon him and put him in his place here. Preferably in a way that all the other guards can hear.",
                 "nextPhraseID":"fey3_guard_maingate_right_50"
             }
         ]
@@ -558,7 +558,7 @@
     },
     {
         "id":"fey3_ogre_nc_10_a",
-        "message":"We tried. Time was just enough to place the markings, then the Feygard guards came and chased us away from the wall.",
+        "message":"We tried. We had just enough time to place the markings, then the Feygard guards came and chased us away from the wall.",
         "switchToNPC":"fey3_ogre_nc2",
         "replies":[
             {
@@ -809,7 +809,7 @@
     },
     {
         "id":"fey3_ogre_nc_20_a",
-        "message":"At the flowers near to the wall, the tiny ones, you place one of these crystals each.",
+        "message":"At the flowers near the wall, the tiny ones, place one of these crystals each.",
         "switchToNPC":"fey3_ogre_nc1",
         "replies":[
             {
@@ -1040,7 +1040,7 @@
     },
     {
         "id":"fey3_ogre_nc_20_v",
-        "message":"Oh, I see! Clever idea from you.",
+        "message":"Oh, I see! Clever idea of yours.",
         "switchToNPC":"fey3_ogre_nc3",
         "replies":[
             {
@@ -1051,7 +1051,7 @@
     },
     {
         "id":"fey3_ogre_nc_20_w",
-        "message":"Clever idea from Elythara, you mean. [another ouch from the baker]",
+        "message":"Clever idea of Elythara, you mean. [another ouch from the baker]",
         "switchToNPC":"fey3_ogre_nc1",
         "replies":[
             {
@@ -1161,7 +1161,7 @@
     },
     {
         "id":"fey3_ogre_nc_30_g",
-        "message":"So here are the four crystals, the six torches, and most important: the sign.",
+        "message":"So here are the four crystals, the six torches, and most importantly: the sign.",
         "switchToNPC":"fey3_ogre_nc3",
         "replies":[
             {
@@ -1210,7 +1210,7 @@
     },
     {
         "id":"fey3_ogre_nc_40",
-        "message":"Oh, you useless kid! Closed the ring of torches without placing the crystals!",
+        "message":"Oh, you useless kid! Closing the ring of torches without placing the crystals!",
         "switchToNPC":"fey3_ogre_nc1",
         "replies":[
             {

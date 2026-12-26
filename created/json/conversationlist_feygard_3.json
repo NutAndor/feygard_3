@@ -1317,15 +1317,15 @@
     },
     {
         "id":"fey3_ogre_nc_60",
-        "message":"The Ogre hasn't done anything useful yet. It's all your fault."
+        "message":"The ogre hasn't done anything useful yet. It's all your fault."
     },
     {
         "id":"fey3_ogre_nc_70",
-        "message":"Now there's a nice entrance, but the Ogre is watching it. Make him go away!"
+        "message":"Now there's a nice entrance, but the ogre is watching it. Make him go away!"
     },
     {
         "id":"fey3_ogre_nc_71",
-        "message":"The Ogre is there. But you have forgotten to install the sign! It's all your fault, you blockhead!"
+        "message":"The ogre is there. But you have forgotten to install the sign! It's all your fault, you blockhead!"
     },
     {
         "id":"fey3_ogre_nc_80",
@@ -2091,11 +2091,11 @@
     },
     {
         "id":"feygard3_camp_npc1_4",
-        "message":"The accommodations inside the city are fairly expensive. But the wait makes it so you can't simply leave and make camp outside, that's smart of them."
+        "message":"The accommodations inside the city are fairly expensive. But the wait makes it so you can't simply leave and make camp outside. That's smart of them."
     },
     {
         "id":"feygard3_camp_npc3_1",
-        "message":"We are bodyguards accompanying Sir Mathers for some business inside the city. He's over there at the gate.",
+        "message":"We are bodyguards accompanying Sir Mathers, who has some business inside the city. He's over there at the gate.",
         "replies":[
             {
                 "text":"N",
@@ -2126,7 +2126,7 @@
     },
     {
         "id":"feygard3_camp_npc3_3",
-        "message":"There's no question he can afford it, though we come from Nor City, so it must be a matter of principle. The pay's accommodating enough for the wait."
+        "message":"He could certainly afford one. Then again, we're from Nor City, so it must be a matter of principle. The pay's accommodating enough that we don't mind the wait."
     },
     {
         "id":"dbg_teleport_prj_feygard_3",
@@ -2624,7 +2624,7 @@
         "message":"Thank you for your help, $playername. I will stay here longer to keep an eye on these two.",
         "replies":[
             {
-                "text":"A shepherd girl from Lutfeld said that she's lost a goat which wandered into the woods. The story matches with the carcass to the left of here which had horns.",
+                "text":"A shepherd girl from Lutfeld said she'd lost a goat in the woods. The story matches the horned carcass west of here.",
                 "nextPhraseID":"fey3_caretaker12",
                 "requires":[
                     {
@@ -2670,10 +2670,10 @@
     },
     {
         "id":"fey3_carcass1",
-        "message":"The carcass looks fresh, but every piece of meat has been stripped clean from the bones and the horned skull.",
+        "message":"The carcass looks fresh, but every piece of meat has been stripped from the bones and the horned skull, leaving them clean.",
         "replies":[
             {
-                "text":"This must be what the caretaker was suspecting. Was it a horned anklebiter?",
+                "text":"This must be what the caretaker suspected. Was it a horned anklebiter?",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -2743,7 +2743,7 @@
                 ]
             },
             {
-                "text":"A shepherd girl from Lutfeld said that she's lost a goat which wandered into the woods. Incidentally, I also found a carcass to the left of here which had horns.",
+                "text":"A shepherd girl from Lutfeld said she'd lost a goat in the woods. Incidentally, I also found a horned carcass west of here.",
                 "nextPhraseID":"fey3_caretaker12",
                 "requires":[
                     {
@@ -2867,7 +2867,7 @@
     },
     {
         "id":"fey3_caretaker14",
-        "message":"The west side is where Lord Geomyr's keep is. Only soldiers, members of the nobility, and us caretakers are allowed to freely pass there.",
+        "message":"The west side is where Lord Geomyr's keep is. Only soldiers, members of the nobility, and us caretakers are allowed to pass freely there.",
         "replies":[
             {
                 "text":"I see, bye.",
@@ -3013,7 +3013,7 @@
     },
     {
         "id":"fey3_bridgeguard2",
-        "message":"Oh yes, anything for the glory of Feygard! Though I would've preferred being part of the royal garrisons around the kingdom.",
+        "message":"Oh yes, anything for the glory of Feygard! Though I would've preferred to be part of the royal garrisons around the kingdom.",
         "replies":[
             {
                 "text":"N",
@@ -3023,7 +3023,7 @@
     },
     {
         "id":"fey3_bridgeguard3",
-        "message":"Except at the border posts. I hear it's tough work, especially at the fortified outpost of Luthaven west of here.",
+        "message":"Except at the border. I hear it's tough work, especially at Luthaven's fortified border post, west of here.",
         "replies":[
             {
                 "text":"Can you tell me more about the garrisons? ",
@@ -3746,7 +3746,7 @@
     },
     {
         "id":"fey3_bridgeguard_garrison_ending",
-        "message":"That's all. I heard most of this from friends, and some from rumors whilst chatting here, just like I am now.",
+        "message":"That's all. I heard most of this from friends, and some from rumors I picked up while chatting here, just like I am now.",
         "replies":[
             {
                 "text":"Let me ask you something else.",
@@ -3923,11 +3923,11 @@
     },
     {
         "id":"fey3_tower_northwest1",
-        "message":"The road above cuts through the forest into an open area. You see a golden field of wheat and the blue shimmer of a river, going straight into the city of Feygard."
+        "message":"The road above cuts through the forest into an open area. You see a golden field of wheat and the blue shimmer of a river, flowing straight into the city of Feygard."
     },
     {
         "id":"fey3_tower_north1",
-        "message":"You see the Duleian Road cutting the forest in two halves, and past the forest, the magnificent walls of Feygard standing strong. Tall buildings rise majestically beyond them."
+        "message":"You see the Duleian Road cutting the forest into two halves, and past the forest, the magnificent walls of Feygard standing strong. Tall buildings rise majestically beyond them."
     },
     {
         "id":"fey3_tower_northeast1",
@@ -4037,7 +4037,7 @@
         "switchToNPC":"fey3_guard_arrest",
         "replies":[
             {
-                "text":"[What fools, to commit a crime when there are a dozen guards teeming at the gates nearby.]",
+                "text":"[What fools, to commit a crime when there are a dozen guards swarming the gates nearby.]",
                 "nextPhraseID":"fey3_guard_arrest_scene3"
             }
         ]
@@ -4314,7 +4314,7 @@
     },
     {
         "id":"fey3_melissa3",
-        "message":"It's the name of the village to my right. Though we don't accommodate visitors for the night. It's a law Lord Geomyr made for us.",
+        "message":"It's the name of the village to my right, though we don't accommodate visitors for the night. It's a law Lord Geomyr made for us.",
         "replies":[
             {
                 "text":"That sounds intriguing. What kind of law?",
@@ -4331,7 +4331,7 @@
     },
     {
         "id":"fey3_melissa4",
-        "message":"It seems to be about enticing travelers to enter Feygard and pay high fees at the establishments there? Please don't mind me. I've probably said too much already.",
+        "message":"It seems to be meant to encourage travelers to enter Feygard and pay high fees at the establishments there. Please don't mind me. I've probably said too much already.",
         "replies":[
             {
                 "text":"No worries. Have you seen my brother Andor?",
@@ -4394,7 +4394,7 @@
     },
     {
         "id":"fey3_melissa6",
-        "message":"My father's name is Elynard. He went on a trip to Brightport and met Tinlyn on the way. He wrote about it in our correspondence.",
+        "message":"My father's name is Elynard. He went on a trip to Brightport and met Tinlyn on the way. He mentioned it in one of his letters.",
         "replies":[
             {
                 "text":"N",
@@ -4418,7 +4418,7 @@
     },
     {
         "id":"fey3_melissa8",
-        "message":"Don't approach me or my goats, evildoer. Else, I will call the guards!"
+        "message":"Don't approach me or my goats, evildoer. Or else I will call the guards!"
     },
     {
         "id":"fey3_melissa9",
@@ -4432,7 +4432,7 @@
     },
     {
         "id":"fey3_melissa10",
-        "message":"One of my goats, named Sweetie, went that way into the forest. I didn't think to look for her until she was far from the entrance. Poor thing must have gotten spooked and run off to climb up somewhere.",
+        "message":"One of my goats, named Sweetie, went that way into the forest. I didn't think to look for her until she had already wandered far off. Poor thing must have gotten spooked and run off to climb up somewhere.",
         "replies":[
             {
                 "text":"N",
@@ -4449,7 +4449,7 @@
     },
     {
         "id":"fey3_melissa11",
-        "message":"Since you've helped Tinlyn, I thought you might have the heart to help me.",
+        "message":"Since you helped Tinlyn, I thought you might have the heart to help me.",
         "replies":[
             {
                 "text":"I don't have it in me to refuse a poor shepherd girl like you. My father's a farmer, so I know what it's like.",
@@ -4796,7 +4796,7 @@
         "message":"[The goat munches its cud and looks at you.]",
         "replies":[
             {
-                "text":"Hi Sweetie.",
+                "text":"Hi, Sweetie.",
                 "nextPhraseID":"X"
             }
         ]
@@ -4911,7 +4911,7 @@
     },
     {
         "id":"fey3_zeff1",
-        "message":"My partner Glasgo over there and I camped here for the night. We're waiting for someone, business stuff, y'know? And this whatchamacallit caretaker comes here and starts running his mouth.",
+        "message":"My partner Glasgo over there and I camped here for the night. We're waiting for someone, business stuff, y'know? And this caretaker, or whatchamacallit, comes here and starts running his mouth.",
         "replies":[
             {
                 "text":"You sound pretty rude. No wonder he thinks ill of you.",
@@ -5001,7 +5001,7 @@
     },
     {
         "id":"fey3_zeff8",
-        "message":"Gotta apologize for my past tone, kid. You can't trust nobody but your own kind around these parts. Any luck convincing the caretaker to leave?",
+        "message":"Gotta apologize for my earlier tone, kid. You can't trust nobody but your own kind around these parts. Any luck convincing the caretaker to leave?",
         "replies":[
             {
                 "text":"I want to ask you for details first.",
@@ -5046,7 +5046,7 @@
     },
     {
         "id":"fey3_zeff11",
-        "message":"I don't know what you did, but you were of great help, kid. That nuisance left now.",
+        "message":"I don't know what you did, but you were of great help, kid. That nuisance is gone now.",
         "replies":[
             {
                 "text":"Actually, I wanted to ask something. Was the animal you two ate a goat, by any chance?",
@@ -5219,7 +5219,7 @@
     },
     {
         "id":"fey3_camper_fight1",
-        "message":"You beat the two bloody. They dropped their belongings and scrambled to run south.",
+        "message":"You beat the two bloody. They dropped their belongings and scrambled to their feet and ran south.",
         "replies":[
             {
                 "text":"That will teach them a lesson.",
@@ -5601,7 +5601,7 @@
         "message":"To tend to our field, of course. I'm left watching over my son in the other room.",
         "replies":[
             {
-                "text":"Talk about a way of phrasing things.",
+                "text":"Talk about a way of phrasing things!",
                 "nextPhraseID":"X"
             }
         ]
@@ -5618,7 +5618,7 @@
     },
     {
         "id":"fey3_robinzo0",
-        "message":"It's this game I learned called Rock, Blanket, Gargoyle. You use your hands to make a sign, and when I say, 'Rock, Blanket, Gargoyle!' you throw your sign.",
+        "message":"It's a game I learned, called Rock, Blanket, Gargoyle. You use your hands to make a sign, and when I say, 'Rock, Blanket, Gargoyle!' you throw your sign.",
         "replies":[
             {
                 "text":"Let's try it.",
@@ -5681,7 +5681,7 @@
     },
     {
         "id":"fey3_leaderhouse_narration1",
-        "message":"Excellent. Transmit to Sir Ahrensbach that I continue to remain under his patronage!",
+        "message":"Excellent. Transmit to Sir Argenbach that I am ever grateful under his patronage!",
         "switchToNPC":"fey3_lutfeld_leader",
         "replies":[
             {
@@ -6704,7 +6704,7 @@
     },
     {
         "id":"fey3_verdden1",
-        "message":"See, this is what hard work does. The field I've sown has grown, and now I'm harvesting golden wheat!",
+        "message":"See, this is what hard work does. The field I sowed has grown, and now I'm harvesting golden wheat!",
         "replies":[
             {
                 "text":"N",
@@ -6714,7 +6714,7 @@
     },
     {
         "id":"fey3_verdden2",
-        "message":"Been a hard day out here. I've been working since morning and only rested for a few hours under that tree over there. Look how much there is still to gather. Wish they paid farmhands to help over here.",
+        "message":"Been a hard day out here. I've been working since morning and only rested for a few hours under that tree over there. Look how much there is still to gather. Wish they paid the farmhands to work my plot too.",
         "replies":[
             {
                 "text":"I, uhh, see. Good luck with that."
@@ -6764,7 +6764,7 @@
     },
     {
         "id":"fey3_farmhand1",
-        "message":"We poor people from Feygard come here to earn a little extra for a living. Working here for Hartwig in Lutfeld nets us more than odd jobs in Feygard do, often with some vegetables to take back home.",
+        "message":"We poor people from Feygard come here to earn a little extra to live on. Working here for Hartwig in Lutfeld nets us more than odd jobs in Feygard do, often with some vegetables to take back home.",
         "replies":[
             {
                 "text":"I see, good luck with that.",
@@ -6998,7 +6998,7 @@
     },
     {
         "id":"fey3_zecre4",
-        "message":"Not saying there aren't good people, but those who come here with evil in their blood keep low and strike from the shadows. We in Feygard know very well. No wonder they still can't rid our city of that rotten cult of the Shadow.",
+        "message":"Not saying there aren't good people, but those who come here with evil in their blood lie low and strike from the shadows. We in Feygard know very well. No wonder they still can't rid our city of that rotten cult of the Shadow.",
         "replies":[
             {
                 "text":"What's happened in the city?",
@@ -7060,14 +7060,14 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"I am one of those from the south, so it sounds foolish.",
+                "text":"I am one of those from the south, so that sounds foolish to me.",
                 "nextPhraseID":"X"
             }
         ]
     },
     {
         "id":"fey3_zecre9",
-        "message":"Ever since I was a wee kid, my ma used to tell me about Elythara, the light warding bad dreams away. The one who keeps the shadow figures away from the corner of your eye.",
+        "message":"Ever since I was a wee kid, my ma used to tell me about Elythara, the light that wards off bad dreams. The one who keeps the shadow figures away from the corner of your eye.",
         "replies":[
             {
                 "text":"N",
@@ -7084,7 +7084,7 @@
     },
     {
         "id":"fey3_zecre10",
-        "message":"Truth be told, for us simple folk she's a simple goddess. But the nobility and the priests of Elythara who happen to be employed by them know something we don't, and they worship differently, I heard.",
+        "message":"Truth be told, for us simple folk she's a simple goddess. But the nobility and the priests of Elythara who happen to be employed by them know something we don't, and they worship differently, or so I've heard.",
         "replies":[
             {
                 "text":"It was interesting to hear the perspective of a local. Bye.",
@@ -7297,7 +7297,7 @@
     },
     {
         "id":"fey3_teremy0",
-        "message":"Without turning his back to you, the person speaks while continuing to work on the fireplace.",
+        "message":"Without turning to face you, the person speaks while continuing to work on the fireplace.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -8276,7 +8276,7 @@
     },
     {
         "id":"fey3_hartwig3",
-        "message":"Matters a stranger shouldn't stick their nose into. Much less a child who wouldn't understand. Now hush! Go play somewhere else!",
+        "message":"Matters a stranger shouldn't stick their nose into. Let alone a child who wouldn't understand. Now hush! Go play somewhere else!",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -8427,7 +8427,7 @@
     },
     {
         "id":"fey3_hartwig10",
-        "message":"You are a fine kid, one I can trust. You see, the city of Feygard has three great generals who have distinguished themselves through years of service to our great city. One of them is Sir Arensbach.",
+        "message":"You are a fine kid, one I can trust. You see, the city of Feygard has three great generals who have distinguished themselves through years of service to our great city. One of them is Sir Argenbach.",
         "replies":[
             {
                 "text":"N",
@@ -8437,7 +8437,7 @@
     },
     {
         "id":"fey3_hartwig11",
-        "message":"He requested some grain put aside for a contingent of his troops to use. I don't know why they need to move so sneakily, but I'm happy to oblige. He must have his reasons.",
+        "message":"He requested some grain to be put aside for a contingent of his troops to use. I don't know why they need to move so sneakily, but I'm happy to oblige. He must have his reasons.",
         "replies":[
             {
                 "text":"I see, that is interesting to hear.",
@@ -8477,7 +8477,7 @@
     },
     {
         "id":"fey3_tea_cookies2",
-        "message":"You fill yourself a cup and drink it.",
+        "message":"You pour yourself a cup and drink it.",
         "replies":[
             {
                 "text":"Heartwarming.",
@@ -8602,7 +8602,7 @@
     },
     {
         "id":"fey3_jimothy",
-        "message":"Yawn, I slept in today. It's almost time for my duties around the Chateau.",
+        "message":"Yawn, I slept in today. It's almost time for my duties around the chateau.",
         "replies":[
             {
                 "text":"I talked with Hektor. Is it true things have become a little strained between you and Teremy ever since you became more skilled than him?",
@@ -8611,7 +8611,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"fey3_twins",
-                        "value":35
+                        "value":20
                     }
                 ]
             },
@@ -8633,7 +8633,7 @@
                 ]
             },
             {
-                "text":"The sun's up in the sky, you better get going.",
+                "text":"The sun's up in the sky. You better get going.",
                 "nextPhraseID":"X"
             }
         ]
@@ -8657,7 +8657,7 @@
     },
     {
         "id":"fey3_jimothy0",
-        "message":"It's nothing as silly as a fight. Look, kid, I mean no ill, but you really know nothing about us. Go away.",
+        "message":"It's nothing as silly as a fight. Look, kid, I mean no offense, but you really know nothing about us. Go away.",
         "replies":[
             {
                 "text":"(So the sentiment goes both ways...)",
@@ -8734,7 +8734,7 @@
         "message":"Hello, guest child. Feel free to admire the works of art on this floor. The second floor is off-limits to strangers.",
         "replies":[
             {
-                "text":"What's going on between the two twins working here at the Chateau?",
+                "text":"What's going on between the two twins working here at the chateau?",
                 "nextPhraseID":"fey3_alfonso1",
                 "requires":[
                     {
@@ -8808,7 +8808,7 @@
                 "nextPhraseID":"fey3_hektor0"
             },
             {
-                "text":"Alfonso told me to speak with you to find out why the twins in the Chateau don't get along.",
+                "text":"Alfonso told me to speak with you to find out why the twins in the chateau don't get along.",
                 "nextPhraseID":"fey3_hektor1",
                 "requires":[
                     {
@@ -8867,7 +8867,7 @@
     },
     {
         "id":"fey3_hektor1",
-        "message":"I've watched over those two boys ever since the day they moved into the Chateau for work. It's been a good number of years, eh? They're no longer simpletons, but vital caretakers of this house.",
+        "message":"I've watched over those two boys ever since the day they moved into the chateau for work. It's been a good number of years, eh? They're no longer greenhorns, but vital caretakers of this house.",
         "replies":[
             {
                 "text":"N",
@@ -8877,7 +8877,7 @@
     },
     {
         "id":"fey3_hektor0",
-        "message":"Here at the Chateau, Lord Emerion receives many guests, and you never know who might be visiting. We keep the floors heated at all times because of that. I like reading on that stool over there, by the firelight.",
+        "message":"Here at the chateau, Lord Emerion receives many guests, and you never know who might be visiting. We keep the floors heated at all times because of that. I like reading on that stool over there, by the firelight.",
         "replies":[
             {
                 "text":"I see, that's interesting.",
@@ -8897,7 +8897,7 @@
     },
     {
         "id":"fey3_hektor3",
-        "message":"They knew nothing and had to train their skills from scratch. Though equal at the beginning, Jimothy became much more skilled, and I entrusted many vital tasks to him while Teremy was still green.",
+        "message":"They knew nothing and had to train their skills from scratch. Though they started as equals, Jimothy became much more skilled, and I entrusted many vital tasks to him while Teremy was still green.",
         "replies":[
             {
                 "nextPhraseID":"fey3_hektor4"
@@ -8906,7 +8906,7 @@
     },
     {
         "id":"fey3_hektor4",
-        "message":"Jimothy still leads in those tasks while Teremy works to assist him. I suppose he never lived that setback down.",
+        "message":"Jimothy still leads in those tasks while Teremy works to assist him. I suppose Teremy never lived that down.",
         "replies":[
             {
                 "text":"I'll try to mend that. It's a shame to see two siblings fight.",
@@ -8927,7 +8927,14 @@
         "replies":[
             {
                 "text":"I have. He told me Teremy has been having a hard time living in his brother's shadow.",
-                "nextPhraseID":"fey3_alfonso5"
+                "nextPhraseID":"fey3_alfonso5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_twins",
+                        "value":20
+                    }
+                ]
             },
             {
                 "text":"Not yet.",
@@ -8947,7 +8954,7 @@
     },
     {
         "id":"fey3_alfonso6",
-        "message":"It's a bit impudent of us to butt into their matters, but as it affects the harmony of the Chateau, we must see it through to the end.",
+        "message":"It's a bit impudent of us to butt into their affairs, but as it affects the harmony of the chateau, we must see it through to the end.",
         "replies":[
             {
                 "text":"What can we do?",
@@ -9064,7 +9071,7 @@
                         "requireType":"questProgress",
                         "requireID":"fey3_twins",
                         "value":25,
-                        "negate":true
+                        "negate":false
                     },
                     {
                         "requireType":"questProgress",
@@ -9145,7 +9152,7 @@
     },
     {
         "id":"fey3_jimothy5",
-        "message":"The other day he caught some intruders snooping around the back gate and restrained both, all by himself! My brother's amazing, isn't he?",
+        "message":"Yesterday he caught some intruders snooping around the back gate and restrained both, all by himself! My brother's amazing, isn't he?",
         "replies":[
             {
                 "text":"I see, thanks for telling me.",
@@ -9187,7 +9194,7 @@
     },
     {
         "id":"fey3_alfonso11",
-        "message":"It's alright, guest child. $playername, I suppose. Just do as I say.",
+        "message":"Never mind that, guest child. $playername, was it? Just do as I say.",
         "replies":[
             {
                 "text":"Alright, I'll do as you say.",
@@ -9197,7 +9204,7 @@
     },
     {
         "id":"fey3_alfonso12",
-        "message":"I'll be in the library, remember. You go and summon Teremy there in the meantime."
+        "message":"I'll be in the library, remember. You go and bring Teremy there in the meantime."
     },
     {
         "id":"fey3_teremy9",
@@ -9350,19 +9357,17 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_dinner_fireplace1",
+                "nextPhraseID":"fey3_dinner_fireplace3",
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"fey3_emerion_vault",
-                        "value":10,
-                        "negate":false
+                        "requireID":"fey3_twins",
+                        "value":10
                     },
                     {
                         "requireType":"questProgress",
                         "requireID":"fey3_twins",
-                        "value":55,
-                        "negate":true
+                        "value":55
                     }
                 ]
             },
@@ -9390,17 +9395,19 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_dinner_fireplace3",
+                "nextPhraseID":"fey3_dinner_fireplace1",
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"fey3_twins",
-                        "value":10
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":false
                     },
                     {
                         "requireType":"questProgress",
                         "requireID":"fey3_twins",
-                        "value":55
+                        "value":55,
+                        "negate":true
                     }
                 ]
             }
@@ -9580,7 +9587,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"You do that, I'll be searching for my brother.",
+                "text":"You do that. I'll be searching for my brother.",
                 "nextPhraseID":"X"
             }
         ]
@@ -9607,7 +9614,7 @@
     },
     {
         "id":"fey3_orchard_gate",
-        "message":"Who's there messing at the gates?",
+        "message":"Who's there, messing with the gate?",
         "switchToNPC":"fey3_servant2",
         "replies":[
             {
@@ -9797,7 +9804,7 @@
     },
     {
         "id":"fey3_alfonso0",
-        "message":"Hello, $playername. Feel free to traverse the Chateau as much as you want. We maintain it for the sake of guests like you."
+        "message":"Hello, $playername. Feel free to traverse the chateau as much as you want. We maintain it for the sake of guests like you."
     },
     {
         "id":"fey3_alfonso13",
@@ -9878,7 +9885,7 @@
     },
     {
         "id":"fey3_teremy22",
-        "message":"Yes, the way he moved was nothing short of marvelous! He parried the blade and had the clown slam into his friend.",
+        "message":"Yes, the way he moved was nothing short of marvelous! He parried the blade and made the clown slam into his friend.",
         "switchToNPC":"fey3_servant0",
         "replies":[
             {
@@ -9973,7 +9980,7 @@
     },
     {
         "id":"fey3_twinconvo3",
-        "message":"What are you talking about? Such mastery over the sword would take someone 30 years to reach!",
+        "message":"What are you talking about? Such mastery over the sword would take someone thirty years to reach!",
         "switchToNPC":"fey3_servant0",
         "replies":[
             {
@@ -10231,7 +10238,7 @@
     },
     {
         "id":"fey3_elvira",
-        "message":"What a beautiful sunny day to cloud gaze.",
+        "message":"What a beautiful sunny day to cloud-gaze.",
         "replies":[
             {
                 "text":"Sure is.",
@@ -10430,7 +10437,7 @@
     },
     {
         "id":"fey3_ella1",
-        "message":"Here's some cookies for Lady Elvira. We're busy preparing lunch, so come over and help.",
+        "message":"Here are some cookies for Lady Elvira. We're busy preparing lunch, so come over and help.",
         "replies":[
             {
                 "text":"I will if I can.",
@@ -11294,7 +11301,7 @@
         "message":"Have you brought the potatoes from the storage?",
         "replies":[
             {
-                "text":"I got the sack of potatoes right here.",
+                "text":"I've got the sack of potatoes right here.",
                 "nextPhraseID":"fey3_hugo3",
                 "requires":[
                     {
@@ -11320,7 +11327,7 @@
     },
     {
         "id":"fey3_hugo3",
-        "message":"Great! Peel the potatoes into the empty bucket and put the clean ones into the water bucket. I trust you have peeled potatoes before?",
+        "message":"Great! Put the peels into the empty bucket, and the clean potatoes into the water bucket. I trust you have peeled potatoes before?",
         "replies":[
             {
                 "text":"It won't be an issue.",
@@ -11498,14 +11505,14 @@
         "message":"You could. I started off in Feygard as a carriage-making apprentice before becoming a coachman.",
         "replies":[
             {
-                "text":"I want to ride in a carriage, not the carriage. Oh well.",
+                "text":"I want to ride inside a carriage, not ride the carriage. Oh well.",
                 "nextPhraseID":"X"
             }
         ]
     },
     {
         "id":"fey3_maid_nag",
-        "message":"What are you doing near the wash basin!",
+        "message":"What are you doing near the wash basin?!",
         "replies":[
             {
                 "text":"N",
@@ -11536,7 +11543,7 @@
     },
     {
         "id":"fey3_maid_nag2",
-        "message":"What are you doing near Lord Emerion's wardrobe!",
+        "message":"What are you doing near Lord Emerion's wardrobe?!",
         "replies":[
             {
                 "text":"N",
@@ -11576,7 +11583,7 @@
     },
     {
         "id":"fey3_maid",
-        "message":"I am watching you. I can tell you're here for nefarious reason."
+        "message":"I am watching you. I can tell you're here for nefarious reasons."
     },
     {
         "id":"fey3_maid_nag0",
@@ -11714,7 +11721,7 @@
     },
     {
         "id":"fey3_basement_fireplace2",
-        "message":"Observing the flames is its own pleasure!",
+        "message":"Watching the flames is a pleasure of its own!",
         "switchToNPC":"fey3_servant1",
         "replies":[
             {
@@ -11762,7 +11769,7 @@
             {
                 "rewardType":"mapchange",
                 "rewardID":"fireplace",
-                "mapName":"feygard_chateau_rightwing7"
+                "mapName":"feygard_chateau_secret"
             }
         ]
     },
@@ -11807,7 +11814,7 @@
     },
     {
         "id":"fey3_davih2",
-        "message":"Legend says Elythara blessed this land, warming the cold soil until it was as warm as the soil in the south, allowing figs to grow.",
+        "message":"Legend says Elythara blessed this land, heating the cold soil until it was as warm as the soil in the south, allowing figs to grow.",
         "replies":[
             {
                 "text":"N",
@@ -11817,10 +11824,10 @@
     },
     {
         "id":"fey3_davih3",
-        "message":"We've grown them for generations. Even when the winters get cold, our figs survive.",
+        "message":"We've grown them for generations. Even through the harshest winters, our figs survive.",
         "replies":[
             {
-                "text":"That was fun to hear. Bye,",
+                "text":"That was fun to hear. Bye.",
                 "nextPhraseID":"X"
             }
         ]
@@ -11845,7 +11852,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"That's rough buddy.",
+                "text":"That's rough, buddy.",
                 "nextPhraseID":"X"
             }
         ]
@@ -11932,7 +11939,7 @@
     },
     {
         "id":"fey3_zugoiwhisper1",
-        "message":"Psst! hey, kid! Come over here!",
+        "message":"Psst! Hey, kid! Come over here!",
         "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
@@ -12009,7 +12016,7 @@
     },
     {
         "id":"fey3_zugoi5",
-        "message":"Right. My companion and I are travelling entertainers, not this puppet freak on my arm, by the way.",
+        "message":"Right. My companion and I are traveling entertainers. I don't mean this puppet freak on my arm.",
         "replies":[
             {
                 "text":"N",
@@ -12086,7 +12093,7 @@
                 "nextPhraseID":"fey3_zugoi13"
             },
             {
-                "text":"I think I'd rather not involve myself in this, sounds risky.",
+                "text":"I think I'd rather not involve myself in this. Sounds risky.",
                 "nextPhraseID":"fey3_zugoi12"
             }
         ]
@@ -12185,7 +12192,7 @@
     },
     {
         "id":"fey3_zugoi19",
-        "message":"Zugoi unlocks the jail cell so fast, leaving you no time to observe the trick he used.",
+        "message":"Zugoi unlocks the jail cell so fast that you have no time to observe the trick he used.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -12214,7 +12221,7 @@
     },
     {
         "id":"fey3_zugoi21",
-        "message":" I'll be running south, and you won't be seeing me leave Nor City's taverns anytime soon. I've had enough of Feygard!",
+        "message":"I'll be running south, and you won't be seeing me leave Nor City's taverns anytime soon. I've had enough of Feygard!",
         "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
@@ -12248,7 +12255,7 @@
     },
     {
         "id":"fey3_amerilo",
-        "message":"Grr, you must have collaborated with that dirty intruder to trip me up. I can't report you despite that. They'll know I left my post."
+        "message":"Grr, you must have collaborated with that dirty intruder to trip me up. But I can't report you, or they'll know I left my post."
     },
     {
         "id":"fey3_amerilo0",
@@ -12290,7 +12297,7 @@
             },
             {
                 "text":"There is a chateau worker slacking off in the room where you keep the hay.",
-                "nextPhraseID":"fey_amerilo7",
+                "nextPhraseID":"fey3_amerilo7",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -12341,7 +12348,7 @@
         "message":"Err, I'll be leaving for a moment. Don't tell anyone I left my post.",
         "replies":[
             {
-                "text":"Sure, I wont.",
+                "text":"Sure, I won't.",
                 "nextPhraseID":"X"
             }
         ],
@@ -12500,7 +12507,7 @@
     },
     {
         "id":"fey3_derbum4",
-        "message":"What do you want, kiddo? ",
+        "message":"What do you want, kiddo?",
         "replies":[
             {
                 "text":"Nothing, just wanted to see what you're up to.",
@@ -12517,7 +12524,7 @@
     },
     {
         "id":"fey3_derbum5",
-        "message":"So, a prank with nothing of worth. Got it.",
+        "message":"So, a pointless prank. Got it.",
         "replies":[
             {
                 "text":"Pretty much.",
@@ -12527,7 +12534,7 @@
     },
     {
         "id":"fey3_derbum6",
-        "message":"So you called Amerilo to chew on me, all for some rest? You are a villain!",
+        "message":"So you called Amerilo to chew me out, all for some rest? You are a villain!",
         "replies":[
             {
                 "text":"You're mischaracterizing me. Circumstances called for it.",
@@ -12548,7 +12555,7 @@
         "message":"I can already smell the sweet aroma, but Ella hasn't said a word. I guess that means I should be patient and wait a little."
     },
     {
-        "id":"fey_amerilo7",
+        "id":"fey3_amerilo7",
         "message":"Ah, Derbum has been out having fun till late again. I'll give him an earful.",
         "replies":[
             {
@@ -12633,7 +12640,7 @@
     },
     {
         "id":"fey3_mina1",
-        "message":"You've beat me at the labyrinth but the whole treasure rightfully belongs to me!",
+        "message":"You've beaten me at the labyrinth, but the whole treasure rightfully belongs to me!",
         "replies":[
             {
                 "nextPhraseID":"fey3_mina2"
@@ -12645,7 +12652,7 @@
         "message":"And Zugoi. Probably. Who knows.",
         "replies":[
             {
-                "text":"Well, first come first serve.",
+                "text":"Well, first come, first served.",
                 "nextPhraseID":"fey3_mina5",
                 "requires":[
                     {
@@ -12767,7 +12774,7 @@
         "message":"You examine the sign on the wall. It reads: \"The Robe of Invisibility, a great inheritance from the era of our Goddess.\"",
         "replies":[
             {
-                "text":"Huh, is it invisible from the start, or what?!",
+                "text":"Huh, is it invisible from the start, or what?",
                 "nextPhraseID":"X"
             }
         ],
@@ -12888,7 +12895,7 @@
     },
     {
         "id":"fey3_crystal_teleport",
-        "message":"[PLACEHOLDER FOR FUTURE RELEASE] It will connect to a crystal atop a mountain east. Importantly, only after the quest is over."
+        "message":"[PLACEHOLDER FOR FUTURE RELEASE] It will connect to a crystal atop a mountain to the east. Importantly, only after the quest is over."
     },
     {
         "id":"fey3_crystal_sign0",
@@ -12932,7 +12939,7 @@
         "message":"You examine the sign on the wall. It reads: \"This stone mask is a possession of the liches who ruled over humanity in ancient times before being annihilated by Elythara's light. Her light keeps the necromantic powers locked deep within.\"",
         "replies":[
             {
-                "text":"I have found quite a few of those.",
+                "text":"I have found quite a few of these items.",
                 "nextPhraseID":"X"
             }
         ],
@@ -12995,7 +13002,7 @@
     },
     {
         "id":"fey3_minadead2",
-        "message":"However, you poke at her body and realize it's a life-sized doll!",
+        "message":"But when you poke at her body, you realize it's a life-sized doll!",
         "replies":[
             {
                 "text":"What...?",
@@ -13085,7 +13092,7 @@
     },
     {
         "id":"fey3_mask_taken",
-        "message":"In front of you is a cloth-covered table, empty where the mask of undeath once sat. Next to it is a sign bearing an inscription.",
+        "message":"In front of you is a cloth-covered table, empty where the Mask of Undeath once sat. Next to it is a sign bearing an inscription.",
         "replies":[
             {
                 "text":"[Place the mask back.]",
@@ -13229,7 +13236,7 @@
     },
     {
         "id":"fey3_sword_taken",
-        "message":"In front of you is a wide cloth-covered table, empty where the Sword of the guardian once sat. Next to it is a sign bearing an inscription.",
+        "message":"In front of you is a wide cloth-covered table, empty where the Sword of the Guardian once sat. Next to it is a sign bearing an inscription.",
         "replies":[
             {
                 "text":"[Place the sword back.]",
@@ -13249,7 +13256,7 @@
     },
     {
         "id":"fey3_sword_sign",
-        "message":"You examine the sign on the wall. It reads: \"Before you is the Sword of the guardian, a symbol of House Corvant and its predecessors. May it remind you, our young Lord, that you carry the responsibility to protect these lands as our ancestors did. Glory to Feygard, glory to Elythara!\"",
+        "message":"You examine the sign on the wall. It reads: \"Before you is the Sword of the Guardian, a symbol of House Corvant and its predecessors. May it remind you, our young Lord, that you carry the responsibility to protect these lands as our ancestors did. Glory to Feygard, glory to Elythara!\"",
         "replies":[
             {
                 "text":"A sword. How interesting.",
@@ -13493,5 +13500,143 @@
                 "mapName":"feygard_chateau_secret2"
             }
         ]
+    },
+    {
+        "id":"fey3_vault_ending",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_vault_mina",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":120,
+                        "negate":false
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_vault_good",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":119
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":45,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_vault_neutral",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":34
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":119
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":45,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_vault_bad",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":35
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":119
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":45,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_good",
+        "message":"You made it out of the passages, having seen the rumored vault with a clear conscience and your curiosity sated.",
+        "replies":[
+            {
+                "text":"Better not steal things people hold dear.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":45
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_neutral",
+        "message":"You made it out of the passages, having seen the rumored vault and sated your curiosity by fiddling with the items there.",
+        "replies":[
+            {
+                "text":"Surely a little sightseeing won't hurt anyone.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":45
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_bad",
+        "message":"You made it out of the passages, having seen the rumored vault and sated your greed and curiosity by not leaving empty-handed.",
+        "replies":[
+            {
+                "text":"Finders keepers. The Lord can afford it.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_emerion_vault",
+                "value":45
+            }
+        ]
+    },
+    {
+        "id":"fey3_vault_mina",
+        "message":"Mina is still down there. I must return and deal with her properly before I can call this done."
     }
 ]

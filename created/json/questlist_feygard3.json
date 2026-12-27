@@ -269,6 +269,10 @@
                 "logText":"71=reached the puzzle's magic circles without walking the correct path"
             },
             {
+                "progress":135,
+                "logText":"135=approaching from middle"
+            },
+            {
                 "progress":72,
                 "logText":"72=general checkpoint check (Tracks whether the player has reached a checkpoint on the loop back as to not trigger the initial_position script)"
             },
@@ -367,35 +371,35 @@
             },
             {
                 "progress":96,
-                "logText":"96=potato strip 1 peeled 1"
+                "logText":"96=potato strip 1 peeled ||||||||"
             },
             {
                 "progress":97,
-                "logText":"97=potato strip 1 peeled 2"
+                "logText":"97=potato strip 1 peeled |||||||| ||||||||"
             },
             {
                 "progress":98,
-                "logText":"98=potato strip 2 peeled 1"
+                "logText":"98=potato strip 2 peeled ||||||||"
             },
             {
                 "progress":99,
-                "logText":"99=potato strip 2 peeled 2"
+                "logText":"99=potato strip 2 peeled |||||||| ||||||||"
             },
             {
                 "progress":100,
-                "logText":"100=potato strip 3 peeled 1"
+                "logText":"100=potato strip 3 peeled ||||||||"
             },
             {
                 "progress":101,
-                "logText":"101=potato strip 3 peeled 2"
+                "logText":"101=potato strip 3 peeled |||||||| ||||||||"
             },
             {
                 "progress":102,
-                "logText":"102=potato strip 4 peeled 1"
+                "logText":"102=potato strip 4 peeled ||||||||"
             },
             {
                 "progress":103,
-                "logText":"103=potato strip 4 peeled 2"
+                "logText":"103=potato strip 4 peeled |||||||| ||||||||"
             },
             {
                 "progress":104,
@@ -520,6 +524,10 @@
             {
                 "progress":134,
                 "logText":"134=leave calculation script"
+            },
+            {
+                "progress":136,
+                "logText":"136="
             }
         ]
     },

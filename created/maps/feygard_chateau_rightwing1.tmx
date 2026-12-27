@@ -237,7 +237,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <properties>
    <property name="active" value="false"/>
   </properties>
@@ -256,12 +256,14 @@
   <object name="fey3_servant0" type="spawn" x="96" y="192" width="64" height="64">
    <properties>
     <property name="active" value="false"/>
+    <property name="ignoreAreas" value="true"/>
     <property name="spawngroup" value="fey3_servant0"/>
    </properties>
   </object>
   <object name="teremy2" type="spawn" x="160" y="224" width="64" height="64">
    <properties>
     <property name="active" value="false"/>
+    <property name="ignoreAreas" value="true"/>
     <property name="spawngroup" value="fey3_servant"/>
    </properties>
   </object>

@@ -2419,7 +2419,7 @@
     },
     {
         "id":"fey3_zeff",
-        "message":"Stick your nose somewhere else. Another annoyance's all we needed right now.",
+        "message":"Stick your nose somewhere else.",
         "replies":[
             {
                 "text":"What's wrong?",
@@ -4871,7 +4871,7 @@
     },
     {
         "id":"fey3_zeff0",
-        "message":"I'll tell you what, kid. It's none of your business."
+        "message":"I'll tell you what. It's none of your business."
     },
     {
         "id":"fey3_glasgow_selector1",
@@ -5001,7 +5001,7 @@
     },
     {
         "id":"fey3_zeff8",
-        "message":"Gotta apologize for my earlier tone, kid. You can't trust nobody but your own kind around these parts. Any luck convincing the caretaker to leave?",
+        "message":"Gotta apologize for my earlier tone. You can't trust nobody but your own kind around these parts. Any luck convincing the caretaker to leave?",
         "replies":[
             {
                 "text":"I want to ask you for details first.",
@@ -5015,7 +5015,7 @@
     },
     {
         "id":"fey3_zeff9",
-        "message":"As you know, business stuff. Glasgo and I come from Nor City. All three of us here are kindred spirits in that sense."
+        "message":"As you know, business stuff. Glasgo and I are commoners from Nor City. All three of us here are kindred spirits in that sense."
     },
     {
         "id":"fey3_zeff10",
@@ -7376,7 +7376,15 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint"
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":135,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -7394,14 +7402,22 @@
                     },
                     {
                         "requireType":"factionScoreEquals",
-                        "requireID":"fey3",
+                        "requireID":"fey3_puzzle",
                         "value":19
                     }
                 ]
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint"
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":135,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -7442,7 +7458,15 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint"
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":135,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -7478,6 +7502,11 @@
                 "rewardType":"alignmentChange",
                 "rewardID":"fey3_puzzle",
                 "value":1
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":135
             }
         ]
     },
@@ -8187,6 +8216,11 @@
         "id":"fey3_remove_initial_position",
         "rewards":[
             {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":135
+            },
+            {
                 "rewardType":"removeQuestProgress",
                 "rewardID":"fey3_nd",
                 "value":73
@@ -8660,7 +8694,7 @@
         "message":"It's nothing as silly as a fight. Look, kid, I mean no offense, but you really know nothing about us. Go away.",
         "replies":[
             {
-                "text":"(So the sentiment goes both ways...)",
+                "text":"[So the sentiment goes both ways...]",
                 "nextPhraseID":"X"
             }
         ]
@@ -8900,6 +8934,7 @@
         "message":"They knew nothing and had to train their skills from scratch. Though they started as equals, Jimothy became much more skilled, and I entrusted many vital tasks to him while Teremy was still green.",
         "replies":[
             {
+                "text":"N",
                 "nextPhraseID":"fey3_hektor4"
             }
         ]
@@ -9004,6 +9039,7 @@
         "message":"How can I not, when we've worked shoulder to shoulder, and yet he's the one who has a talent for it?",
         "replies":[
             {
+                "text":"N",
                 "nextPhraseID":"fey3_teremy7"
             }
         ]
@@ -9931,6 +9967,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":88
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"teremy1",
+                "mapName":"feygard_chateau_rightwing1"
             }
         ]
     },
@@ -10370,7 +10411,24 @@
     },
     {
         "id":"fey3_elvira_lutarc1",
-        "message":"Perfect timing! Fetch me and my lovely guest some cookies, would you?"
+        "message":"Perfect timing! Fetch me and my lovely guest some cookies, would you?",
+        "replies":[
+            {
+                "text":"No problem!",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"OK...",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":86
+            }
+        ]
     },
     {
         "id":"fey3_ladder",
@@ -10489,7 +10547,14 @@
         "replies":[
             {
                 "text":"[Fill the sack with potatoes.]",
-                "nextPhraseID":"fey3_potato_crate2"
+                "nextPhraseID":"fey3_potato_crate2",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"fey3_sack2",
+                        "value":1
+                    }
+                ]
             }
         ]
     },
@@ -10646,7 +10711,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"fey3_nd",
-                        "value":96
+                        "value":98
                     },
                     {
                         "requireType":"questProgress",
@@ -11262,6 +11327,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":92
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"fey3_sack2",
+                "value":1
             }
         ]
     },
@@ -11291,7 +11361,7 @@
         "switchToNPC":"fey3_chateau_cook1",
         "replies":[
             {
-                "text":"Fine, fine. I'm not going there.",
+                "text":"Fine. I'm not gonna go there.",
                 "nextPhraseID":"X"
             }
         ]
@@ -11351,7 +11421,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"I'll come back later. (I won't)",
+                "text":"I'll come back later. [I won't]",
                 "nextPhraseID":"X"
             }
         ]
@@ -11392,6 +11462,7 @@
     {
         "id":"fey3_hugo7",
         "message":"Hey, you look in a hurry, but would you mind helping me over here first?",
+        "switchToNPC":"fey3_chateau_cook1",
         "replies":[
             {
                 "text":"[I could check what he wants me to do.]",
@@ -11513,6 +11584,7 @@
     {
         "id":"fey3_maid_nag",
         "message":"What are you doing near the wash basin?!",
+        "switchToNPC":"fey3_maid",
         "replies":[
             {
                 "text":"N",
@@ -11523,6 +11595,7 @@
     {
         "id":"fey3_maid_nag1",
         "message":"No! It can't be that you're trying to sneak into Lady Elvira's wardrobe and hide there!",
+        "switchToNPC":"fey3_maid",
         "replies":[
             {
                 "text":"What...?",
@@ -11544,6 +11617,7 @@
     {
         "id":"fey3_maid_nag2",
         "message":"What are you doing near Lord Emerion's wardrobe?!",
+        "switchToNPC":"guynmart_maid",
         "replies":[
             {
                 "text":"N",
@@ -11725,7 +11799,7 @@
         "switchToNPC":"fey3_servant1",
         "replies":[
             {
-                "text":"Sure is. (I can't check for the secret passage while Hektor's watching.)",
+                "text":"Sure is. [I can't check for the secret passage while Hektor's watching.]",
                 "nextPhraseID":"X"
             }
         ],
@@ -11868,6 +11942,12 @@
                         "requireType":"questProgress",
                         "requireID":"fey3_emerion_vault",
                         "value":7
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":true
                     }
                 ]
             },
@@ -11879,6 +11959,12 @@
                         "requireType":"questProgress",
                         "requireID":"fey3_emerion_vault",
                         "value":6
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":true
                     }
                 ]
             },
@@ -11890,6 +11976,12 @@
                         "requireType":"questProgress",
                         "requireID":"fey3_emerion_vault",
                         "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":true
                     }
                 ]
             },
@@ -11901,18 +11993,33 @@
                         "requireType":"questProgress",
                         "requireID":"fey3_emerion_vault",
                         "value":4
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":true
                     }
                 ]
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_zugoi1"
+                "nextPhraseID":"fey3_zugoi1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
     {
         "id":"fey3_zugoi1",
         "message":"Hi, kid. Name's Zugoi. You don't look like you belong with these fellows, so I have a proposal to make.",
+        "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
                 "text":"What is it?",
@@ -11958,6 +12065,7 @@
     {
         "id":"fey3_zugoi0",
         "message":"Hey, you changed your mind? Up for helping me now?",
+        "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
                 "text":"N",
@@ -12046,7 +12154,7 @@
     },
     {
         "id":"fey3_zugoi8",
-        "message":"I have no business being here, and my companion has escaped. If you help me by distracting the guard, I'll tell you where to find the Lord's secret vault.",
+        "message":"I have no business left here, and my companion has escaped. If you help me by distracting the guard, I'll tell you where to find the Lord's secret vault.",
         "replies":[
             {
                 "text":"N",
@@ -12148,7 +12256,12 @@
     {
         "id":"fey3_zugoi15",
         "message":"Find some way to distract the guard and make him leave. Fel and I will be cheering you on. Encouragement is our forte!",
+        "switchToNPC":"fey3_basement_npc0",
         "replies":[
+            {
+                "text":"How do I make him leave?",
+                "nextPhraseID":"fey3_zugoi15alt"
+            },
             {
                 "text":"I trust that will be enough. I won't be going around looking for jail keys.",
                 "nextPhraseID":"X"
@@ -12158,6 +12271,7 @@
     {
         "id":"fey3_zugoi16",
         "message":"Nice one, kid! He left salivating!",
+        "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
                 "nextPhraseID":"fey3_zugoi19"
@@ -12236,6 +12350,10 @@
         "switchToNPC":"fey3_fel",
         "replies":[
             {
+                "text":"You're one messed-up-in-the-head guy.",
+                "nextPhraseID":"X"
+            },
+            {
                 "text":"Bye-bye, Fel. Bye-bye, Zugoi.",
                 "nextPhraseID":"X"
             }
@@ -12263,7 +12381,14 @@
         "replies":[
             {
                 "text":"I have something to tell you.",
-                "nextPhraseID":"fey3_amerilo1"
+                "nextPhraseID":"fey3_amerilo1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_emerion_vault",
+                        "value":5
+                    }
+                ]
             },
             {
                 "text":"There must be some guests who are into that.",
@@ -12311,6 +12436,10 @@
                         "value":117
                     }
                 ]
+            },
+            {
+                "text":"I, um... uh... [I have no idea how to send him away for Zugoi to escape!]",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12626,6 +12755,7 @@
     {
         "id":"fey3_zugoi23",
         "message":"Nice one, kid! He left all smug!",
+        "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
                 "text":"N",
@@ -13638,5 +13768,13 @@
     {
         "id":"fey3_vault_mina",
         "message":"Mina is still down there. I must return and deal with her properly before I can call this done."
+    },
+    {
+        "id":"fey3_chute",
+        "message":"The chute leading outside is locked."
+    },
+    {
+        "id":"fey3_zugoi15alt",
+        "message":"You figure that out. That's your end of the deal."
     }
 ]

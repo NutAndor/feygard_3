@@ -9,10 +9,6 @@
                 "logText":"1=Feygard available"
             },
             {
-                "progress":10,
-                "logText":"10=Left gate guard went east"
-            },
-            {
                 "progress":2,
                 "logText":"2=Owns merchant's pass."
             },
@@ -45,32 +41,16 @@
                 "logText":"9=talked about garissons"
             },
             {
+                "progress":10,
+                "logText":"10=Left gate guard went east"
+            },
+            {
                 "progress":11,
                 "logText":"11=talking with the guard from the west side"
             },
             {
                 "progress":12,
                 "logText":"12=guard moved"
-            },
-            {
-                "progress":201,
-                "logText":"201=line NPC-1 gone"
-            },
-            {
-                "progress":202,
-                "logText":"202=line NPC-2 gone"
-            },
-            {
-                "progress":203,
-                "logText":"203=line NPC-3 gone"
-            },
-            {
-                "progress":204,
-                "logText":"204=line NPC-4 gone"
-            },
-            {
-                "progress":205,
-                "logText":"205=line NPC-5 gone"
             },
             {
                 "progress":13,
@@ -122,7 +102,7 @@
             },
             {
                 "progress":25,
-                "logText":"25=tower floor blocker-2"
+                "logText":"25=tower floor blocker-2 (also for sightseeing)"
             },
             {
                 "progress":26,
@@ -528,6 +508,30 @@
             {
                 "progress":136,
                 "logText":"136="
+            },
+            {
+                "progress":201,
+                "logText":"201=line NPC-1 gone"
+            },
+            {
+                "progress":202,
+                "logText":"202=line NPC-2 gone"
+            },
+            {
+                "progress":203,
+                "logText":"203=line NPC-3 gone"
+            },
+            {
+                "progress":204,
+                "logText":"204=line NPC-4 gone"
+            },
+            {
+                "progress":205,
+                "logText":"205=line NPC-5 gone"
+            },
+            {
+                "progress":250,
+                "logText":"250=tower sightseeing active"
             }
         ]
     },

@@ -362,6 +362,7 @@
         "id":"fey3_lostgoat",
         "name":"Sweetie",
         "iconID":"monsters_rltiles2:55",
+        "horizontalFlipChance":100,
         "phraseID":"fey3_lostgoat_selector"
     },
     {

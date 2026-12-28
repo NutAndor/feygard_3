@@ -3813,12 +3813,52 @@
         ]
     },
     {
+        "id":"fey3_tower_north_nonwalkable",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_tower_north",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "id":"fey3_tower_north",
         "message":"You look to the north.",
         "replies":[
             {
                 "text":"N",
                 "nextPhraseID":"fey3_tower_north1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_tower_northeast_nonwalkable",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_tower_northeast",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
             }
         ]
     },
@@ -3833,12 +3873,52 @@
         ]
     },
     {
+        "id":"fey3_tower_east_nonwalkable",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_tower_east",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "id":"fey3_tower_east",
         "message":"You look to the east.",
         "replies":[
             {
                 "text":"N",
                 "nextPhraseID":"fey3_tower_east1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_tower_west_nonwalkable",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_tower_west",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
             }
         ]
     },
@@ -3853,6 +3933,26 @@
         ]
     },
     {
+        "id":"fey3_tower_southwest_nonwalkable",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_tower_southwest",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "id":"fey3_tower_southwest",
         "message":"You look to the southwest.",
         "replies":[
@@ -3863,12 +3963,53 @@
         ]
     },
     {
+        "id":"fey3_tower_south_nonwalkable",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_tower_south",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "id":"fey3_tower_south",
         "message":"You look to the south.",
         "replies":[
             {
                 "text":"N",
                 "nextPhraseID":"fey3_tower_south1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_tower_southeast_nonwalkable",
+        "replies":[
+            {
+                "nextPhraseID":"fey3_tower_southeast",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":250
+                    }
+                ]
             }
         ]
     },
@@ -4710,7 +4851,7 @@
     },
     {
         "id":"fey3_melissa23",
-        "message":"I used to play in the tower often when I was a child. This is a keychain I found there. The lock to the top broke back then, but there are still several other keys that I assume are for other towers. I want you to have it.",
+        "message":"I used to play in the tower often when I was a child. This is a keychain I found there. I want you to have it.",
         "switchToNPC":"feygard3_shepherdgirl",
         "replies":[
             {
@@ -4723,6 +4864,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_goatquest",
                 "value":60
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"fey3_towerkeys",
+                "value":1
             }
         ]
     },
@@ -5507,21 +5653,6 @@
         ]
     },
     {
-        "id":"fey3_tower_lock",
-        "rewards":[
-            {
-                "rewardType":"removeQuestProgress",
-                "rewardID":"fey3_nd",
-                "value":24
-            },
-            {
-                "rewardType":"removeQuestProgress",
-                "rewardID":"fey3_nd",
-                "value":25
-            }
-        ]
-    },
-    {
         "id":"fey3_tower_teleport",
         "replies":[
             {
@@ -5535,12 +5666,14 @@
                     }
                 ]
             }
-        ],
-        "rewards":[
+        ]
+    },
+    {
+        "id":"fey3_ladder_teleport",
+        "replies":[
             {
-                "rewardType":"questProgress",
-                "rewardID":"fey3_nd",
-                "value":24
+                "text":"N",
+                "nextPhraseID":"fey3_tower_teleport0"
             }
         ]
     },
@@ -5554,7 +5687,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"fey3_nd",
-                        "value":32
+                        "value":32,
+                        "negate":true
                     }
                 ]
             }
@@ -5565,19 +5699,8 @@
         "message":"The hatch leading to the top of the tower is locked.",
         "replies":[
             {
-                "text":"[Use the bundle of keys to unlock it.] [Works]",
+                "text":"[Try Melissa's bundle of keys to unlock it. One of the keys fits!]",
                 "nextPhraseID":"fey3_tower_hatch2",
-                "requires":[
-                    {
-                        "requireType":"inventoryKeep",
-                        "requireID":"fey3_towerkeys",
-                        "value":1
-                    }
-                ]
-            },
-            {
-                "text":"[Use the bundle of keys to unlock it.] [Release version]",
-                "nextPhraseID":"fey3_tower_hatch3",
                 "requires":[
                     {
                         "requireType":"inventoryKeep",
@@ -5605,16 +5728,22 @@
         ]
     },
     {
-        "id":"fey3_tower_hatch3",
-        "message":"The lock is too rusted to budge."
-    },
-    {
         "id":"fey3_tower_teleport0",
         "rewards":[
             {
                 "rewardType":"mapchange",
                 "rewardID":"ladder",
                 "mapName":"feygard_outside10"
+            }
+        ]
+    },
+    {
+        "id":"fey3_ladder_teleport0",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"ladder",
+                "mapName":"feygard_3tower2"
             }
         ]
     },

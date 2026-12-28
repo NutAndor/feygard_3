@@ -241,7 +241,7 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn" visible="0"/>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="chute" type="key" x="288" y="192" width="32" height="32">
    <properties>
     <property name="phrase" value="fey3_chute"/>

@@ -233,7 +233,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="2" name="fey3_slacker" type="spawn" x="320" y="128" width="64" height="64">
    <properties>
     <property name="spawngroup" value="fey3_slacker"/>

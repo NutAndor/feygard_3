@@ -2419,10 +2419,10 @@
     },
     {
         "id":"fey3_zeff",
-        "message":"Stick your nose somewhere else.",
+        "message":"Another nuisance is all we need.",
         "replies":[
             {
-                "text":"What's wrong?",
+                "text":"Are you referring to me?",
                 "nextPhraseID":"fey3_zeff_selector1"
             },
             {
@@ -4849,7 +4849,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_zeff1",
+                "nextPhraseID":"fey3_zeff1alt",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -13776,5 +13776,15 @@
     {
         "id":"fey3_zugoi15alt",
         "message":"You figure that out. That's your end of the deal."
+    },
+    {
+        "id":"fey3_zeff1alt",
+        "message":"Who else? We're already dealing with this fellow over here.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_zeff1"
+            }
+        ]
     }
 ]

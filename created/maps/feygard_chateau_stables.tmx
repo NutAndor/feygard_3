@@ -217,12 +217,12 @@
    eJxjYCAPvJYnXR5drE0Alf+LCD3EAFrqmcNKH3soAQBq4Qqh
   </data>
  </layer>
- <layer id="6" name="Walkable" width="13" height="9">
+ <layer id="6" name="Walkable" width="13" height="9" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7Kc/AcHMAMQgQIw8D2PTg4iOLo+vHpgcXwGcPujpCZhBrJy49xGAAWYRMiQ==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="outside" type="mapchange" x="192" y="64" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_emerion"/>
@@ -230,7 +230,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="2" name="feygard3_horse" type="spawn" x="32" y="96" width="32" height="64">
    <properties>
     <property name="spawngroup" value="feygard3_horse"/>

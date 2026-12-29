@@ -256,7 +256,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="fey3_chateau_cook" type="spawn" x="256" y="128" width="96" height="32">
    <properties>
     <property name="spawngroup" value="fey3_chateau_cook"/>

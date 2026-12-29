@@ -222,7 +222,7 @@
    eJy7Kc/AcJNEDAKk6qEGRgakqCFFH7XtozUgNywBhZ5OeQ==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="west" type="mapchange" x="0" y="224" width="32" height="32">
    <properties>
     <property name="map" value="feygard_chateau_basement1"/>
@@ -263,7 +263,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys">
+ <objectgroup id="9" name="Keys" visible="0">
   <object id="8" name="zugoilock" type="key" x="32" y="160" width="64" height="32">
    <properties>
     <property name="phrase" value="fey3_zugoi"/>

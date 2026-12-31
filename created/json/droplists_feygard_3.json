@@ -69,5 +69,17 @@
                 }
             }
         ]
+    },
+    {
+        "id":"fey3_tower_loot",
+        "items":[
+            {
+                "itemID":"bonemeal_potion",
+                "quantity":{
+                    "min":2,
+                    "max":3
+                }
+            }
+        ]
     }
 ]

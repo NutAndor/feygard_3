@@ -7246,7 +7246,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"fey3_teremy13",
+                "nextPhraseID":"fey3_eavesdropping2",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -8107,6 +8107,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":71
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":72
             }
         ]
     },
@@ -8117,6 +8122,13 @@
             {
                 "text":"I should return to the start and approach it differently.",
                 "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":72
             }
         ]
     },
@@ -8195,15 +8207,7 @@
             {
                 "rewardType":"alignmentSet",
                 "rewardID":"fey3_puzzle",
-                "value":0,
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"fey3_nd",
-                        "value":72,
-                        "negate":true
-                    }
-                ]
+                "value":0
             },
             {
                 "rewardType":"questProgress",
@@ -8239,6 +8243,11 @@
                 "rewardType":"removeQuestProgress",
                 "rewardID":"fey3_nd",
                 "value":76
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":72
             }
         ]
     },
@@ -9971,6 +9980,11 @@
             {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"teremy1",
+                "mapName":"feygard_chateau_rightwing1"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"teremy2",
                 "mapName":"feygard_chateau_rightwing1"
             }
         ]
@@ -12324,7 +12338,7 @@
     },
     {
         "id":"fey3_zugoi20",
-        "message":"As part of our deal, I'll tell you the Lord's secret. Allegedly, each fireplace has a secret compartment leading to a hidden vault.",
+        "message":"As part of our deal, I'll tell you the Lord's secret. Allegedly, each fireplace has a hidden compartment leading to a secret vault.",
         "switchToNPC":"fey3_basement_npc0",
         "replies":[
             {
@@ -12439,7 +12453,21 @@
             },
             {
                 "text":"I, um... uh... [I have no idea how to send him away for Zugoi to escape!]",
-                "nextPhraseID":"X"
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"feygard_delicacy",
+                        "value":8,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":117,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -12589,7 +12617,7 @@
     },
     {
         "id":"fey3_derbum1",
-        "message":"AAH! My heart nearly jumped out of my chest! Thought it was Amerilo for a second. That guy's the last one I'd want to catch me like this.",
+        "message":"AAH! My heart nearly jumped out of my chest! Thought it was Amerilo for a second. That guy's the last one I'd want to catch me napping.",
         "replies":[
             {
                 "text":"N",
@@ -13066,7 +13094,7 @@
     },
     {
         "id":"fey3_mask_sign",
-        "message":"You examine the sign on the wall. It reads: \"This stone mask is a possession of the liches who ruled over humanity in ancient times before being annihilated by Elythara's light. Her light keeps the necromantic powers locked deep within.\"",
+        "message":"You examine the sign on the wall. It reads: \"This stone mask is a possession of the liches who ruled over humanity in ancient times. Elythara's ever persisting light keeps the necromantic powers locked deep within.\"",
         "replies":[
             {
                 "text":"I have found quite a few of these items.",
@@ -13319,6 +13347,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":132
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":129
             }
         ]
     },
@@ -13479,6 +13512,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":132
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"fey3_nd",
+                "value":130
             }
         ]
     },
@@ -13525,10 +13563,11 @@
         "message":"You enter the room and examine your surroundings. It seems like you've reached the secret vault.",
         "replies":[
             {
-                "text":"Wow, I'm so excited to look around!"
+                "text":"I hope my curiosity won't be a source of trouble...",
+                "nextPhraseID":"X"
             },
             {
-                "text":"I hope my curiosity won't be a source of trouble...",
+                "text":"Wow. I'm so excited to look around!",
                 "nextPhraseID":"X"
             }
         ],

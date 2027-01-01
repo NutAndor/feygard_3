@@ -2757,6 +2757,23 @@
                         "value":4
                     }
                 ]
+            },
+            {
+                "text":"I spoke to them and they certainly aren't hiding the fact that they caught some animal.",
+                "nextPhraseID":"fey3_caretaker8alt",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":136
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_goatquest",
+                        "value":4,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -5150,8 +5167,19 @@
         "message":"A man's gotta eat when he's hungry, you know? Lord's forest or not.",
         "replies":[
             {
-                "text":"I see.",
+                "text":"I've done the same many times. I understand what you mean.",
                 "nextPhraseID":"X"
+            },
+            {
+                "text":"You certainly aren't hiding the fact you did it.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":136
             }
         ]
     },
@@ -5171,7 +5199,17 @@
     },
     {
         "id":"fey3_zeff9",
-        "message":"As you know, business stuff. Glasgo and I are commoners from Nor City. All three of us here are kindred spirits in that sense."
+        "message":"As you know, business stuff. Glasgo and I are commoners from Nor City. All three of us here are kindred spirits in that sense.",
+        "replies":[
+            {
+                "text":"You could say so. Feygardians aren't a welcoming bunch.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Don't lump me in with you two. I helped Benbyr purely in a business sense.",
+                "nextPhraseID":"X"
+            }
+        ]
     },
     {
         "id":"fey3_zeff10",
@@ -5485,14 +5523,31 @@
         "message":"We've been waiting here for a while. They won't allow us in the city. Were we supposed to starve? Of course not! It's the law of nature that we must at least feed ourselves.",
         "replies":[
             {
-                "text":"I see.",
+                "text":"I've done the same many times. I understand what you mean.",
                 "nextPhraseID":"X"
+            },
+            {
+                "text":"You certainly aren't hiding the fact you did it.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":136
             }
         ]
     },
     {
         "id":"fey3_glasgow8",
-        "message":"Business matters. The person we're dealing with will leave the city to meet with us. I suppose at least that much is fine to share. We've been waiting for that reason."
+        "message":"Business matters. The person we're dealing with will leave the city to meet with us. I suppose at least that much is fine to share. We've been waiting for that reason.",
+        "replies":[
+            {
+                "text":"You can keep those secrets. We're dealing with something else right now.",
+                "nextPhraseID":"X"
+            }
+        ]
     },
     {
         "id":"fey3_glasgow9",
@@ -8148,64 +8203,6 @@
     },
     {
         "id":"fey3_puzzle_remove_score_endpoint",
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint1",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"fey3_nd",
-                        "value":71,
-                        "negate":true
-                    }
-                ]
-            },
-            {
-                "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"fey3_nd",
-                        "value":73
-                    }
-                ]
-            },
-            {
-                "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"fey3_nd",
-                        "value":74
-                    }
-                ]
-            },
-            {
-                "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"fey3_nd",
-                        "value":75
-                    }
-                ]
-            },
-            {
-                "text":"N",
-                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"fey3_nd",
-                        "value":76
-                    }
-                ]
-            }
-        ],
         "rewards":[
             {
                 "rewardType":"removeQuestProgress",
@@ -8969,7 +8966,7 @@
     },
     {
         "id":"fey3_alfonso2",
-        "message":"*Cough* Ahem. You should speak with Hektor. He had a bigger role in their training than I did.",
+        "message":"[Coughs.] Ahem. You should speak with Hektor. He had a bigger role in their training than I did.",
         "replies":[
             {
                 "text":"Where do I find Hektor?",
@@ -9101,7 +9098,7 @@
     },
     {
         "id":"fey3_hektor3",
-        "message":"They knew nothing and had to train their skills from scratch. Though they started as equals, Jimothy became much more skilled, and I entrusted many vital tasks to him while Teremy was still green.",
+        "message":"They knew nothing and had to train their skills from scratch. Though they started as equals, Jimothy became much more skilled, and I entrusted many vital tasks to him while Teremy was green.",
         "replies":[
             {
                 "text":"N",
@@ -11118,7 +11115,7 @@
         ],
         "rewards":[
             {
-                "rewardType":"removeQuestProgress",
+                "rewardType":"questProgress",
                 "rewardID":"fey3_nd",
                 "value":100
             }
@@ -11647,6 +11644,13 @@
                 "text":"No way, what a bother...",
                 "nextPhraseID":"X"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_nd",
+                "value":106
+            }
         ]
     },
     {
@@ -11792,7 +11796,7 @@
     {
         "id":"fey3_maid_nag2",
         "message":"What are you doing near Lord Emerion's wardrobe?!",
-        "switchToNPC":"guynmart_maid",
+        "switchToNPC":"fey3_maid",
         "replies":[
             {
                 "text":"N",
@@ -12329,7 +12333,7 @@
     },
     {
         "id":"fey3_zugoi8",
-        "message":"I have no business left here, and my companion has escaped. If you help me by distracting the guard, I'll tell you where to find the Lord's secret vault.",
+        "message":"I have no business left here, and my companion has escaped. If you help me by distracting the guard, I'll tell you how to find the Lord's secret vault.",
         "replies":[
             {
                 "text":"N",
@@ -13984,6 +13988,78 @@
             {
                 "text":"N",
                 "nextPhraseID":"fey3_zeff1"
+            }
+        ]
+    },
+    {
+        "id":"fey3_puzzle_lockdown",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":71,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":73
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":74
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":75
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"fey3_puzzle_remove_score_endpoint2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"fey3_nd",
+                        "value":76
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"fey3_caretaker8alt",
+        "message":"So they revealed that to you? I would gladly call the guards over, but they could simply claim that the provisions they ate were their own. There has to be some more substantial evidence. Please look around.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"fey3_goatquest",
+                "value":7
             }
         ]
     }

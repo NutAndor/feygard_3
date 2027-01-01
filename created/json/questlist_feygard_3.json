@@ -29,6 +29,10 @@
                 "logText":"I informed the caretaker about the carcass. He thanked me but said that without more evidence, the two can't be arrested, so he'll remain here for now."
             },
             {
+                "progress":7,
+                "logText":"Because the two trust me, they revealed that the caretaker's suspicions aren't unfounded. I have no intention of helping them, so I told the caretaker, who said I need more evidence and should look around."
+            },
+            {
                 "progress":9,
                 "logText":"I met a shepherd girl east of Lutfeld, tending to her goats. She recognized me as the one who helped Benbyr take revenge on Tinlyn and told me to get away from her or she would call the guards."
             },
